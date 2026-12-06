@@ -231,6 +231,9 @@ Q = {
 "C-11": dict(t="Brought to the marriage → exclusive",
   s=[dict(o=[("ok", "brought to the marriage as his or her own")], n="The CPG rule. Under the ACP, the same property is community (Art. 91).", c="Art. 109(1)")],
   x="That's verbatim Article one oh nine, number one, the conjugal partnership rule. Careful: under the absolute community, the same property would be community property, so if the item says absolute community, the answer flips."),
+"C-54": dict(t="Bequest at 10 AM, wedding at 5 PM: CPG",
+  w=["Not yet married at 10 AM", "Regime is CPG, not ACP", "Brought to the marriage: Art. 109(1)", "Passed at death: Art. 777, NCC", "Wrong"],
+  x="Successional rights pass at the moment of death, so A owned the land from ten a.m., before the wedding. Under the conjugal partnership, what a spouse brings to the marriage stays exclusive, so it's A's separate property. Compare the oral version: there the settlement is void, absolute community governs, and the same land becomes community property."),
 # ---------------------------------------------------------------- Part IV
 "S-1": dict(t="Married in 1999: complete separation if…",
   w=["→ ACP (Art. 75)", "→ ACP (Art. 75)", "Mandatory separation: Art. 103", "Wrong", "Wrong"],

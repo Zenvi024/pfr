@@ -1,6 +1,6 @@
 """Samplex quiz videos for property relations: plan → tts → render → assemble.
 
-  python3 video_src/quiz_video.py plan|tts|render|assemble <workdir>
+  [QUIZ_DATA=quiz_prelim] python3 video_src/quiz_video.py plan|tts|render|assemble <workdir>
 
 plan      frames.json (HTML per frame) and segs.json (timeline) per video, from the quiz bank
           (origin "samplex") and video_src/quiz_property.py
@@ -13,7 +13,10 @@ Needs <workdir>/voice/kokoro-v1.0.int8.onnx and voices-v1.0.bin.
 import hashlib, html, json, os, re, subprocess, sys
 H = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(H)
 sys.path.insert(0, H)
-from quiz_property import VIDEOS, PARTS, Q
+import importlib
+_D = importlib.import_module(os.environ.get("QUIZ_DATA", "quiz_property"))   # QUIZ_DATA=quiz_prelim for the NCC 1–51 video
+VIDEOS, PARTS, Q = _D.VIDEOS, _D.PARTS, _D.Q
+BRAND = getattr(_D, "BRAND", "Property Relations")
 
 SR = 24000
 COUNT = 5                       # seconds to answer
@@ -42,6 +45,7 @@ SUBS = [("₱5,000", "five thousand pesos"), ("1/5", "one-fifth"), ("20%", "twen
         ("June 1, 2019", "June first, twenty nineteen"), ("No. 1", "number one"), ("No. 2", "number two"), ("PH laws", "Philippine laws"),
         ("CPG", "conjugal partnership of gains"), ("ACP", "absolute community of property"), (" prop ", " property "), ("A & B", "A and B"),
         ("Article 41", "Article forty-one"), ("Niñal", "Neenyal"), ("Uribe", "Oo-ree-beh")]
+SUBS += getattr(_D, "SUBS", [])
 def speak(s):
     """Text for the TTS engine: numbers and abbreviations spelled out, and the letter A said as a letter when it names a party."""
     for a, b in SUBS: s = s.replace(a, b)
@@ -94,7 +98,7 @@ def apply_ops(text, ops):
 
 # ------------------------------------------------------------------ frames
 def top(part, n, total):
-    return (f'<div class="qtop"><div class="brand">Property Relations · Samplex Quiz</div><div class="part">{esc(part)}</div>'
+    return (f'<div class="qtop"><div class="brand">{esc(BRAND)} · Samplex Quiz</div><div class="part">{esc(part)}</div>'
             f'<div class="qn">Question <b>{n}</b> of {total}</div></div><div class="bar"><i style="width:{100 * n / total:.1f}%"></i></div>')
 def timer(k):
     r, c = 108, 2 * 3.14159 * 108
