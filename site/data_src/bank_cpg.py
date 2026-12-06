@@ -234,4 +234,11 @@ b.mcq("new", "New (FC 129)",
 b.tf("new", "New (Uribe format; FC 133)", "From the common mass of property, support shall be given to the surviving spouse and to the children during the liquidation of the inventoried property and until what belongs to them is delivered; but from this shall be deducted that amount received for support which exceeds the fruits or rents pertaining to them.", True,
      "Verbatim Art. 133. See Santero v. CFI (the children are entitled even if of age or employed; 'spouse' means the legitimate spouse).")
 
+CLR = "Uribe PFR quiz compilation (Civil Law Reviewer copy)"
+b.mcq("samplex", f"{CLR} ('kuya R' set) p. 18, MC 41 (unkeyed)",
+      "In the will of X, a parcel of land was validly bequeathed to A who was married to B at 5pm on June 1, 2011. A and B executed a marriage settlement where they agreed for a conjugal partnership of gains. At 10am on June 1, 2011, X died. This parcel of land will form part of the:",
+      ["Conjugal partnership property", "Absolute community", "Separate property of A", "Estate of X", "State"], "c",
+      "Successional rights are transmitted from the moment of death (Art. 777, NCC), so A owned the land from 10 AM, before the 5 PM wedding. The written settlement validly adopts the CPG (Arts. 75, 77). The partnership commences only at the celebration (Arts. 88, 107), and each spouse keeps 'that which is brought to the marriage as his or her own' as exclusive property (Art. 109(1)). Compare A-13: when the CPG agreement is only oral, it is void, the ACP governs, and the same land becomes community property (Art. 91).",
+      key="The copy has no key; the answer is worked out from Arts. 107 and 109, FC, and Art. 777, NCC.")
+
 b.write("08_cpg.json")

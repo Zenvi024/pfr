@@ -152,6 +152,15 @@ s.mcq("new", "New (Art. 197)", "From what property is the support of a spouse's 
 s.mcq("new", "New (Art. 207 vs. 206)", "A father unjustly refuses to support his minor child, who urgently needs surgery. A neighbor pays for it. May the neighbor recover from the father?",
       ["No, because he paid with the father's knowledge", "Yes, under Art. 207: any third person may furnish support when the obligor unjustly refuses, with right of reimbursement", "No, because the neighbor is not a relative", "Only if the father later consents"], "b",
       "Art. 207 does not require that the obligor be unaware; it applies particularly to parents who refuse to support minor children. Art. 206 (without knowledge, by a stranger) is the other route.")
+CLR = "Uribe PFR quiz compilation (Civil Law Reviewer copy)"
+s.mcq("samplex", f"Uribe 2nd Quiz MC 20 ({CLR.split('(')[1].rstrip(')')}, p. 3); Quiz #1 copy, MC 20 (key: Generoso)",
+      "Natividad is the widow of Mariano. Melitona is her mother. Rupert is her grandchild. Generoso is her brother. Crescente is her nephew. Who will first be compelled to give support to Melitona?",
+      ["Melitona", "Rupert", "Generoso", "Crescente", "Mariano"], "c",
+      "This version asks who supports MELITONA, Natividad's mother (compare SU-9, which asks who supports Natividad: Rupert). Art. 199 order: (1) the spouse; (2) descendants in the nearest degree; (3) ascendants; (4) brothers and sisters. No spouse of Melitona is mentioned. Her nearest descendants are her children, Natividad and Generoso, and Natividad is not among the choices. Crescente (a grandchild) and Rupert (a great-grandchild) are more remote. Mariano is dead and was only a son-in-law; relatives by affinity are not obliged (Art. 195). Natividad and Generoso would share the obligation in proportion to their resources (Art. 200).")
+s.mcq("samplex", f"{CLR} p. 12, MC 35 (unkeyed)", "The following are not obliged to support each other:",
+      ["Spouses", "Parent and the illegitimate child of his legitimate child", "Parent and his illegitimate child", "Brothers and sisters not legitimately related", "Uncle and nephew"], "e",
+      "Art. 195 obliges spouses; legitimate ascendants and descendants; parents and their legitimate children and the legitimate and illegitimate children of the latter (b); parents and their illegitimate children and the legitimate and illegitimate children of the latter (c); and legitimate brothers and sisters, whether of the full or half-blood. Art. 196: brothers and sisters not legitimately related are likewise bound (d), except when the need for support is due to a cause imputable to the claimant's fault or negligence (see SU-5). The duty among collateral relatives stops at brothers and sisters, so an uncle and his nephew owe each other no support.",
+      key="The copy has no key; the answer is worked out from Arts. 195 and 196.")
 s.write("14_support.json")
 
 # ------------------------------ PARENTAL AUTHORITY ------------------------------
@@ -221,6 +230,11 @@ p.mcq("new", "New (Medina v. Makabali; Luna)", "Which statement is correct on th
 p.mcq("new", "New (Art. 236 / NCC 2180)", "Julio, 18, living with his parents, killed Jake with his father's gun taken from an unlocked drawer. Are Julio's parents liable to Jake's heirs?",
       ["No, Julio is emancipated", "Yes; Art. 236 preserves the parents' NCC 2180 responsibility for children below 21 living in their company", "Only if Julio is insolvent", "Only the father"], "b",
       "1993 Bar. Tolentino criticizes this as 'responsibility without authority'.")
+p.mcq("samplex", f"{CLR} pp. 14 and 18, MC 50 (unkeyed)",
+      "Upon conviction of a parent or the person exercising parental authority of a crime which carries with it the penalty of civil interdiction, the parental authority shall be:",
+      ["Terminated", "Suspended", "Reinstated", "Prima facie terminated"], "b",
+      "Art. 230: 'Parental authority is suspended upon conviction of the parent or the person exercising the same of a crime which carries with it the penalty of civil interdiction. The authority is automatically reinstated upon service of the penalty or upon pardon or amnesty of the offender.' Compare PA-12 (how the suspended authority is revived).",
+      key="The copies have no key; the answer is worked out from Art. 230.")
 p.write("15_pa.json")
 
 # --------------------------- EMANCIPATION; SUMMARY PROCEEDINGS ---------------------------

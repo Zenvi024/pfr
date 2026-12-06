@@ -887,5 +887,23 @@
   "answer": 0,
   "explanation": "Verbatim Art. 133. See Santero v. CFI (the children are entitled even if of age or employed; 'spouse' means the legitimate spouse).",
   "key_note": null
+ },
+ {
+  "id": "C-54",
+  "topic": "cpg",
+  "origin": "samplex",
+  "src": "Uribe PFR quiz compilation (Civil Law Reviewer copy) ('kuya R' set) p. 18, MC 41 (unkeyed)",
+  "type": "mcq",
+  "stem": "In the will of X, a parcel of land was validly bequeathed to A who was married to B at 5pm on June 1, 2011. A and B executed a marriage settlement where they agreed for a conjugal partnership of gains. At 10am on June 1, 2011, X died. This parcel of land will form part of the:",
+  "choices": [
+   "Conjugal partnership property",
+   "Absolute community",
+   "Separate property of A",
+   "Estate of X",
+   "State"
+  ],
+  "answer": 2,
+  "explanation": "Successional rights are transmitted from the moment of death (Art. 777, NCC), so A owned the land from 10 AM, before the 5 PM wedding. The written settlement validly adopts the CPG (Arts. 75, 77). The partnership commences only at the celebration (Arts. 88, 107), and each spouse keeps 'that which is brought to the marriage as his or her own' as exclusive property (Art. 109(1)). Compare A-13: when the CPG agreement is only oral, it is void, the ACP governs, and the same land becomes community property (Art. 91).",
+  "key_note": "The copy has no key; the answer is worked out from Arts. 107 and 109, FC, and Art. 777, NCC."
  }
 ]

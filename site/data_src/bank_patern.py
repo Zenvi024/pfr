@@ -328,4 +328,10 @@ p.mcq("new", "New (FC 180–181)",
       "Arts. 180 and 181. Art. 179: legitimated children enjoy the same rights as legitimate children.", topic="filiat")
 p.tf("new", "New (Uribe format; FC 182)", "Legitimation may be impugned by any interested party within four years from the time the cause of action accrues.", False,
      "Art. 182: 'only by those who are PREJUDICED IN THEIR RIGHTS, within FIVE years from the time their cause of action accrues.' (The syllabus misprints the article as 162.)", topic="filiat")
+CLR = "Uribe PFR quiz compilation (Civil Law Reviewer copy)"
+p.mcq("samplex", f"{CLR} p. 14, MC 48 (unkeyed)",
+      "A died on January 1, 2011. His widow, B, married C on October 1, 2011. D was born on December 15, 2011. In the absence of proof to the contrary, D will be considered as the:",
+      ["Legitimate child of A and B", "Illegitimate child of A and B", "Legitimate child of B and C", "Illegitimate child of B and C", "None of the above"], "c",
+      "December 15 is 348 days after A's death (beyond 300) and only 75 days after the October 1 wedding (before 180). Art. 168 does not apply: par. (1) needs a birth within 300 days after the former marriage ended, and par. (2) needs a birth after 180 days following the later marriage. Under Art. 169, whoever alleges that a child born more than 300 days after the marriage ended is legitimate must prove it, so no presumption favors A. D was born during the marriage of B and C, so Art. 164 makes D their legitimate child, even if D was conceived before that marriage. Compare PF-34 (May 1 wedding, October 15 birth): there D is the child of A and B under Art. 168(1).",
+      key="The copy has no key; the answer is worked out from Arts. 164, 168 and 169.")
 p.write("12_patern.json")

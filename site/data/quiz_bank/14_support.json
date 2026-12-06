@@ -367,5 +367,41 @@
   "answer": 0,
   "explanation": "Art. 207 does not require that the obligor be unaware; it applies particularly to parents who refuse to support minor children. Art. 206 (without knowledge, by a stranger) is the other route.",
   "key_note": null
+ },
+ {
+  "id": "SU-24",
+  "topic": "support",
+  "origin": "samplex",
+  "src": "Uribe 2nd Quiz MC 20 (Civil Law Reviewer copy, p. 3); Quiz #1 copy, MC 20 (key: Generoso)",
+  "type": "mcq",
+  "stem": "Natividad is the widow of Mariano. Melitona is her mother. Rupert is her grandchild. Generoso is her brother. Crescente is her nephew. Who will first be compelled to give support to Melitona?",
+  "choices": [
+   "Melitona",
+   "Rupert",
+   "Generoso",
+   "Crescente",
+   "Mariano"
+  ],
+  "answer": 2,
+  "explanation": "This version asks who supports MELITONA, Natividad's mother (compare SU-9, which asks who supports Natividad: Rupert). Art. 199 order: (1) the spouse; (2) descendants in the nearest degree; (3) ascendants; (4) brothers and sisters. No spouse of Melitona is mentioned. Her nearest descendants are her children, Natividad and Generoso, and Natividad is not among the choices. Crescente (a grandchild) and Rupert (a great-grandchild) are more remote. Mariano is dead and was only a son-in-law; relatives by affinity are not obliged (Art. 195). Natividad and Generoso would share the obligation in proportion to their resources (Art. 200).",
+  "key_note": null
+ },
+ {
+  "id": "SU-25",
+  "topic": "support",
+  "origin": "samplex",
+  "src": "Uribe PFR quiz compilation (Civil Law Reviewer copy) p. 12, MC 35 (unkeyed)",
+  "type": "mcq",
+  "stem": "The following are not obliged to support each other:",
+  "choices": [
+   "Spouses",
+   "Parent and the illegitimate child of his legitimate child",
+   "Parent and his illegitimate child",
+   "Brothers and sisters not legitimately related",
+   "Uncle and nephew"
+  ],
+  "answer": 4,
+  "explanation": "Art. 195 obliges spouses; legitimate ascendants and descendants; parents and their legitimate children and the legitimate and illegitimate children of the latter (b); parents and their illegitimate children and the legitimate and illegitimate children of the latter (c); and legitimate brothers and sisters, whether of the full or half-blood. Art. 196: brothers and sisters not legitimately related are likewise bound (d), except when the need for support is due to a cause imputable to the claimant's fault or negligence (see SU-5). The duty among collateral relatives stops at brothers and sisters, so an uncle and his nephew owe each other no support.",
+  "key_note": "The copy has no key; the answer is worked out from Arts. 195 and 196."
  }
 ]

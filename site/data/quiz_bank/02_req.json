@@ -1866,5 +1866,23 @@
   "answer": 2,
   "explanation": "Void. Art. 34 requires at least five years of cohabitation as husband and wife, immediately before the marriage, that is continuous, exclusive and free of any legal impediment throughout (Niñal v. Bayadog; Manzano v. Sanchez; Republic v. Dayot). Here Faye was below 18 when the cohabitation began, then married Brad, and saw Roderick only on occasional visits. That is not cohabitation as husband and wife, and her subsisting marriage to Brad was a legal impediment. With no license and no valid exemption, the marriage is void (Art. 35(3)). (Faye's killing of Brad may also raise the Art. 38(9) impediment.)",
   "key_note": null
+ },
+ {
+  "id": "R-105",
+  "topic": "req",
+  "origin": "samplex",
+  "src": "Uribe PFR quiz compilation (Civil Law Reviewer copy) p. 11, MC 23; 'kuya R' set p. 16, MC 14 (unkeyed)",
+  "type": "mcq",
+  "stem": "Both B and C are residents of the City of Makati. They obtained a marriage license in Quezon City. They were married in the City of Manila by an RTC Judge of Pasay City. Is the marriage valid?",
+  "choices": [
+   "Valid, because all the essential and formal requisites are present without any defect in the former or any irregularity in the latter.",
+   "Voidable, because of some irregularities.",
+   "Void, because the marriage was solemnized outside the jurisdiction of the solemnizing officer.",
+   "Void, none of the contracting parties habitually resides in the city where the license was issued.",
+   "Valid, despite some irregularities"
+  ],
+  "answer": 4,
+  "explanation": "There are two irregularities, and neither voids the marriage. (1) The license should come from the local civil registrar of the city or municipality where either party habitually resides (Art. 9). A license from Quezon City, where neither lives, is still a license, so the formal requisite exists, issued irregularly. (2) A judge may solemnize only within the court's jurisdiction (Art. 7(1)). Under Navarro v. Domagtoy and Aranes v. Occiano, solemnizing outside it is an irregularity in a formal requisite, not a lack of authority; the judge may be held administratively liable. An irregularity in the formal requisites does not affect validity, though the party responsible is civilly, criminally and administratively liable (Art. 4, par. 3). The marriage is not voidable either, because voidability arises only from the grounds in Art. 45. Compare R-28 (an RTC Judge of Quezon City solemnizing in Makati).",
+  "key_note": "The copies have no key; the answer is worked out from Arts. 4, 7 and 9 and Navarro v. Domagtoy."
  }
 ]

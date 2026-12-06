@@ -414,5 +414,22 @@
   "answer": 1,
   "explanation": "1993 Bar. Tolentino criticizes this as 'responsibility without authority'.",
   "key_note": null
+ },
+ {
+  "id": "PA-27",
+  "topic": "pa",
+  "origin": "samplex",
+  "src": "Uribe PFR quiz compilation (Civil Law Reviewer copy) pp. 14 and 18, MC 50 (unkeyed)",
+  "type": "mcq",
+  "stem": "Upon conviction of a parent or the person exercising parental authority of a crime which carries with it the penalty of civil interdiction, the parental authority shall be:",
+  "choices": [
+   "Terminated",
+   "Suspended",
+   "Reinstated",
+   "Prima facie terminated"
+  ],
+  "answer": 1,
+  "explanation": "Art. 230: 'Parental authority is suspended upon conviction of the parent or the person exercising the same of a crime which carries with it the penalty of civil interdiction. The authority is automatically reinstated upon service of the penalty or upon pardon or amnesty of the offender.' Compare PA-12 (how the suspended authority is revived).",
+  "key_note": "The copies have no key; the answer is worked out from Art. 230."
  }
 ]
