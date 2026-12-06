@@ -207,6 +207,667 @@
   ]
  },
  {
+  "id": "quiz-prelim",
+  "title": "Samplex Quiz: Effect of Laws, Human Relations & Persons",
+  "range": "NCC 1–51 · 38 samplex questions",
+  "src": "media/quiz-prelim.mp4",
+  "vtt": "media/quiz-prelim.vtt",
+  "poster": "media/quiz-prelim.jpg",
+  "duration": 1647.1,
+  "chapters": [
+   {
+    "t": 0.0,
+    "part": "",
+    "title": "Introduction"
+   },
+   {
+    "t": 28.35,
+    "part": "Part I · Effect & Application of Laws",
+    "title": "Q1 · OG and a newspaper?"
+   },
+   {
+    "t": 66.43,
+    "part": "Part I · Effect & Application of Laws",
+    "title": "Q2 · Fifteen days after, in the OG only?"
+   },
+   {
+    "t": 97.95,
+    "part": "Part I · Effect & Application of Laws",
+    "title": "Q3 · Specific effectivity date"
+   },
+   {
+    "t": 131.54,
+    "part": "Part I · Effect & Application of Laws",
+    "title": "Q4 · Retroactive even if silent? Shall if express?"
+   },
+   {
+    "t": 184.25,
+    "part": "Part I · Effect & Application of Laws",
+    "title": "Q5 · Never retroactive even if express (I)"
+   },
+   {
+    "t": 230.72,
+    "part": "Part I · Effect & Application of Laws",
+    "title": "Q6 · Retroactive even if silent, except…"
+   },
+   {
+    "t": 272.49,
+    "part": "Part I · Effect & Application of Laws",
+    "title": "Q7 · Never retroactive even if express (II)"
+   },
+   {
+    "t": 309.14,
+    "part": "Part I · Effect & Application of Laws",
+    "title": "Q8 · Legal capacity binds Filipinos abroad"
+   },
+   {
+    "t": 339.13,
+    "part": "Part I · Effect & Application of Laws",
+    "title": "Q9 · Lex situs for all property?"
+   },
+   {
+    "t": 371.22,
+    "part": "Part I · Effect & Application of Laws",
+    "title": "Q10 · Months of 31 days?"
+   },
+   {
+    "t": 402.49,
+    "part": "Part I · Effect & Application of Laws",
+    "title": "Q11 · Nights from sunrise? Years of 366?"
+   },
+   {
+    "t": 459.62,
+    "part": "Part I · Effect & Application of Laws",
+    "title": "Q12 · Penal laws: territoriality"
+   },
+   {
+    "t": 530.56,
+    "part": "Part I · Effect & Application of Laws",
+    "title": "Q13 · Published January 20, 2020"
+   },
+   {
+    "t": 579.73,
+    "part": "Part I · Effect & Application of Laws",
+    "title": "Q14 · Published February 15, 2016"
+   },
+   {
+    "t": 625.16,
+    "part": "Part I · Effect & Application of Laws",
+    "title": "Q15 · One month from February 1, 2021"
+   },
+   {
+    "t": 667.29,
+    "part": "Part I · Effect & Application of Laws",
+    "title": "Q16 · One month from February 1, 2016"
+   },
+   {
+    "t": 705.51,
+    "part": "Part I · Effect & Application of Laws",
+    "title": "Q17 · One year from January 1, 2016"
+   },
+   {
+    "t": 754.96,
+    "part": "Part I · Effect & Application of Laws",
+    "title": "Q18 · Nationality principle, except…"
+   },
+   {
+    "t": 795.29,
+    "part": "Part I · Effect & Application of Laws",
+    "title": "Q19 · Expediency and necessity"
+   },
+   {
+    "t": 838.78,
+    "part": "Part I · Effect & Application of Laws",
+    "title": "Q20 · Extrinsic validity of a will made abroad"
+   },
+   {
+    "t": 888.01,
+    "part": "Part I · Effect & Application of Laws",
+    "title": "Q21 · Repealed by existing or subsequent laws?"
+   },
+   {
+    "t": 943.26,
+    "part": "Part I · Effect & Application of Laws",
+    "title": "Q22 · The former and the latter"
+   },
+   {
+    "t": 988.96,
+    "part": "Part I · Effect & Application of Laws",
+    "title": "Q23 · Administrative acts: valid only when…"
+   },
+   {
+    "t": 1036.64,
+    "part": "Part I · Effect & Application of Laws",
+    "title": "Q24 · Intrinsic validity: national law"
+   },
+   {
+    "t": 1070.22,
+    "part": "Part II · Human Relations & Prejudicial Question",
+    "title": "Q25 · Unjust enrichment without its qualifier"
+   },
+   {
+    "t": 1107.52,
+    "part": "Part II · Human Relations & Prejudicial Question",
+    "title": "Q26 · Abuse of rights without “rights”"
+   },
+   {
+    "t": 1140.85,
+    "part": "Part II · Human Relations & Prejudicial Question",
+    "title": "Q27 · Police officer's failure to aid"
+   },
+   {
+    "t": 1180.21,
+    "part": "Part II · Human Relations & Prejudicial Question",
+    "title": "Q28 · Prejudicial question in bigamy"
+   },
+   {
+    "t": 1226.96,
+    "part": "Part III · Civil Personality & Capacity",
+    "title": "Q29 · Juridical capacity vs. capacity to act"
+   },
+   {
+    "t": 1283.73,
+    "part": "Part III · Civil Personality & Capacity",
+    "title": "Q30 · Capacity to act is…"
+   },
+   {
+    "t": 1318.03,
+    "part": "Part III · Civil Personality & Capacity",
+    "title": "Q31 · Limits capacity to act, except…"
+   },
+   {
+    "t": 1359.44,
+    "part": "Part III · Civil Personality & Capacity",
+    "title": "Q32 · Imbecility, prodigality, alienage"
+   },
+   {
+    "t": 1390.15,
+    "part": "Part III · Civil Personality & Capacity",
+    "title": "Q33 · Foetus born if alive at delivery?"
+   },
+   {
+    "t": 1421.67,
+    "part": "Part III · Civil Personality & Capacity",
+    "title": "Q34 · Not deemed born if…"
+   },
+   {
+    "t": 1475.99,
+    "part": "Part III · Civil Personality & Capacity",
+    "title": "Q35 · Who died first?"
+   },
+   {
+    "t": 1526.04,
+    "part": "Part III · Civil Personality & Capacity",
+    "title": "Q36 · Deemed to have died at the same time?"
+   },
+   {
+    "t": 1564.84,
+    "part": "Part III · Civil Personality & Capacity",
+    "title": "Q37 · Art. 43 without “called to succeed”"
+   },
+   {
+    "t": 1600.24,
+    "part": "Part III · Civil Personality & Capacity",
+    "title": "Q38 · Minor who misrepresented his age"
+   },
+   {
+    "t": 1639.51,
+    "part": "",
+    "title": "End"
+   }
+  ],
+  "quiz": [
+   {
+    "t": 45.25,
+    "q": 1,
+    "n": 2,
+    "answer": 1,
+    "labels": [
+     "True",
+     "False"
+    ]
+   },
+   {
+    "t": 76.53,
+    "q": 2,
+    "n": 2,
+    "answer": 1,
+    "labels": [
+     "True",
+     "False"
+    ]
+   },
+   {
+    "t": 106.15,
+    "q": 3,
+    "n": 2,
+    "answer": 1,
+    "labels": [
+     "True",
+     "False"
+    ]
+   },
+   {
+    "t": 153.86,
+    "q": 4,
+    "n": 4,
+    "answer": 2,
+    "labels": [
+     "A",
+     "B",
+     "C",
+     "D"
+    ]
+   },
+   {
+    "t": 200.62,
+    "q": 5,
+    "n": 5,
+    "answer": 4,
+    "labels": [
+     "A",
+     "B",
+     "C",
+     "D",
+     "E"
+    ]
+   },
+   {
+    "t": 247.7,
+    "q": 6,
+    "n": 5,
+    "answer": 4,
+    "labels": [
+     "A",
+     "B",
+     "C",
+     "D",
+     "E"
+    ]
+   },
+   {
+    "t": 289.03,
+    "q": 7,
+    "n": 5,
+    "answer": 2,
+    "labels": [
+     "A",
+     "B",
+     "C",
+     "D",
+     "E"
+    ]
+   },
+   {
+    "t": 319.32,
+    "q": 8,
+    "n": 2,
+    "answer": 0,
+    "labels": [
+     "True",
+     "False"
+    ]
+   },
+   {
+    "t": 348.14,
+    "q": 9,
+    "n": 2,
+    "answer": 1,
+    "labels": [
+     "True",
+     "False"
+    ]
+   },
+   {
+    "t": 389.06,
+    "q": 10,
+    "n": 2,
+    "answer": 1,
+    "labels": [
+     "True",
+     "False"
+    ]
+   },
+   {
+    "t": 442.52,
+    "q": 11,
+    "n": 4,
+    "answer": 1,
+    "labels": [
+     "A",
+     "B",
+     "C",
+     "D"
+    ]
+   },
+   {
+    "t": 504.07,
+    "q": 12,
+    "n": 4,
+    "answer": 2,
+    "labels": [
+     "A",
+     "B",
+     "C",
+     "D"
+    ]
+   },
+   {
+    "t": 555.24,
+    "q": 13,
+    "n": 5,
+    "answer": 1,
+    "labels": [
+     "A",
+     "B",
+     "C",
+     "D",
+     "E"
+    ]
+   },
+   {
+    "t": 603.67,
+    "q": 14,
+    "n": 5,
+    "answer": 2,
+    "labels": [
+     "A",
+     "B",
+     "C",
+     "D",
+     "E"
+    ]
+   },
+   {
+    "t": 642.68,
+    "q": 15,
+    "n": 5,
+    "answer": 3,
+    "labels": [
+     "A",
+     "B",
+     "C",
+     "D",
+     "E"
+    ]
+   },
+   {
+    "t": 684.66,
+    "q": 16,
+    "n": 5,
+    "answer": 2,
+    "labels": [
+     "A",
+     "B",
+     "C",
+     "D",
+     "E"
+    ]
+   },
+   {
+    "t": 723.88,
+    "q": 17,
+    "n": 5,
+    "answer": 2,
+    "labels": [
+     "A",
+     "B",
+     "C",
+     "D",
+     "E"
+    ]
+   },
+   {
+    "t": 770.66,
+    "q": 18,
+    "n": 5,
+    "answer": 1,
+    "labels": [
+     "A",
+     "B",
+     "C",
+     "D",
+     "E"
+    ]
+   },
+   {
+    "t": 816.43,
+    "q": 19,
+    "n": 5,
+    "answer": 3,
+    "labels": [
+     "A",
+     "B",
+     "C",
+     "D",
+     "E"
+    ]
+   },
+   {
+    "t": 864.83,
+    "q": 20,
+    "n": 5,
+    "answer": 0,
+    "labels": [
+     "A",
+     "B",
+     "C",
+     "D",
+     "E"
+    ]
+   },
+   {
+    "t": 921.45,
+    "q": 21,
+    "n": 4,
+    "answer": 3,
+    "labels": [
+     "A",
+     "B",
+     "C",
+     "D"
+    ]
+   },
+   {
+    "t": 970.06,
+    "q": 22,
+    "n": 4,
+    "answer": 2,
+    "labels": [
+     "A",
+     "B",
+     "C",
+     "D"
+    ]
+   },
+   {
+    "t": 1018.32,
+    "q": 23,
+    "n": 4,
+    "answer": 3,
+    "labels": [
+     "A",
+     "B",
+     "C",
+     "D"
+    ]
+   },
+   {
+    "t": 1048.63,
+    "q": 24,
+    "n": 2,
+    "answer": 0,
+    "labels": [
+     "True",
+     "False"
+    ]
+   },
+   {
+    "t": 1088.44,
+    "q": 25,
+    "n": 2,
+    "answer": 1,
+    "labels": [
+     "True",
+     "False"
+    ]
+   },
+   {
+    "t": 1120.56,
+    "q": 26,
+    "n": 2,
+    "answer": 1,
+    "labels": [
+     "True",
+     "False"
+    ]
+   },
+   {
+    "t": 1161.35,
+    "q": 27,
+    "n": 2,
+    "answer": 1,
+    "labels": [
+     "True",
+     "False"
+    ]
+   },
+   {
+    "t": 1199.28,
+    "q": 28,
+    "n": 5,
+    "answer": 2,
+    "labels": [
+     "A",
+     "B",
+     "C",
+     "D",
+     "E"
+    ]
+   },
+   {
+    "t": 1259.93,
+    "q": 29,
+    "n": 4,
+    "answer": 2,
+    "labels": [
+     "A",
+     "B",
+     "C",
+     "D"
+    ]
+   },
+   {
+    "t": 1299.6,
+    "q": 30,
+    "n": 5,
+    "answer": 2,
+    "labels": [
+     "A",
+     "B",
+     "C",
+     "D",
+     "E"
+    ]
+   },
+   {
+    "t": 1333.52,
+    "q": 31,
+    "n": 5,
+    "answer": 4,
+    "labels": [
+     "A",
+     "B",
+     "C",
+     "D",
+     "E"
+    ]
+   },
+   {
+    "t": 1374.15,
+    "q": 32,
+    "n": 5,
+    "answer": 3,
+    "labels": [
+     "A",
+     "B",
+     "C",
+     "D",
+     "E"
+    ]
+   },
+   {
+    "t": 1400.44,
+    "q": 33,
+    "n": 2,
+    "answer": 1,
+    "labels": [
+     "True",
+     "False"
+    ]
+   },
+   {
+    "t": 1456.35,
+    "q": 34,
+    "n": 5,
+    "answer": 4,
+    "labels": [
+     "A",
+     "B",
+     "C",
+     "D",
+     "E"
+    ]
+   },
+   {
+    "t": 1500.06,
+    "q": 35,
+    "n": 5,
+    "answer": 4,
+    "labels": [
+     "A",
+     "B",
+     "C",
+     "D",
+     "E"
+    ]
+   },
+   {
+    "t": 1541.77,
+    "q": 36,
+    "n": 2,
+    "answer": 1,
+    "labels": [
+     "True",
+     "False"
+    ]
+   },
+   {
+    "t": 1581.8,
+    "q": 37,
+    "n": 2,
+    "answer": 1,
+    "labels": [
+     "True",
+     "False"
+    ]
+   },
+   {
+    "t": 1619.72,
+    "q": 38,
+    "n": 5,
+    "answer": 3,
+    "labels": [
+     "A",
+     "B",
+     "C",
+     "D",
+     "E"
+    ]
+   }
+  ]
+ },
+ {
   "id": "quiz-pr-1",
   "title": "Samplex Quiz: Marriage Settlements & Donations",
   "range": "FC 74–87 · 33 samplex questions",
