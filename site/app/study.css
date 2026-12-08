@@ -188,6 +188,7 @@ mark.hl.fresh{animation:hlIn .55s cubic-bezier(.2,.8,.2,1)}
 /* printing: only #printRoot shows; each sheet fills one page (font size fitted by study.js) */
 #printRoot{display:none}
 @media print{
+  #rdDock,#hlbar,#hledit,#rdPanel{display:none!important}
   body.printing>*:not(#printRoot){display:none!important}
   body.printing{background:#fff!important}
   body.printing #printRoot{display:block}
