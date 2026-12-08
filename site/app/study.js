@@ -434,6 +434,32 @@ $("svX").onclick=closeSheet;
 $("svPdf").onclick=()=>savePdf(svSec,$("svPdf"));$("svPdfAll").onclick=()=>savePdf("all",$("svPdfAll"));
 window.prepSheets=prepSheets;
 
+/* ---------- 5. written problems: the reviewer's Q&A boxes and drills, moved to the Quiz tab (app/probs.py) ---------- */
+const PROBS=(()=>{const d=document.createElement("div");d.append($("probs").content.cloneNode(true));
+  const m={};d.querySelectorAll(".pb-sec").forEach(x=>{m[x.dataset.sec]=x});return m})();
+const probCount=id=>{const x=PROBS[id];return x?x.querySelectorAll(".ex").length+x.querySelectorAll(".pb-g>ol>li").length:0};
+let pbSec=null;
+function openProbs(id){
+  const ids=SECS.map(s=>s.id).filter(i=>PROBS[i]);if(!ids.length)return;
+  pbSec=id&&PROBS[id]?id:(PROBS[pbSec]?pbSec:(PROBS[SECS[curSec].id]?SECS[curSec].id:ids[0]));
+  const opts=ids.map(i=>{const s=SECS.find(x=>x.id===i);return `<option value="${i}"${i===pbSec?" selected":""}>${esc0(s.dataset.title||i)} (${probCount(i)})</option>`}).join("");
+  openOvl("Written problems",`<div class="pb-tools"><select id="pbSel" aria-label="Topic">${opts}</select><button class="ghost" id="pbAll" type="button">Show all answers</button><span class="tiny" id="pbCt"></span></div><p class="tiny pb-note">Problems and worked questions from the reviewer. Try each one, then tap <b>Show answer</b>.</p><div id="pbBody"></div>`);
+  $("ovl").classList.add("wide");renderProbs();
+  $("pbSel").onchange=()=>{pbSec=$("pbSel").value;renderProbs()};
+  $("pbAll").onclick=()=>{const on=$("pbAll").textContent.startsWith("Show");$("pbBody").querySelectorAll(".ex").forEach(x=>x.classList.toggle("open",on));$("pbAll").textContent=on?"Hide all answers":"Show all answers";pbCt()};
+}
+function pbCt(){const all=$("pbBody").querySelectorAll(".ex").length,o=$("pbBody").querySelectorAll(".ex.open").length;$("pbCt").textContent=all?`${o} of ${all} answers shown`:""}
+function renderProbs(){
+  const b=$("pbBody");b.innerHTML="";b.append(PROBS[pbSec].cloneNode(true));
+  b.querySelectorAll(".ex").forEach((x,i)=>{const a=x.querySelector(".a");if(!a)return;
+    const bt=document.createElement("button");bt.type="button";bt.className="ghost pb-show";bt.textContent="Show answer";a.before(bt)});
+  b.scrollTop=0;$("ovl").scrollTop=0;$("pbAll").textContent="Show all answers";pbCt();
+}
+$("ovl").addEventListener("click",e=>{const bt=e.target.closest(".pb-show");if(!bt)return;const x=bt.closest(".ex");x.classList.toggle("open");bt.textContent=x.classList.contains("open")?"Hide answer":"Show answer";pbCt()});
+(function(){const n=SECS.reduce((t,s)=>t+probCount(s.id),0);if(!n)return;
+  const b=document.createElement("button");b.className="ghost";b.id="probsBtn";b.type="button";b.title="Practice problems and worked questions, with answers you reveal one at a time";
+  b.innerHTML=`Written problems <em>${n}</em>`;$("browseBtn").before(b);b.onclick=()=>openProbs();})();
+
 /* ---------- reviewer tools row, Esc, init ---------- */
 (function initTools(){
   const row=document.createElement("div");row.className="rtools uichrome";

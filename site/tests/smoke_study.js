@@ -19,6 +19,16 @@ for(const [w,scheme] of [[400,'light'],[1280,'dark']]){
   const un=await p.evaluate(()=>({n:document.querySelectorAll('#rcontent .note.uribe.tn').length,all:document.querySelectorAll('#rcontent .note.uribe').length,k:document.querySelectorAll('#rcontent .note.uribe .tl-k').length,
     qa:(()=>{const el=[...document.querySelectorAll('#rcontent .note.uribe')].find(n=>n.textContent.includes('De Borja variations'));return el?[...el.querySelectorAll('.tl-k')].map(x=>x.textContent).join('|'):''})()}));
   ok(un.n>=170&&un.k>=40&&/PROBLEM|Problem/.test(un.qa)&&/Answer/i.test(un.qa),`${w}: professor notes restructured ${JSON.stringify(un)}`);
+  // written problems moved out of the reviewer; sorters are one-card decks
+  ok(await p.evaluate(()=>document.querySelectorAll('#rcontent .ex').length===0&&document.querySelectorAll('#rcontent .sorter.deck').length>=30),`${w}: no Q&A boxes left in the reviewer; sorters are decks`);
+  const dk2=await p.evaluate(()=>{const S=document.querySelector('#rcontent .sorter');const v=S.closest('section.rv');openSec(SECS.indexOf(v),false);
+    const vis=()=>[...S.querySelectorAll('.sit')].filter(x=>x.offsetParent).length;const a=vis();S.querySelector('.sit.cur .sbtn button').click();S.querySelector('.sit.cur [data-next]').click();
+    return {a,b:vis(),cur:[...S.querySelectorAll('.sit')].findIndex(x=>x.classList.contains('cur'))}});
+  ok(dk2.a===1&&dk2.b===1&&dk2.cur===1,`${w}: sorter shows one card and Next moves on ${JSON.stringify(dk2)}`);
+  await p.click('#tabQuiz');await p.click('#probsBtn');
+  const pb=await p.evaluate(()=>({n:document.querySelectorAll('#pbBody .ex').length,hid:getComputedStyle(document.querySelector('#pbBody .ex .a')).display}));
+  await p.click('#pbBody .pb-show');ok(pb.n>0&&pb.hid==='none'&&await p.evaluate(()=>getComputedStyle(document.querySelector('#pbBody .ex .a')).display==='block'),`${w}: Written problems in the Quiz tab, answers hidden until shown (${pb.n})`);
+  await p.keyboard.press('Escape');await p.click('#tabRev');
   // reading settings
   await p.click('#rdBtn');ok(await p.isVisible('#rdPanel'),`${w}: Aa opens reading settings`);
   const fs0=await p.evaluate(()=>parseFloat(getComputedStyle(document.documentElement).fontSize));

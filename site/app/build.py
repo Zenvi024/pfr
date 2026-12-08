@@ -21,6 +21,7 @@ from codal_link import mark_text, link_html, tag_codal_blocks
 from traps import structure_traps
 from tol import structure_notes
 from onepager import sheet
+from probs import pull as pull_probs, template as probs_template
 import shutil
 ap = argparse.ArgumentParser(); ap.add_argument('--data', default='example_data'); ap.add_argument('--out', default='build/site.html')
 A = ap.parse_args()
@@ -55,6 +56,12 @@ rev_files = sorted(glob.glob(os.path.join(A.data, 'reviewer', '*.html')))
 rev_trp = {f: structure_traps(open(f).read()) for f in rev_files}
 # Tolentino and professor notes laid out for reading (tol.py); the summary sheets keep working from rev_trp
 rev_src = {f: structure_notes(rev_trp[f], cfg.get('profLabel', 'Professor')) for f in rev_files}
+# written practice items (Q&A boxes, drills) leave the reviewer for the Quiz tab's "Written problems" (probs.py)
+probs = {}
+for f in rev_files:
+    src = rev_src[f]
+    rev_src[f], probs[f] = pull_probs(src)
+probs_html = probs_template([(f, (rev_trp[f], probs[f])) for f in rev_files], lambda h, f: link_html(h, os.path.basename(f), codal))
 rev = '\n'.join(link_html(tag_codal_blocks(rev_src[f], os.path.basename(f)), os.path.basename(f), codal) for f in rev_files)
 # summary sheets: one compact page per section, built from the section's checklist, traps, cases (onepager.py)
 sheets = '\n'.join(link_html(sheet(rev_trp[f])[1], os.path.basename(f), codal) for f in rev_files)
@@ -89,7 +96,7 @@ t = t.replace('__VIDEOCSS__', open(os.path.join(vd, 'video.css')).read()).replac
 t = t.replace('__VIDEOJS__', open(os.path.join(vd, 'video.js')).read().replace('__VIDEOS__', J(vids)))
 t = t.replace('__VIZCSS__', open(os.path.join(here, 'viz.css')).read()).replace('__VIZJS__', open(os.path.join(here, 'viz.js')).read())
 t = t.replace('__STUDYCSS__', open(os.path.join(here, 'study.css')).read()).replace('__STUDYHTML__', open(os.path.join(here, 'study.html')).read())
-t = t.replace('__STUDYJS__', open(os.path.join(here, 'study.js')).read()).replace('__SHEETS__', sheets)
+t = t.replace('__STUDYJS__', open(os.path.join(here, 'study.js')).read()).replace('__SHEETS__', sheets).replace('__PROBS__', probs_html)
 # fonts the reading panel offers that Google Fonts lacks (OpenDyslexic, SIL OFL) ship next to the page
 fd = os.path.join(os.path.dirname(os.path.abspath(A.out)), 'fonts'); os.makedirs(fd, exist_ok=True)
 for f in glob.glob(os.path.join(here, 'fonts', '*')): shutil.copy(f, fd)

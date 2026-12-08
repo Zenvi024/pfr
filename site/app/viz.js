@@ -30,21 +30,35 @@ document.querySelectorAll("#rcontent .tree[data-walk]").forEach(T=>{
     T.classList.toggle("walking",walk);bar.querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",x===b));if(walk){hist=[root];render()}});
 });
 
-/* sorters: tap a bucket for each item, then see why */
+/* sorters: one card at a time (a deck); tap a bucket, see why, go on; a score card at the end.
+   "Show all" lays every card out at once (the old list view). */
 document.querySelectorAll("#rcontent .sorter").forEach(S=>{
-  const B=S.dataset.b.split("|"),items=[...S.querySelectorAll(".sit")];
+  const B=S.dataset.b.split("|"),items=[...S.querySelectorAll(".sit")],n=items.length;
+  let cur=0;S.classList.add("deck");
   const sc=document.createElement("div");sc.className="sscore";S.prepend(sc);
-  const upd=()=>{const d=items.filter(x=>x.classList.contains("done")),r=d.filter(x=>x.classList.contains("right"));
-    sc.innerHTML=`<span>${r.length} right · ${d.length} of ${items.length} answered</span>${d.length?'<button type="button" class="ghost" data-reset>Reset</button>':""}`};
-  items.forEach(it=>{const bx=document.createElement("div");bx.className="sbtn";
+  const dots=document.createElement("div");dots.className="sdots";sc.after(dots);
+  const end=document.createElement("div");end.className="send";S.append(end);
+  const done=()=>items.filter(x=>x.classList.contains("done")),right=()=>done().filter(x=>x.classList.contains("right"));
+  const show=i=>{cur=i;items.forEach((x,j)=>x.classList.toggle("cur",j===i));end.classList.toggle("cur",i>=n);upd()};
+  const upd=()=>{const d=done().length,r=right().length,deck=S.classList.contains("deck");
+    sc.innerHTML=`<span>${r} right · ${d} of ${n} answered</span><span class="sact"><button type="button" class="ghost" data-mode>${deck?"Show all":"One at a time"}</button>${d?'<button type="button" class="ghost" data-reset>Reset</button>':""}</span>`;
+    dots.innerHTML=items.map((x,j)=>`<button type="button" data-go="${j}" class="${x.classList.contains("right")?"r":x.classList.contains("wrong")?"w":""}${j===cur&&deck?" on":""}" aria-label="Item ${j+1}${x.classList.contains("done")?(x.classList.contains("right")?", right":", wrong"):""}"></button>`).join("");
+    end.innerHTML=`<b>${r} of ${n} right</b><span>${r===n?"All correct.":d<n?`${n-d} not answered yet.`:"Tap a dot to look at any card again."}</span><span class="sact"><button type="button" class="ghost" data-review>Review all</button><button type="button" class="primary" data-reset>Try again</button></span>`};
+  items.forEach((it,i)=>{const bx=document.createElement("div");bx.className="sbtn";
     bx.innerHTML=B.map((b,j)=>`<button type="button" data-j="${j}">${esc(b)}</button>`).join("");
     it.querySelector("p").after(bx);
+    const nx=document.createElement("div");nx.className="snext";nx.innerHTML=`<span class="sno">${i+1} / ${n}</span><button type="button" class="ghost" data-next>${i<n-1?"Next →":"See score"}</button>`;it.append(nx);
     bx.addEventListener("click",e=>{const b=e.target.closest("[data-j]");if(!b||it.classList.contains("done"))return;
       const ok=+b.dataset.j===+it.dataset.a;it.classList.add("done",ok?"right":"wrong");b.classList.add(ok?"ok":"bad");
-      if(!ok)bx.querySelector(`[data-j="${it.dataset.a}"]`).classList.add("ok");upd()})});
-  sc.addEventListener("click",e=>{if(!e.target.closest("[data-reset]"))return;
-    items.forEach(it=>{it.classList.remove("done","right","wrong");it.querySelectorAll(".ok,.bad").forEach(b=>b.classList.remove("ok","bad"))});upd()});
-  upd();
+      if(!ok)bx.querySelector(`[data-j="${it.dataset.a}"]`).classList.add("ok");upd();
+      if(S.classList.contains("deck"))nx.querySelector("[data-next]").focus({preventScroll:true})})});
+  S.addEventListener("click",e=>{const t=e.target.closest("button");if(!t)return;
+    if(t.dataset.next!==undefined){const nxt=items.findIndex((x,j)=>j>cur&&!x.classList.contains("done"));show(nxt<0?(done().length===n?n:items.findIndex(x=>!x.classList.contains("done"))):nxt)}
+    else if(t.dataset.go!==undefined){S.classList.add("deck");show(+t.dataset.go)}
+    else if(t.dataset.mode!==undefined){S.classList.toggle("deck");show(cur>=n?0:cur)}
+    else if(t.dataset.review!==undefined){S.classList.remove("deck");show(0)}
+    else if(t.dataset.reset!==undefined){items.forEach(it=>{it.classList.remove("done","right","wrong");it.querySelectorAll(".ok,.bad").forEach(b=>b.classList.remove("ok","bad"))});S.classList.add("deck");show(0)}});
+  show(0);
 });
 
 /* calculators */

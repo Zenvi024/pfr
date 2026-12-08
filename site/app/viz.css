@@ -122,6 +122,25 @@
 .sorter .sit.done.right{border-color:var(--good)} .sorter .sit.done.wrong{border-color:var(--bad)}
 .sorter .sscore{font:600 .78rem var(--mono);color:var(--muted);margin:2px 0 10px;display:flex;gap:10px;align-items:center;flex-wrap:wrap}
 .sorter .sscore button{padding:3px 9px;font-size:.75rem}
+.sorter .sact{display:inline-flex;gap:6px;margin-left:auto}
+.sorter .snext,.sorter .send,.sorter .sdots{display:none}
+.sorter.deck .sit{display:none}
+.sorter.deck .sit.cur{display:block;margin-bottom:0;animation:sIn .22s ease-out}
+@keyframes sIn{from{opacity:0;transform:translateX(10px)}}
+.sorter.deck .sit p{font-size:.98rem;margin-bottom:10px}
+.sorter.deck .sbtn button{padding:7px 14px;font-size:.84rem}
+.sorter.deck .snext{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-top:10px}
+.sorter .sno{font:500 .72rem var(--mono);color:var(--muted)}
+.sorter.deck .sit:not(.done) .snext button{visibility:hidden}
+.sorter .snext button{padding:5px 12px;font-size:.8rem}
+.sorter.deck .sdots{display:flex;flex-wrap:wrap;gap:5px;margin:-4px 0 10px}
+.sorter .sdots button{width:11px;height:11px;padding:0;border-radius:50%;border:1px solid var(--line);background:var(--surface)}
+.sorter .sdots button.r{background:var(--good);border-color:var(--good)} .sorter .sdots button.w{background:var(--bad);border-color:var(--bad)}
+.sorter .sdots button.on{box-shadow:0 0 0 2px var(--bg),0 0 0 4px var(--accent)}
+.sorter.deck .send.cur{display:flex;flex-direction:column;align-items:flex-start;gap:6px;border:1px solid var(--line);border-radius:8px;padding:14px;background:var(--bg);animation:sIn .22s ease-out}
+.sorter .send b{font:700 1.15rem var(--display)} .sorter .send span{font-size:.88rem;color:var(--muted)}
+.sorter .send .sact{margin:4px 0 0}
+@media (prefers-reduced-motion: reduce){.sorter .sit.cur,.sorter .send.cur{animation:none}}
 
 /* calculators */
 .calc .crow{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:10px}

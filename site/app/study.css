@@ -201,3 +201,23 @@ mark.hl.fresh{animation:hlIn .55s cubic-bezier(.2,.8,.2,1)}
 #printRoot .sheet .sh-b{columns:3;column-gap:12px;column-fill:balance}
 #printRoot .sheet li,#printRoot .sheet p{line-height:1.3}
 #ovl.wide .ovl-card{width:min(1040px,100%)}
+/* written problems (Quiz tab) */
+.pb-tools{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:6px}
+.pb-tools select{flex:1 1 260px;min-width:0}
+.pb-note{margin:0 0 12px;color:var(--muted)}
+#pbBody .pb-g{margin-bottom:18px}
+#pbBody .pb-g>h4{font:600 .74rem/1.3 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--accent);margin:0 0 8px}
+#pbBody .ex{border:1px solid var(--line);border-radius:9px;margin:0 0 10px;overflow:hidden;background:var(--surface)}
+#pbBody .ex .q{margin:0;padding:11px 14px;font-family:var(--display);line-height:calc(1.6*var(--lhm,1))}
+#pbBody .ex .a{display:none;margin:0;padding:10px 14px 12px;border-top:1px dashed var(--line);background:var(--bg);font-size:.95rem;line-height:calc(1.6*var(--lhm,1))}
+#pbBody .ex.open .a{display:block;animation:pbIn .25s ease-out}
+@keyframes pbIn{from{opacity:0;transform:translateY(-4px)}}
+#pbBody .pb-show{margin:0 14px 11px;padding:5px 12px;font-size:.8rem}
+#pbBody .ex.open .pb-show{margin-top:10px}
+#pbBody .ex.open .pb-show{order:2}
+#pbBody .ex{display:flex;flex-direction:column}
+#pbBody .ex.open .a{order:3}
+#pbBody ol{padding-left:1.4em} #pbBody li{margin-bottom:6px}
+body:has(#ovl:not([hidden])) #cpop{z-index:75}
+#probsBtn em{font:500 .72rem var(--mono);font-style:normal;color:var(--muted);margin-left:4px}
+#pbBody .pb-show{align-self:flex-start}
