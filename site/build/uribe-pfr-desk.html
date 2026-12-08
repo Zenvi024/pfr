@@ -193,10 +193,16 @@ body.rev .top,body.vid .top{max-width:1180px}
 .rprog{height:2px;background:var(--line);border-radius:1px;overflow:hidden}
 .rprog i{display:block;height:100%;width:0;background:var(--accent)}
 .rv h3{scroll-margin-top:72px}
-#rcontent.blurmode .bl:not(.shown){color:transparent!important;background:color-mix(in srgb,var(--muted) 26%,transparent);border-radius:3px;cursor:pointer;user-select:none;-webkit-user-select:none;-webkit-box-decoration-break:clone;box-decoration-break:clone}
-#rcontent.blurmode .bl:not(.shown) *{color:transparent!important}
-#rcontent.blurmode .bl:not(.shown):hover{background:color-mix(in srgb,var(--accent) 30%,transparent)}
-#rcontent.blurmode .bl.shown{background:var(--warn-soft);border-radius:3px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+/* blur mode: key terms are frosted (a real blur, not hidden), and come into focus with a short glow when tapped */
+#rcontent.blurmode .bl{border-radius:4px;-webkit-box-decoration-break:clone;box-decoration-break:clone;transition:filter .55s cubic-bezier(.2,.8,.2,1),opacity .55s ease,background-color .5s ease,box-shadow .5s ease}
+#rcontent.blurmode .bl:not(.shown){filter:blur(.3em);opacity:.62;background:color-mix(in srgb,var(--muted) 24%,transparent);cursor:pointer;user-select:none;-webkit-user-select:none}
+#rcontent.blurmode .bl:not(.shown):hover{opacity:.8;background:color-mix(in srgb,var(--accent) 30%,transparent)}
+#rcontent.blurmode .bl.shown{background:var(--warn-soft);animation:blReveal .8s cubic-bezier(.2,.8,.2,1)}
+@keyframes blReveal{0%{background:color-mix(in srgb,var(--accent) 34%,transparent);box-shadow:0 0 0 4px color-mix(in srgb,var(--accent) 22%,transparent)}55%{box-shadow:0 0 0 2px color-mix(in srgb,var(--warn) 25%,transparent)}100%{background:var(--warn-soft);box-shadow:0 0 0 0 transparent}}
+#blurCt.bump{animation:ctBump .35s ease}
+@keyframes ctBump{40%{color:var(--accent);transform:scale(1.08)}}
+#blurCt{display:inline-block}
+@media (prefers-reduced-motion: reduce){#rcontent.blurmode .bl{transition:none}#rcontent.blurmode .bl.shown,#blurCt.bump{animation:none}}
 @media (max-width:520px){.blurct{display:none}.mtoc a{max-width:20ch}}
 
 /* quiz-trap notes, restructured by app/traps.py: label + source tag, one bullet per claim, verdict badges */
@@ -253,7 +259,7 @@ div.tp-why::before{content:"↳";position:absolute;left:2px;top:0;color:var(--wa
 .gsin svg{flex:none;color:var(--muted)}
 .gsin input{flex:1;min-width:0;border:0;background:transparent;color:var(--ink);font:inherit;padding:10px 0;outline:none}
 kbd,.kh{font:500 .7rem/1 var(--mono);border:1px solid var(--line);border-bottom-width:2px;border-radius:4px;padding:2px 5px;color:var(--muted);background:var(--bg)}
-#gsres{position:absolute;left:0;right:0;top:calc(100% + 6px);z-index:55;background:var(--surface);border:1px solid var(--line);border-radius:10px;box-shadow:0 12px 36px rgba(0,0,0,.16);max-height:min(70vh,640px);overflow:auto;padding:6px 0 10px;overscroll-behavior:contain}
+#gsres{position:absolute;left:0;right:0;top:calc(100% + 6px);z-index:59;background:var(--surface);border:1px solid var(--line);border-radius:10px;box-shadow:0 12px 36px rgba(0,0,0,.16);max-height:min(70vh,640px);overflow:auto;padding:6px 0 10px;overscroll-behavior:contain}
 #gsres .gs-g{font:500 .68rem/1 var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--muted);padding:12px 14px 6px;display:flex;justify-content:space-between;gap:8px}
 #gsres .gs-g button{padding:0;border:0;background:none;color:var(--accent);font:inherit;letter-spacing:0;text-transform:none;font-size:.74rem}
 #gsres .gs-r{display:block;width:100%;text-align:left;border:0;border-radius:0;background:transparent;padding:8px 14px;line-height:1.45;font-size:.88rem}
@@ -570,11 +576,51 @@ body{font-size:calc(15px*var(--rs,1))}
 .stem,.stmts p,.choice,.expl p,#cpop .cp-txt p,.tp-c{letter-spacing:var(--ls,0)}
 .stem{line-height:calc(1.6*var(--lhm,1))} .expl p{line-height:calc(1.6*var(--lhm,1))} #cpop .cp-txt p{line-height:calc(1.6*var(--lhm,1))}
 body.rd-wide .rwrap{max-width:1320px} body.rd-wide.rev .top{max-width:1320px}
-.gsrow{display:flex;gap:8px;align-items:stretch}
-.gsrow .gsin{flex:1;min-width:0}
-#rdBtn{flex:none;font:600 1rem/1 var(--display);padding:0 13px;border-radius:9px}
-#rdBtn[aria-expanded="true"]{border-color:var(--accent);background:var(--accent-soft);color:var(--accent)}
-.sp-pop{position:absolute;z-index:58;right:0;top:calc(100% + 6px);width:min(420px,calc(100vw - 32px));background:var(--surface);border:1px solid var(--line);border-radius:12px;box-shadow:0 12px 36px rgba(0,0,0,.18);padding:14px 16px 12px;display:flex;flex-direction:column;gap:12px;max-height:min(80vh,720px);overflow:auto}
+/* floating Aa dock (bottom right) and its panel: a popover above it, a bottom sheet on phones */
+#rdDock{position:fixed;z-index:57;right:max(16px,env(safe-area-inset-right));bottom:max(16px,env(safe-area-inset-bottom));display:flex;gap:8px;align-items:center;font-size:15px}
+body.vid #rdDock,body.printing #rdDock{display:none}
+#rdBtn{position:relative;width:50px;height:50px;padding:0;border-radius:50%;display:grid;place-items:center;background:var(--surface);color:var(--ink);border:1px solid var(--line);box-shadow:0 6px 20px rgba(0,0,0,.14),0 1px 3px rgba(0,0,0,.08);transition:transform .16s ease,box-shadow .16s ease,background-color .16s ease,color .16s ease}
+#rdBtn .aa{font:700 18px/1 var(--display);letter-spacing:-.01em}
+#rdBtn:hover{transform:translateY(-2px);box-shadow:0 10px 26px rgba(0,0,0,.18),0 2px 4px rgba(0,0,0,.08);border-color:var(--accent)}
+#rdBtn:active{transform:translateY(0) scale(.96)}
+#rdBtn[aria-expanded="true"]{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+#rdBtn .dots{position:absolute;top:-1px;right:-1px;display:flex;gap:2px}
+#rdBtn .dots i{display:none;width:12px;height:12px;border-radius:50%;border:2px solid var(--bg)}
+#rdBtn .dot-f{background:var(--accent)} #rdBtn .dot-b{background:var(--warn)}
+#rdBtn.m-f .dot-f,#rdBtn.m-b .dot-b{display:block}
+#dockExit{display:none;align-items:center;gap:6px;height:38px;padding:0 14px;border-radius:999px;font-size:13px;background:var(--surface);box-shadow:0 6px 20px rgba(0,0,0,.12)}
+body.reading.rev #dockExit{display:inline-flex}
+@media (hover:none){#dockExit kbd,.mode kbd{display:none}}
+.sp-pop{position:fixed;z-index:58;right:max(16px,env(safe-area-inset-right));bottom:calc(max(16px,env(safe-area-inset-bottom)) + 62px);width:min(420px,calc(100vw - 32px));background:var(--surface);border:1px solid var(--line);border-radius:14px;box-shadow:0 18px 48px rgba(0,0,0,.22),0 2px 6px rgba(0,0,0,.08);padding:14px 16px 12px;display:flex;flex-direction:column;gap:12px;max-height:min(calc(100vh - 110px),720px);overflow:auto;overscroll-behavior:contain;transform-origin:calc(100% - 25px) 100%;animation:spIn .2s cubic-bezier(.2,.8,.2,1)}
+@keyframes spIn{from{opacity:0;transform:translateY(10px) scale(.96)}}
+.sp-grab{display:none}
+@media (max-width:600px){
+  .sp-pop{left:0;right:0;bottom:0;width:auto;border-radius:18px 18px 0 0;border-width:1px 0 0;max-height:84vh;padding:6px 16px calc(14px + env(safe-area-inset-bottom));animation:sheetIn .26s cubic-bezier(.2,.8,.2,1)}
+  @keyframes sheetIn{from{transform:translateY(100%)}}
+  .sp-grab{display:block;width:40px;height:4px;border-radius:2px;background:var(--line);margin:4px auto 0;flex:none}
+}
+/* focus + blur switches */
+.sp-modes{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+@media (max-width:420px){.sp-modes{grid-template-columns:1fr}}
+.mode{display:flex;align-items:flex-start;justify-content:space-between;gap:10px;text-align:left;padding:10px 11px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);transition:border-color .15s,background-color .15s}
+.mode .mt{display:flex;flex-direction:column;gap:3px;min-width:0}
+.mode b{font:600 .86rem/1.2 var(--body);display:flex;gap:6px;align-items:center}
+.mode kbd{font-size:.66rem;padding:1px 5px}
+.mode small{font-size:.72rem;line-height:1.3;color:var(--muted)}
+.mode .tog{flex:none;width:32px;height:18px;border-radius:9px;background:var(--line);position:relative;margin-top:1px;transition:background-color .18s}
+.mode .tog i{position:absolute;top:2px;left:2px;width:14px;height:14px;border-radius:50%;background:#fff;box-shadow:0 1px 2px rgba(0,0,0,.25);transition:transform .18s cubic-bezier(.2,.8,.2,1)}
+.mode[aria-checked="true"]{border-color:var(--accent);background:var(--accent-soft)}
+.mode[aria-checked="true"] .tog{background:var(--accent)}
+.mode[aria-checked="true"] .tog i{transform:translateX(14px)}
+#mdBlur[aria-checked="true"]{border-color:var(--warn);background:var(--warn-soft)}
+#mdBlur[aria-checked="true"] .tog{background:var(--warn)}
+.mode:disabled{opacity:.55;cursor:default}
+.mode:not(:disabled):hover{border-color:var(--accent)}
+/* focus (reading) mode in the reviewer: only the text, centred */
+body.reading.rev .top,body.reading.rev footer,body.reading.rev .rside,body.reading.rev .legend,body.reading.rev .rtools,body.reading.rev .rbar{display:none}
+body.reading.rev .rwrap{display:block;max-width:none;padding-top:max(3vh,12px)}
+body.reading.rev .rmain{font-size:1rem;max-width:var(--measure,74ch);margin-inline:auto}
+body.reading.rev .rpager{margin-bottom:56px}
 .sp-h,.sp-f{display:flex;align-items:center;justify-content:space-between;gap:10px}
 .sp-h b{font:700 1rem var(--display)}
 .sp-h button,.sp-f button{padding:5px 10px;font-size:.8rem}
@@ -608,6 +654,13 @@ mark.hl.act{outline:2px solid var(--accent);outline-offset:1px}
 .sw{width:24px;height:24px;padding:0;border-radius:50%;border:2px solid var(--surface);box-shadow:0 0 0 1px var(--line)}
 .sw-y{background:#ffd84d} .sw-g{background:#7ee0a1} .sw-b{background:#8fc3ff} .sw-p{background:#ff9cc7}
 .sw[aria-pressed="true"]{box-shadow:0 0 0 2px var(--ink)}
+.sw{display:grid;place-items:center}
+.sw .k{font:700 10px/1 var(--mono);color:rgba(0,0,0,.55)}
+#hlbar .hl-nb kbd{font-size:.62rem;padding:0 4px;margin-left:3px}
+@media (hover:none){.sw .k,#hlbar .hl-nb kbd{display:none}}
+mark.hl.fresh{animation:hlIn .55s cubic-bezier(.2,.8,.2,1)}
+@keyframes hlIn{from{background-color:transparent;box-shadow:0 2px 0 0 var(--accent)}}
+@media (prefers-reduced-motion: reduce){mark.hl.fresh{animation:none}}
 #hlbar{position:fixed;z-index:62;display:flex;gap:6px;align-items:center;background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:5px 6px 5px 8px;box-shadow:0 8px 24px rgba(0,0,0,.18)}
 #hlbar[hidden]{display:none}
 #hlbar .hl-nb{padding:4px 10px;font-size:.78rem;border-radius:999px}
@@ -697,6 +750,7 @@ mark.hl.act{outline:2px solid var(--accent);outline-offset:1px}
 /* printing: only #printRoot shows; each sheet fills one page (font size fitted by study.js) */
 #printRoot{display:none}
 @media print{
+  #rdDock,#hlbar,#hledit,#rdPanel{display:none!important}
   body.printing>*:not(#printRoot){display:none!important}
   body.printing{background:#fff!important}
   body.printing #printRoot{display:block}
@@ -9914,7 +9968,12 @@ Start with "No," then give the articles.</aside>
 <button class="ghost" id="focusExit">Exit focus <kbd>Esc</kbd></button>
 <!-- study tools (study.js): reading panel, highlighter bar + note editor, summary-sheet viewer, print root -->
 <div id="rdPanel" class="sp-pop" hidden role="dialog" aria-label="Reading settings">
+  <div class="sp-grab" aria-hidden="true"></div>
   <div class="sp-h"><b>Reading settings</b><button class="ghost" id="rdX" aria-label="Close">Close <kbd>Esc</kbd></button></div>
+  <div class="sp-modes" id="rdModes">
+    <button type="button" class="mode" id="mdFocus" role="switch" aria-checked="false"><span class="mt"><b>Focus mode <kbd>F</kbd></b><small id="mdFocusS">Only the text: hides the header, sidebar and tools</small></span><span class="tog" aria-hidden="true"><i></i></span></button>
+    <button type="button" class="mode" id="mdBlur" role="switch" aria-checked="false"><span class="mt"><b>Blur mode <kbd>B</kbd></b><small id="mdBlurS">Hides key terms, case names and numbers; tap one to recall it</small></span><span class="tog" aria-hidden="true"><i></i></span></button>
+  </div>
   <div class="sp-row"><span class="sp-k">Text size</span>
     <div class="sp-ctl"><button class="ghost" data-rd="size" data-v="-1" aria-label="Smaller text">A−</button><input type="range" id="rdSize" min="85" max="150" step="5" aria-label="Text size"><output id="rdSizeV"></output><button class="ghost" data-rd="size" data-v="1" aria-label="Larger text">A+</button></div></div>
   <div class="sp-row"><span class="sp-k">Line width</span><div class="seg" data-set="measure"><button data-v="60">Narrow</button><button data-v="74">Medium</button><button data-v="90">Wide</button><button data-v="0">Full</button></div></div>
@@ -9925,11 +9984,12 @@ Start with "No," then give the articles.</aside>
   <p class="sp-prev" id="rdPrev">Art. 36. A marriage contracted by any party who, at the time of the celebration, was <b>psychologically incapacitated</b> to comply with the essential marital obligations of marriage, shall likewise be <b>void</b>.</p>
   <div class="sp-f"><span class="tiny">Applies to the reviewer, quiz text and pop-ups. Saved on this device.</span><button class="ghost" id="rdReset">Reset</button></div>
 </div>
-<div id="hlbar" hidden role="toolbar" aria-label="Highlight the selected text">
-  <button data-c="y" class="sw sw-y" aria-label="Highlight yellow" title="Yellow"></button><button data-c="g" class="sw sw-g" aria-label="Highlight green" title="Green"></button><button data-c="b" class="sw sw-b" aria-label="Highlight blue" title="Blue"></button><button data-c="p" class="sw sw-p" aria-label="Highlight pink" title="Pink"></button><button data-note="1" class="hl-nb" title="Highlight and add a note">Note</button>
+<div id="rdDock" class="uichrome"><button class="ghost" id="dockExit" type="button" title="Leave focus mode (Esc or F)">Exit focus <kbd>Esc</kbd></button><button id="rdBtn" type="button" title="Reading settings, focus mode and blur mode" aria-label="Reading settings" aria-expanded="false" aria-controls="rdPanel"><span class="aa">Aa</span><span class="dots" aria-hidden="true"><i class="dot-f"></i><i class="dot-b"></i></span></button></div>
+<div id="hlbar" hidden role="toolbar" aria-label="Highlight the selected text (keys 1 to 4, N for a note)">
+  <button data-c="y" class="sw sw-y" aria-label="Highlight yellow (1)" title="Yellow · 1"><span class="k">1</span></button><button data-c="g" class="sw sw-g" aria-label="Highlight green (2)" title="Green · 2"><span class="k">2</span></button><button data-c="b" class="sw sw-b" aria-label="Highlight blue (3)" title="Blue · 3"><span class="k">3</span></button><button data-c="p" class="sw sw-p" aria-label="Highlight pink (4)" title="Pink · 4"><span class="k">4</span></button><button data-note="1" class="hl-nb" title="Highlight and add a note · N">Note <kbd>N</kbd></button>
 </div>
 <div id="hledit" hidden role="dialog" aria-label="Highlight">
-  <div class="he-top"><span class="he-sw"><button data-c="y" class="sw sw-y" aria-label="Yellow"></button><button data-c="g" class="sw sw-g" aria-label="Green"></button><button data-c="b" class="sw sw-b" aria-label="Blue"></button><button data-c="p" class="sw sw-p" aria-label="Pink"></button></span><button class="ghost" id="heDel">Remove</button><button class="ghost" id="heX" aria-label="Close">Done</button></div>
+  <div class="he-top"><span class="he-sw"><button data-c="y" class="sw sw-y" aria-label="Yellow (1)" title="Yellow · 1"><span class="k">1</span></button><button data-c="g" class="sw sw-g" aria-label="Green (2)" title="Green · 2"><span class="k">2</span></button><button data-c="b" class="sw sw-b" aria-label="Blue (3)" title="Blue · 3"><span class="k">3</span></button><button data-c="p" class="sw sw-p" aria-label="Pink (4)" title="Pink · 4"><span class="k">4</span></button></span><button class="ghost" id="heDel" title="Remove this highlight · Delete">Remove</button><button class="ghost" id="heX" aria-label="Close">Done</button></div>
   <textarea id="heNote" rows="3" placeholder="Add a note (saved automatically)"></textarea>
 </div>
 <div id="sheetView" hidden role="dialog" aria-modal="true" aria-labelledby="svT">
@@ -10672,7 +10732,10 @@ function applyBlur(){
 function updateBlurCt(){if(!BLUR)return;const all=SECS[curSec].querySelectorAll(".bl").length,shown=SECS[curSec].querySelectorAll(".bl.shown").length;$("blurCt").textContent=`${shown} of ${all} revealed`}
 $("blurBtn").onclick=()=>{BLUR=!BLUR;store.set("pfr_blur",BLUR);applyBlur()};
 $("blurReset").onclick=()=>{SECS[curSec].querySelectorAll(".bl.shown").forEach(x=>x.classList.remove("shown"));updateBlurCt()};
-$("rcontent").addEventListener("click",e=>{if(!BLUR)return;const el=e.target.closest(".bl:not(.shown)");if(!el)return;e.preventDefault();e.stopPropagation();el.classList.add("shown");el.querySelectorAll(".bl").forEach(x=>x.classList.add("shown"));updateBlurCt()},true);
+function bumpCt(){const c=$("blurCt");c.classList.remove("bump");void c.offsetWidth;c.classList.add("bump")}
+$("rcontent").addEventListener("click",e=>{if(!BLUR)return;const el=e.target.closest(".bl:not(.shown)");if(!el)return;e.preventDefault();e.stopPropagation();el.classList.add("shown");el.querySelectorAll(".bl").forEach(x=>x.classList.add("shown"));updateBlurCt();bumpCt()},true);
+// tap a revealed term again to blur it (not when tapping a link or a highlight, or ending a text selection)
+$("rcontent").addEventListener("click",e=>{if(!BLUR||e.defaultPrevented||e.target.closest("a,.cref,mark.hl,button"))return;const el=e.target.closest(".bl.shown");if(!el||!getSelection().isCollapsed)return;el.classList.remove("shown");el.querySelectorAll(".bl").forEach(x=>x.classList.remove("shown"));updateBlurCt()});
 /* sticky mini table of contents + reading progress */
 function buildMtoc(){const hs=[...SECS[curSec].querySelectorAll("h3[id]")];$("mtoc").innerHTML=hs.map(h=>`<a href="#" data-h="${h.id}" title="${esc(h.textContent)}">${esc(h.textContent)}</a>`).join("")}
 $("mtoc").addEventListener("click",e=>{const a=e.target.closest("[data-h]");if(a){e.preventDefault();goTo(document.getElementById(a.dataset.h))}});
@@ -10786,8 +10849,12 @@ function showKeys(){openOvl("Keyboard shortcuts",`<dl class="keys">
 <h3>Anywhere</h3><dt><kbd>/</kbd></dt><dd>Search everything: reviewer, cases, quiz items and codal text</dd>
 <dt><kbd>↑</kbd> <kbd>↓</kbd> <kbd>Enter</kbd></dt><dd>Move through search results and open one</dd>
 <dt><kbd>?</kbd></dt><dd>This list</dd>
-<h3>Reviewer</h3><dt>Select text</dt><dd>Highlight it (four colours) or add a note; click a highlight to recolour, edit or remove it. “My notes” lists and searches them.</dd>
-<dt><b>Aa</b> (top right)</dt><dd>Reading settings: text size, line width, line spacing, letter spacing, font, theme</dd>
+<h3>Reviewer</h3><dt>Select text, then <kbd>1</kbd> <kbd>2</kbd> <kbd>3</kbd> <kbd>4</kbd></dt><dd>Highlight it yellow, green, blue or pink (or tap a colour on the bar)</dd>
+<dt>Select text, then <kbd>N</kbd></dt><dd>Highlight it and write a note. “My notes” lists and searches them.</dd>
+<dt>Click a highlight, then <kbd>1</kbd>–<kbd>4</kbd> or <kbd>Delete</kbd></dt><dd>Recolour it or remove it</dd>
+<dt><kbd>F</kbd></dt><dd>Focus mode on or off: only the text, centred (<kbd>Esc</kbd> also leaves it)</dd>
+<dt><kbd>B</kbd></dt><dd>Blur mode on or off: key terms, case names and numbers are blurred; tap one to reveal it, tap again to blur it back</dd>
+<dt><b>Aa</b> (bottom right)</dt><dd>Reading settings, plus the focus and blur switches</dd>
 <dt>⇄ Compare</dt><dd>Under a Family Code article: its Civil Code source side by side, with the changed words marked</dd>
 <h3>Article pop-ups</h3><dt>Hover, click or <kbd>Tab</kbd> + <kbd>Enter</kbd></dt><dd>Show the verbatim provision for any underlined article; ‹ › step to the neighbouring article</dd>
 <h3>Drill and videos</h3><dt>As before</dt><dd>Drill: <kbd>1</kbd>–<kbd>4</kbd> rate, <kbd>Enter</kbd> continue. Videos: <kbd>Space</kbd> play, <kbd>←</kbd> <kbd>→</kbd> 10 s, <kbd>C</kbd> captions</dd></dl>`)}
@@ -11092,11 +11159,8 @@ function applyRD(){
   $("rdFonts").querySelectorAll("button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.f===RD.font));
 }
 (function initRD(){
-  const btn=document.createElement("button");btn.id="rdBtn";btn.className="ghost";btn.type="button";btn.textContent="Aa";
-  btn.title="Reading settings: size, width, spacing, font, theme";btn.setAttribute("aria-label","Reading settings");btn.setAttribute("aria-expanded","false");btn.setAttribute("aria-controls","rdPanel");
-  const row=$("gsrow");row.appendChild(btn);row.appendChild($("rdPanel"));
   $("rdFonts").innerHTML=FONTS.map(f=>`<button type="button" data-f="${f.id}" style="${f.fam?`font-family:${esc0(f.fam)}`:""}"><span>${esc0(f.name)}</span><small>${esc0(f.note)}</small></button>`).join("");
-  btn.onclick=e=>{e.stopPropagation();toggleRD()};
+  $("rdBtn").onclick=e=>{e.stopPropagation();toggleRD()};
   $("rdX").onclick=()=>toggleRD(false);
   $("rdReset").onclick=()=>{RD=Object.assign({},RD_DEF);applyRD()};
   $("rdSize").oninput=()=>{RD.size=+$("rdSize").value;applyRD()};
@@ -11104,13 +11168,70 @@ function applyRD(){
     const s=e.target.closest("[data-rd]");if(s){RD.size=Math.min(150,Math.max(85,RD.size+5*+s.dataset.v));applyRD();return}
     const b=e.target.closest(".seg button");if(b){const k=b.parentElement.dataset.set;RD[k]=k==="theme"?b.dataset.v:+b.dataset.v;applyRD();return}
     const f=e.target.closest("[data-f]");if(f){RD.font=f.dataset.f;applyRD()}});
-  document.addEventListener("click",e=>{if(!$("rdPanel").hidden&&!e.target.closest("#rdPanel,#rdBtn"))toggleRD(false)});
+  document.addEventListener("click",e=>{if(!$("rdPanel").hidden&&!e.target.closest("#rdPanel,#rdDock"))toggleRD(false)});
   applyRD();
 })();
 function toggleRD(on){
   const p=$("rdPanel");on=on===undefined?p.hidden:on;p.hidden=!on;$("rdBtn").setAttribute("aria-expanded",on);
-  if(on){loadFonts(FONTS);applyRD();p.querySelector(".seg button[aria-pressed=true],button").focus()}
+  if(on){loadFonts(FONTS);applyRD();syncModes();p.querySelector(".mode:not(:disabled),.seg button[aria-pressed=true]").focus({preventScroll:true})}
 }
+
+/* ---------- 1b. modes: focus (reading) mode and blur mode, from the floating Aa panel or F / B ---------- */
+const HLKEY={"1":"y","2":"g","3":"b","4":"p"};
+const tabNow=()=>!$("revTab").hidden?"rev":!$("quizTab").hidden?"quiz":"other";
+let READING=store.get("pfr_reading",false);
+// keep the paragraph you are reading at the same height on screen when the layout around it changes
+function keepPlace(fn){
+  let el=null,top=0;
+  if(tabNow()==="rev"){
+    const r=$("rmain").getBoundingClientRect(),y=Math.max($("rstick").getBoundingClientRect().bottom+12,Math.min(innerHeight/3,240));
+    for(const x of [r.left+40,r.left+r.width/3]){el=document.elementsFromPoint(x,y).find(n=>n.closest&&n.closest("#rcontent")&&n.id!=="rcontent");if(el)break}
+    if(el)top=el.getBoundingClientRect().top}
+  fn();
+  if(el&&el.isConnected)window.scrollBy(0,el.getBoundingClientRect().top-top);
+}
+function setReading(on){
+  READING=on;store.set("pfr_reading",on);
+  keepPlace(()=>document.body.classList.toggle("reading",on));
+  hideBar();syncModes();if(typeof spy==="function")spy();
+}
+function setBlur(on){BLUR=on;store.set("pfr_blur",on);applyBlur()}
+function syncModes(){
+  const t=tabNow(),f=t==="rev"?READING:document.body.classList.contains("focus");
+  const mf=$("mdFocus"),mb=$("mdBlur");
+  mf.setAttribute("aria-checked",f);mf.disabled=t==="other";
+  $("mdFocusS").textContent=t==="quiz"?"Only the question card while a quiz runs":t==="rev"?"Only the text: hides the header, sidebar and tools":"Available in the reviewer and the quiz";
+  mb.setAttribute("aria-checked",BLUR);mb.disabled=t!=="rev";
+  $("mdBlurS").textContent=t==="rev"?"Hides key terms, case names and numbers; tap one to recall it":"Reviewer only: hides key terms, case names and numbers";
+  const d=$("rdBtn");d.classList.toggle("m-f",t==="rev"&&READING||t==="quiz"&&f);d.classList.toggle("m-b",t==="rev"&&BLUR);
+  d.setAttribute("aria-label","Reading settings"+(t==="rev"&&READING?", focus mode on":"")+(t==="rev"&&BLUR?", blur mode on":""));
+}
+$("mdFocus").onclick=()=>{tabNow()==="rev"?setReading(!READING):setFocus(!document.body.classList.contains("focus"))};
+$("mdBlur").onclick=()=>setBlur(!BLUR);
+$("dockExit").onclick=()=>setReading(false);
+{const a=applyBlur;applyBlur=function(){a();syncModes()}}
+{const f=setFocus;setFocus=function(on){f(on);syncModes()}}
+{const t=setTab;setTab=function(x){t(x);syncModes()}}
+document.body.classList.toggle("reading",READING);
+document.addEventListener("keydown",e=>{
+  if(e.ctrlKey||e.metaKey||e.altKey)return;
+  const t=e.target,tag=t.tagName;
+  if(tag==="INPUT"||tag==="TEXTAREA"||tag==="SELECT"||t.isContentEditable)return;
+  if(tabNow()!=="rev"||!$("ovl").hidden||!$("sheetView").hidden)return;
+  const k=e.key.toLowerCase(),c=HLKEY[e.key];
+  // highlighter: 1-4 colour the selected text, N highlights it and opens a note; with a highlight open, 1-4 recolour it and Delete removes it
+  if(!e.repeat&&(c||k==="n"||e.key==="Delete"||e.key==="Backspace")){
+    if(edH&&!ED.hidden){
+      if(c){e.preventDefault();ED.querySelector(`.sw[data-c="${c}"]`).click();return}
+      if(e.key==="Delete"||e.key==="Backspace"){e.preventDefault();$("heDel").click();return}
+    }else if((c||k==="n")&&selRange()){
+      e.preventDefault();if(c)addHL(c);else{const h=addHL("y");if(h)openEdit(h,true)}return}
+  }
+  if(e.key==="/"&&READING)setReading(false);   // let the search box show; the global handler then focuses it
+  else if(e.repeat)return;
+  else if(k==="f"){e.preventDefault();setReading(!READING)}
+  else if(k==="b"){e.preventDefault();setBlur(!BLUR)}
+},true);
 
 /* ---------- 2. highlighter + notes ---------- */
 const HLCOL={y:"#ffd84d",g:"#7ee0a1",b:"#8fc3ff",p:"#ff9cc7"}, HLNAME={y:"Yellow",g:"Green",b:"Blue",p:"Pink"};
@@ -11179,7 +11300,9 @@ function addHL(c){
   while(s<e&&/\s/.test(m.text[s]))s++;while(e>s&&/\s/.test(m.text[e-1]))e--;
   if(e-s<2)return null;
   const h={id:Date.now().toString(36)+Math.random().toString(36).slice(2,6),sec:sec.id,s,e,q:m.text.slice(s,e),pre:m.text.slice(Math.max(0,s-40),s),suf:m.text.slice(e,e+40),c,n:"",t:Date.now()};
-  HL.push(h);getSelection().removeAllRanges();hideBar();paint(h,m);saveHL();return h;
+  HL.push(h);getSelection().removeAllRanges();hideBar();paint(h,m);saveHL();
+  const ms=marksOf(h.id);ms.forEach(x=>x.classList.add("fresh"));setTimeout(()=>ms.forEach(x=>x.classList.remove("fresh")),700);
+  return h;
 }
 const BAR=$("hlbar"), COARSE=matchMedia("(pointer:coarse)");
 function hideBar(){BAR.hidden=true}
@@ -11447,11 +11570,12 @@ document.addEventListener("keydown",e=>{
   if(!$("sheetView").hidden){e.preventDefault();e.stopImmediatePropagation();closeSheet();return}
   if(!ED.hidden){e.preventDefault();e.stopImmediatePropagation();saveHL();closeEdit();return}
   if(!BAR.hidden){e.stopImmediatePropagation();hideBar();getSelection().removeAllRanges();return}
-  if(!$("rdPanel").hidden){e.preventDefault();e.stopImmediatePropagation();toggleRD(false);$("rdBtn").focus()}
+  if(!$("rdPanel").hidden){e.preventDefault();e.stopImmediatePropagation();toggleRD(false);$("rdBtn").focus();return}
+  if(READING&&tabNow()==="rev"&&CP.hidden&&$("ovl").hidden&&$("gsres").hidden){e.preventDefault();e.stopImmediatePropagation();setReading(false)}
 },true);
 SECS.forEach(paintSection);
 if(HL.some(h=>h.lost))store.set("pfr_hl",HL);
-updTools();
+updTools();syncModes();
 
 
 /* ================= DRILL: spaced review, codal blanks, spot the change, grids ================= */
