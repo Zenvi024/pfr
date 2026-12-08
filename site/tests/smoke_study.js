@@ -22,6 +22,15 @@ for(const [w,scheme] of [[400,'light'],[1280,'dark']]){
   await p.waitForTimeout(300);ok(await p.evaluate(()=>document.fonts.check('16px OpenDyslexic')),`${w}: OpenDyslexic loads from fonts/`);
   await p.reload();await p.click('#tabRev');ok(await p.evaluate(()=>document.documentElement.dataset.theme==='sepia'),`${w}: reading settings persist`);
   await p.click('#rdBtn');await p.click('#rdReset');await p.keyboard.press('Escape');ok(!(await p.isVisible('#rdPanel'))&&await p.evaluate(()=>!document.documentElement.dataset.theme),`${w}: reset + Esc`);
+  // floating Aa dock + focus / blur modes
+  await p.evaluate(()=>window.scrollTo(0,2000));const dk=await p.evaluate(()=>{const r=document.getElementById('rdBtn').getBoundingClientRect();return {b:innerHeight-r.bottom,rt:innerWidth-r.right,pos:getComputedStyle(document.getElementById('rdDock')).position}});
+  ok(dk.pos==='fixed'&&dk.b>=12&&dk.b<=24&&dk.rt>=12&&dk.rt<=24,`${w}: Aa floats bottom right while scrolled (${dk.b}, ${dk.rt})`);
+  await p.click('#rdBtn');await p.click('#mdFocus');
+  ok(await p.evaluate(()=>document.body.classList.contains('reading')&&getComputedStyle(document.getElementById('top')).display==='none'&&getComputedStyle(document.getElementById('rside')).display==='none'),`${w}: Focus mode switch hides header + sidebar`);
+  await p.click('#mdBlur');ok(await p.evaluate(()=>BLUR&&document.getElementById('rcontent').classList.contains('blurmode')&&document.getElementById('blurBtn').getAttribute('aria-pressed')==='true'&&document.getElementById('rdBtn').classList.contains('m-b')),`${w}: Blur switch turns blur mode on (synced with the sticky button)`);
+  await p.keyboard.press('Escape');await p.keyboard.press('Escape');ok(await p.evaluate(()=>!document.body.classList.contains('reading')&&document.getElementById('rdPanel').hidden),`${w}: Esc closes the panel, then leaves focus mode`);
+  await p.keyboard.press('f');ok(await p.evaluate(()=>document.body.classList.contains('reading')),`${w}: F toggles focus mode in the reviewer`);
+  await p.click('#dockExit');await p.keyboard.press('b');ok(await p.evaluate(()=>!document.body.classList.contains('reading')&&!BLUR),`${w}: exit pill + B toggles blur off`);
   // highlight + note
   const i=await p.evaluate(()=>SECS.findIndex(s=>s.id==='rights'));await p.evaluate(i=>openSec(i,false),i);
   await p.evaluate(()=>{const el=[...document.querySelectorAll('section#rights p')].find(x=>!x.classList.contains('lede')&&x.firstChild&&x.firstChild.nodeType===3);el.scrollIntoView({block:'center'});const r=document.createRange();r.setStart(el.firstChild,0);r.setEnd(el.firstChild,30);getSelection().removeAllRanges();getSelection().addRange(r)});

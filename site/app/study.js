@@ -40,11 +40,8 @@ function applyRD(){
   $("rdFonts").querySelectorAll("button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.f===RD.font));
 }
 (function initRD(){
-  const btn=document.createElement("button");btn.id="rdBtn";btn.className="ghost";btn.type="button";btn.textContent="Aa";
-  btn.title="Reading settings: size, width, spacing, font, theme";btn.setAttribute("aria-label","Reading settings");btn.setAttribute("aria-expanded","false");btn.setAttribute("aria-controls","rdPanel");
-  const row=$("gsrow");row.appendChild(btn);row.appendChild($("rdPanel"));
   $("rdFonts").innerHTML=FONTS.map(f=>`<button type="button" data-f="${f.id}" style="${f.fam?`font-family:${esc0(f.fam)}`:""}"><span>${esc0(f.name)}</span><small>${esc0(f.note)}</small></button>`).join("");
-  btn.onclick=e=>{e.stopPropagation();toggleRD()};
+  $("rdBtn").onclick=e=>{e.stopPropagation();toggleRD()};
   $("rdX").onclick=()=>toggleRD(false);
   $("rdReset").onclick=()=>{RD=Object.assign({},RD_DEF);applyRD()};
   $("rdSize").oninput=()=>{RD.size=+$("rdSize").value;applyRD()};
@@ -52,13 +49,61 @@ function applyRD(){
     const s=e.target.closest("[data-rd]");if(s){RD.size=Math.min(150,Math.max(85,RD.size+5*+s.dataset.v));applyRD();return}
     const b=e.target.closest(".seg button");if(b){const k=b.parentElement.dataset.set;RD[k]=k==="theme"?b.dataset.v:+b.dataset.v;applyRD();return}
     const f=e.target.closest("[data-f]");if(f){RD.font=f.dataset.f;applyRD()}});
-  document.addEventListener("click",e=>{if(!$("rdPanel").hidden&&!e.target.closest("#rdPanel,#rdBtn"))toggleRD(false)});
+  document.addEventListener("click",e=>{if(!$("rdPanel").hidden&&!e.target.closest("#rdPanel,#rdDock"))toggleRD(false)});
   applyRD();
 })();
 function toggleRD(on){
   const p=$("rdPanel");on=on===undefined?p.hidden:on;p.hidden=!on;$("rdBtn").setAttribute("aria-expanded",on);
-  if(on){loadFonts(FONTS);applyRD();p.querySelector(".seg button[aria-pressed=true],button").focus()}
+  if(on){loadFonts(FONTS);applyRD();syncModes();p.querySelector(".mode:not(:disabled),.seg button[aria-pressed=true]").focus({preventScroll:true})}
 }
+
+/* ---------- 1b. modes: focus (reading) mode and blur mode, from the floating Aa panel or F / B ---------- */
+const tabNow=()=>!$("revTab").hidden?"rev":!$("quizTab").hidden?"quiz":"other";
+let READING=store.get("pfr_reading",false);
+// keep the paragraph you are reading at the same height on screen when the layout around it changes
+function keepPlace(fn){
+  let el=null,top=0;
+  if(tabNow()==="rev"){
+    const r=$("rmain").getBoundingClientRect(),y=Math.max($("rstick").getBoundingClientRect().bottom+12,Math.min(innerHeight/3,240));
+    for(const x of [r.left+40,r.left+r.width/3]){el=document.elementsFromPoint(x,y).find(n=>n.closest&&n.closest("#rcontent")&&n.id!=="rcontent");if(el)break}
+    if(el)top=el.getBoundingClientRect().top}
+  fn();
+  if(el&&el.isConnected)window.scrollBy(0,el.getBoundingClientRect().top-top);
+}
+function setReading(on){
+  READING=on;store.set("pfr_reading",on);
+  keepPlace(()=>document.body.classList.toggle("reading",on));
+  hideBar();syncModes();if(typeof spy==="function")spy();
+}
+function setBlur(on){BLUR=on;store.set("pfr_blur",on);applyBlur()}
+function syncModes(){
+  const t=tabNow(),f=t==="rev"?READING:document.body.classList.contains("focus");
+  const mf=$("mdFocus"),mb=$("mdBlur");
+  mf.setAttribute("aria-checked",f);mf.disabled=t==="other";
+  $("mdFocusS").textContent=t==="quiz"?"Only the question card while a quiz runs":t==="rev"?"Only the text: hides the header, sidebar and tools":"Available in the reviewer and the quiz";
+  mb.setAttribute("aria-checked",BLUR);mb.disabled=t!=="rev";
+  $("mdBlurS").textContent=t==="rev"?"Hides key terms, case names and numbers; tap one to recall it":"Reviewer only: hides key terms, case names and numbers";
+  const d=$("rdBtn");d.classList.toggle("m-f",t==="rev"&&READING||t==="quiz"&&f);d.classList.toggle("m-b",t==="rev"&&BLUR);
+  d.setAttribute("aria-label","Reading settings"+(t==="rev"&&READING?", focus mode on":"")+(t==="rev"&&BLUR?", blur mode on":""));
+}
+$("mdFocus").onclick=()=>{tabNow()==="rev"?setReading(!READING):setFocus(!document.body.classList.contains("focus"))};
+$("mdBlur").onclick=()=>setBlur(!BLUR);
+$("dockExit").onclick=()=>setReading(false);
+{const a=applyBlur;applyBlur=function(){a();syncModes()}}
+{const f=setFocus;setFocus=function(on){f(on);syncModes()}}
+{const t=setTab;setTab=function(x){t(x);syncModes()}}
+document.body.classList.toggle("reading",READING);
+document.addEventListener("keydown",e=>{
+  if(e.ctrlKey||e.metaKey||e.altKey)return;
+  const t=e.target,tag=t.tagName;
+  if(tag==="INPUT"||tag==="TEXTAREA"||tag==="SELECT"||t.isContentEditable)return;
+  if(tabNow()!=="rev"||!$("ovl").hidden||!$("sheetView").hidden)return;
+  const k=e.key.toLowerCase();
+  if(e.key==="/"&&READING)setReading(false);   // let the search box show; the global handler then focuses it
+  else if(e.repeat)return;
+  else if(k==="f"){e.preventDefault();setReading(!READING)}
+  else if(k==="b"){e.preventDefault();setBlur(!BLUR)}
+},true);
 
 /* ---------- 2. highlighter + notes ---------- */
 const HLCOL={y:"#ffd84d",g:"#7ee0a1",b:"#8fc3ff",p:"#ff9cc7"}, HLNAME={y:"Yellow",g:"Green",b:"Blue",p:"Pink"};
@@ -395,8 +440,9 @@ document.addEventListener("keydown",e=>{
   if(!$("sheetView").hidden){e.preventDefault();e.stopImmediatePropagation();closeSheet();return}
   if(!ED.hidden){e.preventDefault();e.stopImmediatePropagation();saveHL();closeEdit();return}
   if(!BAR.hidden){e.stopImmediatePropagation();hideBar();getSelection().removeAllRanges();return}
-  if(!$("rdPanel").hidden){e.preventDefault();e.stopImmediatePropagation();toggleRD(false);$("rdBtn").focus()}
+  if(!$("rdPanel").hidden){e.preventDefault();e.stopImmediatePropagation();toggleRD(false);$("rdBtn").focus();return}
+  if(READING&&tabNow()==="rev"&&CP.hidden&&$("ovl").hidden&&$("gsres").hidden){e.preventDefault();e.stopImmediatePropagation();setReading(false)}
 },true);
 SECS.forEach(paintSection);
 if(HL.some(h=>h.lost))store.set("pfr_hl",HL);
-updTools();
+updTools();syncModes();

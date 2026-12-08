@@ -1,6 +1,11 @@
 <!-- study tools (study.js): reading panel, highlighter bar + note editor, summary-sheet viewer, print root -->
 <div id="rdPanel" class="sp-pop" hidden role="dialog" aria-label="Reading settings">
+  <div class="sp-grab" aria-hidden="true"></div>
   <div class="sp-h"><b>Reading settings</b><button class="ghost" id="rdX" aria-label="Close">Close <kbd>Esc</kbd></button></div>
+  <div class="sp-modes" id="rdModes">
+    <button type="button" class="mode" id="mdFocus" role="switch" aria-checked="false"><span class="mt"><b>Focus mode <kbd>F</kbd></b><small id="mdFocusS">Only the text: hides the header, sidebar and tools</small></span><span class="tog" aria-hidden="true"><i></i></span></button>
+    <button type="button" class="mode" id="mdBlur" role="switch" aria-checked="false"><span class="mt"><b>Blur mode <kbd>B</kbd></b><small id="mdBlurS">Hides key terms, case names and numbers; tap one to recall it</small></span><span class="tog" aria-hidden="true"><i></i></span></button>
+  </div>
   <div class="sp-row"><span class="sp-k">Text size</span>
     <div class="sp-ctl"><button class="ghost" data-rd="size" data-v="-1" aria-label="Smaller text">A−</button><input type="range" id="rdSize" min="85" max="150" step="5" aria-label="Text size"><output id="rdSizeV"></output><button class="ghost" data-rd="size" data-v="1" aria-label="Larger text">A+</button></div></div>
   <div class="sp-row"><span class="sp-k">Line width</span><div class="seg" data-set="measure"><button data-v="60">Narrow</button><button data-v="74">Medium</button><button data-v="90">Wide</button><button data-v="0">Full</button></div></div>
@@ -11,6 +16,7 @@
   <p class="sp-prev" id="rdPrev">Art. 36. A marriage contracted by any party who, at the time of the celebration, was <b>psychologically incapacitated</b> to comply with the essential marital obligations of marriage, shall likewise be <b>void</b>.</p>
   <div class="sp-f"><span class="tiny">Applies to the reviewer, quiz text and pop-ups. Saved on this device.</span><button class="ghost" id="rdReset">Reset</button></div>
 </div>
+<div id="rdDock" class="uichrome"><button class="ghost" id="dockExit" type="button" title="Leave focus mode (Esc or F)">Exit focus <kbd>Esc</kbd></button><button id="rdBtn" type="button" title="Reading settings, focus mode and blur mode" aria-label="Reading settings" aria-expanded="false" aria-controls="rdPanel"><span class="aa">Aa</span><span class="dots" aria-hidden="true"><i class="dot-f"></i><i class="dot-b"></i></span></button></div>
 <div id="hlbar" hidden role="toolbar" aria-label="Highlight the selected text">
   <button data-c="y" class="sw sw-y" aria-label="Highlight yellow" title="Yellow"></button><button data-c="g" class="sw sw-g" aria-label="Highlight green" title="Green"></button><button data-c="b" class="sw sw-b" aria-label="Highlight blue" title="Blue"></button><button data-c="p" class="sw sw-p" aria-label="Highlight pink" title="Pink"></button><button data-note="1" class="hl-nb" title="Highlight and add a note">Note</button>
 </div>
