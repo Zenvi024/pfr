@@ -198,6 +198,73 @@ body.rev .top,body.vid .top{max-width:1180px}
 #rcontent.blurmode .bl:not(.shown):hover{background:color-mix(in srgb,var(--accent) 30%,transparent)}
 #rcontent.blurmode .bl.shown{background:var(--warn-soft);border-radius:3px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
 @media (max-width:520px){.blurct{display:none}.mtoc a{max-width:20ch}}
+
+/* ---------- article pop-ups (codal text) ---------- */
+.cref{color:inherit;text-decoration:underline dotted color-mix(in srgb,var(--accent) 70%,transparent);text-decoration-thickness:1.5px;text-underline-offset:3px;cursor:pointer;border-radius:3px}
+.cref:hover,.cref[aria-expanded="true"]{color:var(--accent);background:var(--accent-soft);text-decoration-style:solid}
+.cref:focus-visible{outline:2px solid var(--accent);outline-offset:1px}
+#cpop{position:absolute;z-index:60;width:min(480px,calc(100vw - 16px));max-height:min(62vh,560px);display:flex;flex-direction:column;background:var(--surface);color:var(--ink);border:1px solid var(--line);border-radius:10px;box-shadow:0 12px 36px rgba(0,0,0,.18),0 2px 6px rgba(0,0,0,.08)}
+#cpop .cp-head{display:flex;align-items:center;gap:6px;padding:8px 8px 8px 14px;border-bottom:1px solid var(--line);flex:none}
+#cpop .cp-head .cp-t{font:600 .72rem/1.3 var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--muted);flex:1;min-width:0}
+#cpop .cp-head button{padding:4px 9px;font-size:.8rem;line-height:1.2}
+#cpop .cp-body{overflow:auto;padding:4px 16px 14px;overscroll-behavior:contain}
+#cpop .cp-art{padding-top:10px}
+#cpop .cp-art+.cp-art{border-top:1px dashed var(--line);margin-top:10px}
+#cpop .cp-lab{font:700 .8rem var(--mono);color:var(--accent);letter-spacing:.03em;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+#cpop .cp-lab .cp-nav{margin-left:auto;display:flex;gap:4px}
+#cpop .cp-lab .cp-nav button{padding:2px 8px;font:500 .75rem var(--mono)}
+#cpop .cp-note{font:400 .74rem/1.45 var(--mono);color:var(--warn);background:var(--warn-soft);border-radius:5px;padding:5px 8px;margin:6px 0 0}
+#cpop .cp-note.x{color:var(--bad);background:var(--bad-soft)}
+#cpop .cp-txt p{margin:7px 0 0;font:400 .95rem/1.6 var(--display)}
+#cpop .cp-txt p.on{background:var(--hl);border-radius:4px;padding:2px 6px;margin-inline:-6px}
+#cpop .cp-txt b{font-weight:700}
+#cpop .cp-foot{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+#cpop .cp-foot button{padding:5px 10px;font-size:.8rem}
+#cpop .cp-src{font:400 .68rem/1.4 var(--mono);color:var(--muted);margin-top:10px}
+#cpop.sheet{position:fixed;left:8px!important;right:8px;bottom:8px;top:auto!important;width:auto;max-height:72vh}
+#cpop.center{position:fixed;left:50%!important;top:12vh!important;transform:translateX(-50%)}
+/* ---------- universal search ---------- */
+.gsrow{position:relative}
+.gsin{display:flex;align-items:center;gap:8px;background:var(--surface);border:1px solid var(--line);border-radius:9px;padding:0 10px}
+.gsin:focus-within{border-color:var(--accent);box-shadow:0 0 0 3px var(--accent-soft)}
+.gsin svg{flex:none;color:var(--muted)}
+.gsin input{flex:1;min-width:0;border:0;background:transparent;color:var(--ink);font:inherit;padding:10px 0;outline:none}
+kbd,.kh{font:500 .7rem/1 var(--mono);border:1px solid var(--line);border-bottom-width:2px;border-radius:4px;padding:2px 5px;color:var(--muted);background:var(--bg)}
+#gsres{position:absolute;left:0;right:0;top:calc(100% + 6px);z-index:55;background:var(--surface);border:1px solid var(--line);border-radius:10px;box-shadow:0 12px 36px rgba(0,0,0,.16);max-height:min(70vh,640px);overflow:auto;padding:6px 0 10px;overscroll-behavior:contain}
+#gsres .gs-g{font:500 .68rem/1 var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--muted);padding:12px 14px 6px;display:flex;justify-content:space-between;gap:8px}
+#gsres .gs-g button{padding:0;border:0;background:none;color:var(--accent);font:inherit;letter-spacing:0;text-transform:none;font-size:.74rem}
+#gsres .gs-r{display:block;width:100%;text-align:left;border:0;border-radius:0;background:transparent;padding:8px 14px;line-height:1.45;font-size:.88rem}
+#gsres .gs-r small{display:block;font:500 .7rem/1.3 var(--mono);color:var(--accent);margin-bottom:2px}
+#gsres .gs-r.act,#gsres .gs-r:hover{background:var(--accent-soft)}
+#gsres mark{background:var(--hl);color:inherit;border-radius:2px}
+#gsres .gs-empty{padding:12px 14px;color:var(--muted);font-size:.88rem}
+#gsres .gs-tip{padding:8px 14px 0;color:var(--muted);font-size:.76rem;border-top:1px solid var(--line);margin-top:8px}
+/* ---------- overlay (quiz item preview, shortcuts) ---------- */
+#ovl{position:fixed;inset:0;z-index:70;background:rgba(20,12,14,.45);display:flex;align-items:flex-start;justify-content:center;padding:8vh 12px 12px;overflow:auto}
+#ovl .ovl-card{background:var(--surface);border:1px solid var(--line);border-radius:12px;width:min(720px,100%);padding:18px 18px 20px;display:flex;flex-direction:column;gap:12px;box-shadow:0 20px 50px rgba(0,0,0,.25)}
+#ovl .ovl-h{display:flex;align-items:center;justify-content:space-between;gap:10px}
+#ovl .ovl-h h2{font:700 1.05rem/1.3 var(--display);margin:0}
+#ovl details.item{border:0}
+#ovl details.item summary{padding:0 0 8px}
+#ovl details.item .body{padding:0}
+.keys{display:grid;grid-template-columns:auto 1fr;gap:8px 14px;align-items:baseline;font-size:.9rem;margin:0}
+.keys dt{white-space:nowrap}
+.keys dd{margin:0;color:var(--muted)}
+.keys h3{grid-column:1/-1;font:500 .7rem/1 var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--accent);margin:10px 0 0}
+/* ---------- quiz keys + focus mode ---------- */
+.choice .kh{margin-left:auto;flex:none;align-self:center}
+.keyhint{font-size:.76rem;color:var(--muted);display:flex;flex-wrap:wrap;gap:4px 12px;align-items:center}
+.keyhint span{display:inline-flex;gap:4px;align-items:center}
+@media (hover:none){.choice .kh,.keyhint{display:none}}
+.qhead .qright{display:flex;gap:10px;align-items:center}
+#focusBtn{padding:5px 10px;font-size:.8rem}
+#focusBtn[aria-pressed="true"]{border-color:var(--accent);background:var(--accent-soft);color:var(--accent)}
+#focusExit{position:fixed;top:12px;right:12px;z-index:40;padding:6px 11px;font-size:.8rem;display:none}
+body.focus.inquiz #focusExit{display:inline-flex;gap:6px;align-items:center}
+body.focus.inquiz .top,body.focus.inquiz footer{display:none}
+body.focus.inquiz #quizTab{max-width:720px;padding-top:max(6vh,48px)}
+body.focus.inquiz #quiz{border-color:transparent;background:transparent;padding-inline:4px}
+body.focus.inquiz #quiz .stem{font-size:1.16rem}
 __VIZCSS__
 
 __DRILLCSS__
@@ -211,6 +278,10 @@ __VIDEOCSS__
     <h1>__TITLE__</h1>
     <p>__INTRO__</p>
   </header>
+  <div class="gsrow" id="gsrow">
+    <div class="gsin"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input type="search" id="gsq" placeholder="Search everything: reviewer, cases, quiz items, codal (e.g. Art. 36, Cantor, cooling-off)" aria-label="Search everything" autocomplete="off" aria-controls="gsres"><kbd title="Press / to search">/</kbd></div>
+    <div id="gsres" hidden role="listbox" aria-label="Search results"></div>
+  </div>
   <nav class="tabs" role="tablist" aria-label="Mode">
     <button role="tab" id="tabQuiz" aria-selected="true" data-tab="quiz">Quiz bank</button>
     <button role="tab" id="tabRev" aria-selected="false" data-tab="rev">Reviewer</button>
@@ -263,7 +334,7 @@ __VIDEOCSS__
   <section id="quiz" class="panel" hidden aria-live="polite">
     <div class="qhead">
       <span class="qnum" id="qnum"></span>
-      <span class="qnum" id="qscore"></span>
+      <span class="qright"><span class="qnum" id="qscore"></span><button class="ghost" id="focusBtn" aria-pressed="false" title="Hide everything but the question (F)">Focus <kbd>F</kbd></button></span>
     </div>
     <div class="prog"><i id="progBar" style="width:0"></i></div>
     <div class="tags" id="qtags"></div>
@@ -275,6 +346,7 @@ __VIDEOCSS__
       <div><button id="prevBtn" class="ghost">Previous</button><button id="quitBtn" class="ghost">End quiz</button></div>
       <div><button id="nextBtn" class="primary">Next</button></div>
     </div>
+    <div class="keyhint" id="keyhint"><span><kbd>1</kbd>–<kbd>5</kbd> or <kbd>A</kbd>–<kbd>E</kbd> answer</span><span><kbd>Enter</kbd> next</span><span><kbd>←</kbd> back</span><span><kbd>F</kbd> focus</span><span><kbd>/</kbd> search</span><span><kbd>?</kbd> all keys</span></div>
   </section>
 
   <!-- RESULTS -->
@@ -338,8 +410,12 @@ __REVIEWER__
   </main>
 </div>
 
+<div id="cpop" hidden role="dialog" aria-label="Codal provision"></div>
+<div id="ovl" hidden><div class="ovl-card" role="dialog" aria-modal="true" aria-labelledby="ovlT"><div class="ovl-h"><h2 id="ovlT"></h2><button class="ghost" id="ovlX">Close <kbd>Esc</kbd></button></div><div id="ovlB"></div></div></div>
+<button class="ghost" id="focusExit">Exit focus <kbd>Esc</kbd></button>
 <script>
 const DATA = __DATA__;
+const CODAL = __CODAL__;
 const CONFIG = __CONFIG__;
 const TOPICS = CONFIG.topics.map(x=>[x.key,x.name,x.range]);
 const TNAME = Object.fromEntries(TOPICS.map(t=>[t[0],t[1]]));
@@ -357,7 +433,13 @@ let history = store.get("pfr_hist",{}); // id -> {r:0|1, n:attempts}
 let sel = new Set(store.get("pfr_topics",(CONFIG.defaultTopics||["req","void","voidable"])));
 let selO = new Set(store.get("pfr_orig",ORIG.map(o=>o[0])));
 
-function esc(s){return String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]))}
+/* Quiz text carries article citations as \ue000keys\ue001shown text\ue002 (added by build.py).
+   esc() drops the markers; escL() turns them into pop-up links (see "article pop-ups" below). */
+const MRX=/\ue000([^\ue001]*)\ue001([^\ue002]*)\ue002/g;
+function plain(s){return String(s??"").replace(MRX,"$2")}
+function esc0(s){return String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]))}
+function esc(s){return esc0(plain(s))}
+function escL(s){return esc0(s).replace(MRX,(m,k,t)=>`<span class="cref" role="button" tabindex="0" data-k="${k}">${t}</span>`)}
 
 /* ---------- setup ---------- */
 function renderSetup(){
@@ -392,7 +474,7 @@ function orderSet(items){
 
 /* ---------- quiz ---------- */
 let Q=[], ans=[], cur=0, immediate=true;
-function show(id){["setup","quiz","results","browse"].forEach(s=>$(s).hidden=s!==id);window.scrollTo({top:0})}
+function show(id){["setup","quiz","results","browse"].forEach(s=>$(s).hidden=s!==id);document.body.classList.toggle("inquiz",id==="quiz");window.scrollTo({top:0})}
 function startQuiz(items){
   if(!items.length){$("poolCt").textContent="0 — pick at least one topic and source,";return}
   immediate=$("fbMode").checked;
@@ -409,15 +491,16 @@ function renderQ(){
   $("progBar").style.width=(100*(cur+1)/Q.length)+"%";
   $("qtags").innerHTML=`<span class="tag ${q.o}">${ONAME[q.o]}</span><span class="tag">${esc(TNAME[q.t])} · ${TART[q.t]}</span><span class="tag">${q.y==="pair"?"Two statements":q.y==="tf"?"True or false":"Multiple choice"}</span>`;
   const stem = q.q || (q.y==="pair"?CONFIG.pairInstruction:"");
-  $("qstem").textContent=stem; $("qstem").hidden=!stem;
+  $("qstem").innerHTML=escL(stem); $("qstem").hidden=!stem;
   $("qstmts").hidden=!q.st;
-  $("qstmts").innerHTML=(q.st||[]).map(s=>`<p>${esc(s)}</p>`).join("");
+  $("qstmts").innerHTML=(q.st||[]).map(s=>`<p>${escL(s)}</p>`).join("");
   const reveal = answered && immediate;
   $("qchoices").innerHTML=q.c.map((c,i)=>{
     let cls="choice";
     if(reveal){ if(i===q.a)cls+=" right"; else if(i===a)cls+=" wrong"; }
     else if(i===a) cls+=" sel";
-    return `<button class="${cls}" data-i="${i}" ${reveal?"disabled":""}><span class="L">${q.y==="tf"?"":LETTERS[i]+"."}</span><span>${esc(c)}</span></button>`}).join("");
+    return `<button class="${cls}" data-i="${i}" ${reveal?"disabled":""}><span class="L">${q.y==="tf"?"":LETTERS[i]+"."}</span><span>${esc(c)}</span>${reveal||i>8?"":`<kbd class="kh" aria-hidden="true">${i+1}</kbd>`}</button>`}).join("");
+  const n=q.c.length;$("keyhint").firstElementChild.innerHTML=q.y==="tf"?`<kbd>1</kbd> true · <kbd>2</kbd> false`:`<kbd>1</kbd>–<kbd>${n}</kbd> or <kbd>A</kbd>–<kbd>${LETTERS[Math.min(n,5)-1].toUpperCase()}</kbd> answer`;
   const fb=$("qfeedback");
   if(reveal){fb.hidden=false;fb.innerHTML=feedbackHTML(q,a)} else {fb.hidden=true;fb.innerHTML=""}
   $("prevBtn").disabled=cur===0;
@@ -426,7 +509,7 @@ function renderQ(){
 function feedbackHTML(q,a){
   const ok=a===q.a;
   const L=q.y==="tf"?q.c[q.a]:`${LETTERS[q.a]}. ${q.c[q.a]}`;
-  return `<div class="expl"><div class="verdict ${ok?"ok":"no"}">${ok?"Correct.":"Not quite."} Answer: ${esc(L)}</div><p>${esc(q.e)}</p>${q.k?`<div class="keynote"><b>Key note:</b> ${esc(q.k)}</div>`:""}<div class="src">Source: ${esc(q.s||ONAME[q.o])}</div></div>`;
+  return `<div class="expl"><div class="verdict ${ok?"ok":"no"}">${ok?"Correct.":"Not quite."} Answer: ${esc(L)}</div><p>${escL(q.e)}</p>${q.k?`<div class="keynote"><b>Key note:</b> ${escL(q.k)}</div>`:""}<div class="src">Source: ${esc(q.s||ONAME[q.o])}</div></div>`;
 }
 $("qchoices").addEventListener("click",e=>{
   const b=e.target.closest("[data-i]"); if(!b||b.disabled)return;
@@ -439,13 +522,33 @@ function record(q,i){const h=history[q.i]||{n:0};h.n++;h.r=i===q.a?1:0;history[q
 $("prevBtn").onclick=()=>{if(cur>0){cur--;renderQ()}};
 $("nextBtn").onclick=()=>{if(cur<Q.length-1){cur++;renderQ();window.scrollTo({top:$("quiz").offsetTop-10})}else finish()};
 $("quitBtn").onclick=finish;
+/* Quiz keys: 1–9 or A–E pick a choice (F is focus mode, so the rare sixth choice is "6"), Enter / → next, ← back. */
+function pick(idx){
+  if(idx<0||idx>=Q[cur].c.length||(immediate&&ans[cur]!==null))return false;
+  ans[cur]=idx;if(immediate)record(Q[cur],idx);renderQ();
+  if(immediate)$("qfeedback").scrollIntoView({block:"nearest",behavior:"smooth"});
+  return true;
+}
 document.addEventListener("keydown",e=>{
-  if($("quiz").hidden||e.target.tagName==="INPUT"||e.target.tagName==="SELECT")return;
-  const k=e.key.toLowerCase(); const idx=LETTERS.indexOf(k);
-  if(idx>=0&&idx<Q[cur].c.length&&!(immediate&&ans[cur]!==null)){ans[cur]=idx;if(immediate)record(Q[cur],idx);renderQ()}
-  else if(e.key==="ArrowRight"||e.key==="Enter"){$("nextBtn").click()}
-  else if(e.key==="ArrowLeft"){$("prevBtn").click()}
+  if($("quiz").hidden||$("quizTab").hidden||!$("ovl").hidden||e.ctrlKey||e.metaKey||e.altKey)return;
+  const t=e.target, tag=t.tagName;
+  if(tag==="INPUT"||tag==="SELECT"||tag==="TEXTAREA"||t.closest(".cref,#cpop"))return;
+  if((e.key==="Enter"||e.key===" ")&&tag==="BUTTON"&&t.id!=="focusBtn")return; // the focused button handles it
+  const k=e.key.toLowerCase();
+  if(/^[1-9]$/.test(k)){if(pick(+k-1))e.preventDefault()}
+  else if(k.length===1&&"abcde".includes(k)){if(pick("abcde".indexOf(k)))e.preventDefault()}
+  else if(k==="f"){e.preventDefault();setFocus(!document.body.classList.contains("focus"))}
+  else if(e.key==="ArrowRight"||e.key==="Enter"){e.preventDefault();$("nextBtn").click()}
+  else if(e.key==="ArrowLeft"){e.preventDefault();$("prevBtn").click()}
 });
+/* focus mode: only the question card while a quiz is running */
+function setFocus(on){
+  document.body.classList.toggle("focus",on);$("focusBtn").setAttribute("aria-pressed",on);store.set("pfr_focus",on);
+  if(!$("quiz").hidden)window.scrollTo({top:0});
+}
+$("focusBtn").onclick=()=>setFocus(!document.body.classList.contains("focus"));
+$("focusExit").onclick=()=>setFocus(false);
+setFocus(store.get("pfr_focus",false));
 
 /* ---------- results ---------- */
 function finish(){
@@ -457,14 +560,14 @@ function finish(){
   $("rBars").innerHTML=TOPICS.filter(t=>by[t[0]]).map(([k,n])=>{const [r,t]=by[k];return `<div class="barrow"><span>${esc(n)}</span><span class="track"><i style="width:${100*r/t}%"></i></span><span class="n">${r}/${t}</span></div>`}).join("");
   $("rFilter").value="wrong"; renderReview(); show("results");
 }
-function itemHTML(q,a,openIt){
+function itemHTML(q,a,openIt,full){
   const ok=a===q.a, mk=a===null?"–":ok?"✓":"✗";
-  const head=(q.q?q.q:"")+(q.st?" "+q.st.join(" "):"");
-  return `<details class="item"${openIt?" open":""}><summary><span class="mk ${ok?"ok":"no"}">${mk}</span><span class="t"><span class="tag ${q.o}" style="margin-right:6px">${ONAME[q.o]}</span>${esc(head.length>220?head.slice(0,220)+"…":head)}</span></summary><div class="body">
-    ${q.q&&head.length>220?`<p class="stem" style="font-size:.95rem">${esc(q.q)}</p>`:""}
-    ${q.st&&head.length>220?`<div class="stmts">${q.st.map(s=>`<p>${esc(s)}</p>`).join("")}</div>`:""}
-    <ul class="anslist">${q.c.map((c,i)=>`<li class="${i===q.a?"c":i===a?"x":""}">${q.y==="tf"?"":LETTERS[i]+". "}${esc(c)}</li>`).join("")}</ul>
-    <p style="margin:0">${esc(q.e)}</p>${q.k?`<div class="keynote"><b>Key note:</b> ${esc(q.k)}</div>`:""}
+  const head=plain((q.q?q.q:"")+(q.st?" "+q.st.join(" "):""));
+  return `<details class="item"${openIt?" open":""}><summary><span class="mk ${ok?"ok":"no"}">${mk}</span><span class="t"><span class="tag ${q.o}" style="margin-right:6px">${ONAME[q.o]}</span>${full?"":esc(head.length>220?head.slice(0,220)+"…":head)}</span></summary><div class="body">
+    ${q.q&&(head.length>220||full)?`<p class="stem" style="font-size:.95rem">${escL(q.q)}</p>`:""}
+    ${q.st&&(head.length>220||full)?`<div class="stmts">${q.st.map(s=>`<p>${escL(s)}</p>`).join("")}</div>`:""}
+    <ul class="anslist">${q.c.map((c,i)=>`<li class="${i===q.a?"c":i===a?"x":""}">${q.y==="tf"?"":LETTERS[i]+". "}${escL(c)}</li>`).join("")}</ul>
+    <p style="margin:0">${escL(q.e)}</p>${q.k?`<div class="keynote"><b>Key note:</b> ${escL(q.k)}</div>`:""}
     <div class="src">${esc(TNAME[q.t])} · ${esc(q.s||ONAME[q.o])}</div></div></details>`;
 }
 function renderReview(){
@@ -483,7 +586,7 @@ $("browseBtn").onclick=()=>{bItems=orderSetTopic(pool());$("bSearch").value="";r
 function orderSetTopic(p){const ti=Object.fromEntries(TOPICS.map((t,i)=>[t[0],i]));return p.slice().sort((a,b)=>ti[a.t]-ti[b.t])}
 function renderBrowse(){
   const s=$("bSearch").value.trim().toLowerCase();
-  const list=s?bItems.filter(q=>(q.q+" "+(q.st||[]).join(" ")+" "+q.c.join(" ")+" "+q.e+" "+q.s).toLowerCase().includes(s)):bItems;
+  const list=s?bItems.filter(q=>plain(q.q+" "+(q.st||[]).join(" ")+" "+q.c.join(" ")+" "+q.e+" "+q.s).toLowerCase().includes(s)):bItems;
   $("bCt").textContent=`${list.length} items`;
   let html="",last="";
   list.slice(0,600).forEach(q=>{if(q.t!==last){html+=`<div class="lbl" style="margin-top:8px">${esc(TNAME[q.t])} · ${TART[q.t]}</div>`;last=q.t}html+=itemHTML(q,q.a,false)});
@@ -607,6 +710,197 @@ function spy(){
 }
 window.addEventListener("scroll",()=>{if(!spyRaf)spyRaf=requestAnimationFrame(spy)},{passive:true});
 window.addEventListener("resize",()=>{if(!spyRaf)spyRaf=requestAnimationFrame(spy)});
+/* ---------- article pop-ups: verbatim codal text for every cited provision ---------- */
+const CP=$("cpop"), FINE=matchMedia("(hover:hover) and (pointer:fine)");
+const CP_NUMW="one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|thirteen|fourteen|fifteen|sixteen|seventeen|eighteen|nineteen|twenty|twenty-one|twenty-five|thirty|forty|fifty|sixty|seventy|eighty|ninety|hundred";
+const BOLDRX=new RegExp([
+  String.raw`\b(?:within|after|before|at least|not (?:less|more) than|less than|more than|over|below|under|exceeding|until)?\s?(?:\d+|(?:${CP_NUMW})(?:[\s-](?:${CP_NUMW}))?)(?:\s?\(\d+\))?\s(?:consecutive\s|calendar\s|full\s)?(?:years?|months?|days?|hours?|weeks?)(?:\sof\sage|\sold)?\b`,
+  String.raw`\b(?:one|two|three)-(?:half|third|thirds|fourth|fourths|fifth|fifths)\b`,
+  String.raw`\b(?:\d+|${CP_NUMW})\s?(?:per\s?centum|per\s?cent|%)(?:\s?\(\d+%\))?`,
+  String.raw`(?:P|₱)\s?\d[\d,]*(?:\.\d+)?`,
+  String.raw`\b(?:void(?:\sab\sinitio|\sfrom\sthe\sbeginning)?|voidable|null and void|shall not|cannot|can not|may not|in no case|only|unless|except|exclusively|exclusive|solidarily|subsidiarily|principally|jointly|absolute(?:ly)?|prescribes?|shall not prescribe|imprescriptible|in writing|public (?:instrument|document)|private handwritten instrument|good faith|bad faith|irrevocabl[ey]|personally|mandatory|prima facie|conclusive(?:ly)?|presumed|ipso facto|without prejudice|automatically|immediately|sole|solely|always|never|whether or not)\b`
+].join("|"),"gi");
+function boldify(t,extra){
+  const R=[];
+  (extra||[]).forEach(p=>{let i=0,lo=t.toLowerCase(),pl=p.toLowerCase();while((i=lo.indexOf(pl,i))>=0){R.push([i,i+p.length]);i+=p.length}});
+  BOLDRX.lastIndex=0;let m;while((m=BOLDRX.exec(t))){const lead=m[0].match(/^\s*/)[0].length;R.push([m.index+lead,m.index+m[0].length])}
+  R.sort((a,b)=>a[0]-b[0]||b[1]-a[1]);
+  let out="",at=0;
+  for(const [a,b] of R){if(a<at)continue;out+=esc0(t.slice(at,a))+"<b>"+esc0(t.slice(a,b))+"</b>";at=b}
+  return out+esc0(t.slice(at));
+}
+const CODE_ORDER=k=>k.replace(/ .*/,"");
+function neighbor(k,d){const [pre,n]=k.split(" ");if(!/^\d+$/.test(n))return null;for(let i=1;i<6;i++){const nk=`${pre} ${+n+d*i}`;if(CODAL[nk])return nk}return null}
+function revBlock(k){return document.querySelector(`#rcontent .codal[data-ck~="${k.replace(" ","_")}"]`)}
+function artHTML(key,i){
+  const [k,sub]=key.split("#"), c=CODAL[k]; if(!c)return "";
+  const subRx=sub?new RegExp(String.raw`^\(?${sub.replace(/[.*+?^${}()|[\]\\]/g,"\\$&")}\)`,"i"):null;
+  let hit=false;
+  const ps=c.p.map(p=>{const on=subRx&&!hit&&subRx.test(p);if(on)hit=true;return `<p${on?' class="on"':""}>${boldify(p,c.b)}</p>`}).join("");
+  const prev=neighbor(k,-1), next=neighbor(k,1), rb=revBlock(k);
+  return `<div class="cp-art" data-key="${esc0(k)}"><div class="cp-lab">${esc0(c.l)}${sub?` <span class="tag">(${esc0(sub)})</span>`:""}<span class="cp-nav">${prev?`<button class="ghost" data-go="${prev}" title="${esc0(CODAL[prev].l)}" aria-label="Previous provision">‹</button>`:""}${next?`<button class="ghost" data-go="${next}" title="${esc0(CODAL[next].l)}" aria-label="Next provision">›</button>`:""}</span></div>`+
+    (c.n?`<p class="cp-note${c.x?" x":""}">${esc0(c.n)}</p>`:"")+`<div class="cp-txt">${ps}</div>`+
+    `<div class="cp-foot">${rb?`<button class="ghost" data-rev="${esc0(k)}">Open in reviewer</button>`:""}<button class="ghost" data-copy="${esc0(k)}">Copy text</button></div></div>`;
+}
+let cpRef=null, cpPinned=false, cpT=0;
+function openPop(keys,ref,pin){
+  clearTimeout(cpT);
+  const ks=keys.filter(k=>CODAL[k.split("#")[0]]); if(!ks.length)return;
+  if(cpRef&&cpRef!==ref)cpRef.setAttribute&&cpRef.setAttribute("aria-expanded","false");
+  cpRef=ref; cpPinned=!!pin; if(ref&&ref.setAttribute)ref.setAttribute("aria-expanded","true");
+  const title=ks.length>1?`${ks.length} provisions`:"Codal text";
+  CP.innerHTML=`<div class="cp-head"><span class="cp-t">${title}</span><button class="ghost" id="cpX" aria-label="Close">Close <kbd>Esc</kbd></button></div><div class="cp-body">${ks.map(artHTML).join("")}<div class="cp-src">Text: Supreme Court E-Library (via the lexifina/philippines-law mirror) and this reviewer's codal blocks; bold marks periods, ages and key qualifiers.</div></div>`;
+  CP.hidden=false; CP.classList.remove("sheet","center"); CP.style.transform="";
+  placePop();
+  const on=CP.querySelector(".cp-txt p.on"); if(on)on.scrollIntoView({block:"nearest"});
+}
+function placePop(){
+  if(!cpRef||!cpRef.getBoundingClientRect||!document.contains(cpRef)){CP.classList.add(innerWidth<640?"sheet":"center");CP.style.left=CP.style.top="";return}
+  if(innerWidth<640){CP.classList.add("sheet");CP.style.left=CP.style.top="";return}
+  const r=cpRef.getBoundingClientRect(), w=CP.offsetWidth, h=CP.offsetHeight;
+  let left=Math.min(Math.max(8,r.left),innerWidth-w-8);
+  let top=r.bottom+8; if(top+h>innerHeight-8&&r.top-h-8>8)top=r.top-h-8;
+  CP.style.left=(left+scrollX)+"px"; CP.style.top=(top+scrollY)+"px";
+}
+function closePop(){clearTimeout(cpT);CP.hidden=true;CP.innerHTML="";if(cpRef&&cpRef.setAttribute)cpRef.setAttribute("aria-expanded","false");cpRef=null;cpPinned=false}
+document.addEventListener("click",e=>{
+  const r=e.target.closest(".cref");
+  if(r){
+    if(r.closest(".bl:not(.shown)"))return; // blur mode reveals first
+    e.preventDefault();e.stopPropagation();
+    if(cpRef===r&&cpPinned){closePop();return}
+    openPop(r.dataset.k.split(","),r,true);return}
+  if(e.target.closest("#cpop")){
+    const b=e.target.closest("button");if(!b)return;
+    if(b.id==="cpX")closePop();
+    else if(b.dataset.go){const a=b.closest(".cp-art");a.outerHTML=artHTML(b.dataset.go);cpPinned=true}
+    else if(b.dataset.rev){const el=revBlock(b.dataset.rev);closePop();closeOvl();closeGS();setFocus&&document.body.classList.contains("inquiz")&&setFocus(false);setTab("rev");goTo(el)}
+    else if(b.dataset.copy){const c=CODAL[b.dataset.copy];const txt=`${c.l}. ${c.p.join("\n")}`;(navigator.clipboard?navigator.clipboard.writeText(txt):Promise.reject()).then(()=>{b.textContent="Copied"},()=>{b.textContent="Copy failed"})}
+    return}
+  if(!CP.hidden)closePop();
+},true);
+document.addEventListener("keydown",e=>{
+  const r=e.target.closest&&e.target.closest(".cref");
+  if(r&&(e.key==="Enter"||e.key===" ")){e.preventDefault();e.stopPropagation();openPop(r.dataset.k.split(","),r,true)}
+},true);
+document.addEventListener("mouseover",e=>{
+  if(!FINE.matches)return;
+  const r=e.target.closest(".cref");
+  if(r){if(cpRef===r){clearTimeout(cpT);return}if(cpPinned||r.closest(".bl:not(.shown)"))return;clearTimeout(cpT);cpT=setTimeout(()=>openPop(r.dataset.k.split(","),r,false),260);return}
+  if(e.target.closest("#cpop")){clearTimeout(cpT);return}
+  if(!cpPinned&&!CP.hidden){clearTimeout(cpT);cpT=setTimeout(closePop,280)}
+  else if(!cpPinned)clearTimeout(cpT);
+});
+addEventListener("resize",()=>{if(!CP.hidden)placePop()});
+
+/* ---------- overlay ---------- */
+function openOvl(title,html){$("ovlT").textContent=title;$("ovlB").innerHTML=html;$("ovl").hidden=false;$("ovlX").focus()}
+function closeOvl(){$("ovl").hidden=true;$("ovlB").innerHTML=""}
+$("ovlX").onclick=closeOvl;
+$("ovl").addEventListener("click",e=>{if(e.target.id==="ovl")closeOvl()});
+function showKeys(){openOvl("Keyboard shortcuts",`<dl class="keys">
+<h3>Quiz</h3><dt><kbd>1</kbd>–<kbd>9</kbd> or <kbd>A</kbd>–<kbd>E</kbd></dt><dd>Pick a choice (true/false: <kbd>1</kbd> true, <kbd>2</kbd> false)</dd>
+<dt><kbd>Enter</kbd> or <kbd>→</kbd></dt><dd>Next item (or see results on the last one)</dd>
+<dt><kbd>←</kbd></dt><dd>Previous item</dd>
+<dt><kbd>F</kbd></dt><dd>Focus mode on or off (hides the header, tabs and footer)</dd>
+<dt><kbd>Esc</kbd></dt><dd>Close a pop-up, then leave focus mode</dd>
+<h3>Anywhere</h3><dt><kbd>/</kbd></dt><dd>Search everything: reviewer, cases, quiz items and codal text</dd>
+<dt><kbd>↑</kbd> <kbd>↓</kbd> <kbd>Enter</kbd></dt><dd>Move through search results and open one</dd>
+<dt><kbd>?</kbd></dt><dd>This list</dd>
+<h3>Article pop-ups</h3><dt>Hover, click or <kbd>Tab</kbd> + <kbd>Enter</kbd></dt><dd>Show the verbatim provision for any underlined article; ‹ › step to the neighbouring article</dd>
+<h3>Drill and videos</h3><dt>As before</dt><dd>Drill: <kbd>1</kbd>–<kbd>4</kbd> rate, <kbd>Enter</kbd> continue. Videos: <kbd>Space</kbd> play, <kbd>←</kbd> <kbd>→</kbd> 10 s, <kbd>C</kbd> captions</dd></dl>`)}
+
+/* ---------- universal search ---------- */
+let GS=null;
+function gsIndex(){
+  if(GS)return GS;
+  const rev=[], cases=[];
+  document.querySelectorAll("#rcontent :is(p,li,.codal,td,h3,h4)").forEach(el=>{
+    if(el.querySelector("p,li,td")||el.closest(".viz,.case"))return;
+    rev.push({el,t:el.textContent.replace(/\s+/g," ").trim(),sec:el.closest("section.rv")})});
+  document.querySelectorAll("#rcontent .case").forEach(el=>{const cn=el.querySelector(".cn");if(!cn)return;
+    cases.push({el,name:cn.textContent.trim(),t:el.textContent.replace(/\s+/g," ").trim(),sec:el.closest("section.rv")})});
+  const quiz=DATA.map(q=>({q,t:plain([q.q,...(q.st||[]),...q.c,q.e,q.k||"",q.s].join(" ")).replace(/\s+/g," ")}));
+  const cod=Object.entries(CODAL).map(([k,c])=>({k,c,t:c.l+" "+c.p.join(" ")}));
+  return GS={rev,cases,quiz,cod};
+}
+function artQuery(q){
+  const m=q.trim().match(/^(fc|ncc|rpc|family code|civil code)?\s*(?:arts?\.?|articles?)?\s*(\d{1,4})\s*(?:,?\s*(fc|ncc|rpc|of the family code|of the civil code))?$/i);
+  if(!m||(!m[1]&&!m[3]&&!/art/i.test(q)))return [];
+  const code=(m[1]||m[3]||"").toLowerCase(), n=m[2];
+  const cs=/fc|family/.test(code)?["FC"]:/ncc|civil/.test(code)?["NCC"]:/rpc/.test(code)?["RPC"]:["FC","NCC"];
+  return cs.map(c=>`${c} ${n}`).filter(k=>CODAL[k]);
+}
+function snip(t,toks){
+  const lo=t.toLowerCase();let p=-1,len=0;for(const w of toks){const i=lo.indexOf(w);if(i>=0&&(p<0||i<p)){p=i;len=w.length}}
+  if(p<0)return esc0(t.slice(0,160))+(t.length>160?"…":"");
+  const s=Math.max(0,p-60);let out=t.slice(s,p+170);
+  let h=esc0(out);toks.forEach(w=>{if(w.length<2)return;h=h.replace(new RegExp(w.replace(/[.*+?^${}()|[\]\\]/g,"\\$&").replace(/&/g,"&amp;"),"gi"),x=>`<mark>${x}</mark>`)});
+  return (s>0?"…":"")+h+(p+170<t.length?"…":"");
+}
+let gsHits=[], gsAct=-1, gsMore={};
+function runGS(){
+  const raw=$("gsq").value.trim(), box=$("gsres");
+  if(raw.length<2){box.hidden=true;box.innerHTML="";return}
+  const I=gsIndex(), toks=raw.toLowerCase().split(/\s+/).filter(Boolean);
+  const all=x=>{const lo=x.t.toLowerCase();return toks.every(w=>lo.includes(w))};
+  const exact=artQuery(raw);
+  const groups=[
+    ["cod","Codal provisions",[...exact.map(k=>I.cod.find(x=>x.k===k)),...I.cod.filter(x=>!exact.includes(x.k)&&all(x))]],
+    ["rev","Reviewer",I.rev.filter(all)],
+    ["cases","Cases",I.cases.filter(all).sort((a,b)=>(b.name.toLowerCase().includes(toks[0]))-(a.name.toLowerCase().includes(toks[0])))],
+    ["quiz","Quiz items",I.quiz.filter(all)]];
+  gsHits=[];let html="";
+  groups.forEach(([id,label,list])=>{
+    if(!list.length)return;
+    const lim=gsMore[id]?60:id==="cod"&&exact.length?Math.max(4,exact.length):5;
+    html+=`<div class="gs-g"><span>${label} · ${list.length}</span>${list.length>lim?`<button data-more="${id}">Show ${Math.min(60,list.length)}</button>`:""}</div>`;
+    list.slice(0,lim).forEach(x=>{const i=gsHits.length;gsHits.push([id,x]);
+      const head=id==="cod"?x.c.l:id==="rev"?x.sec.dataset.short:id==="cases"?`${x.name} · ${x.sec.dataset.short}`:`${TNAME[x.q.t]} · ${ONAME[x.q.o]}`;
+      const body=id==="cod"?snip(x.c.p.join(" "),toks):id==="cases"?snip(x.t.slice(x.name.length),toks):snip(x.t,toks);
+      html+=`<button class="gs-r" role="option" data-h="${i}"><small>${esc0(head)}</small>${body}</button>`})});
+  box.innerHTML=(html||`<div class="gs-empty">No matches for “${esc0(raw)}”.</div>`)+`<div class="gs-tip"><kbd>↑</kbd> <kbd>↓</kbd> move · <kbd>Enter</kbd> open · <kbd>Esc</kbd> close · try “Art. 36”, “FC 147” or a case name</div>`;
+  box.hidden=false; gsAct=gsHits.length?0:-1; markAct();
+}
+function markAct(){$("gsres").querySelectorAll(".gs-r").forEach((b,i)=>{b.classList.toggle("act",i===gsAct);if(i===gsAct)b.scrollIntoView({block:"nearest"})})}
+function closeGS(){$("gsres").hidden=true}
+function openHit(i){
+  const [id,x]=gsHits[i]||[]; if(!id)return;
+  closeGS();
+  if(id==="cod"){openPop([x.k],null,true);return}
+  if(id==="quiz"){const q=x.q;openOvl(`${TNAME[q.t]} · ${TART[q.t]}`,itemHTML(q,q.a,true,true));return}
+  if(document.body.classList.contains("inquiz"))setFocus(false);
+  setTab("rev");goTo(x.el);
+}
+let gsT=0;
+$("gsq").addEventListener("input",()=>{gsMore={};clearTimeout(gsT);gsT=setTimeout(runGS,150)});
+$("gsq").addEventListener("focus",()=>{if($("gsq").value.trim().length>=2)runGS()});
+$("gsq").addEventListener("keydown",e=>{
+  if(e.key==="ArrowDown"){e.preventDefault();if(gsHits.length){gsAct=(gsAct+1)%gsHits.length;markAct()}}
+  else if(e.key==="ArrowUp"){e.preventDefault();if(gsHits.length){gsAct=(gsAct-1+gsHits.length)%gsHits.length;markAct()}}
+  else if(e.key==="Enter"){e.preventDefault();if(gsAct>=0)openHit(gsAct)}
+  else if(e.key==="Escape"){e.preventDefault();if(!$("gsres").hidden)closeGS();else $("gsq").blur()}
+});
+$("gsres").addEventListener("mousedown",e=>e.preventDefault());
+$("gsres").addEventListener("click",e=>{
+  const m=e.target.closest("[data-more]");if(m){gsMore[m.dataset.more]=1;runGS();return}
+  const b=e.target.closest("[data-h]");if(b)openHit(+b.dataset.h)});
+document.addEventListener("click",e=>{if(!e.target.closest("#gsrow"))closeGS()});
+
+/* global keys: / search, ? shortcuts, Esc closes the top-most thing */
+document.addEventListener("keydown",e=>{
+  if(e.ctrlKey||e.metaKey||e.altKey)return;
+  const tag=e.target.tagName, typing=tag==="INPUT"||tag==="TEXTAREA"||tag==="SELECT"||e.target.isContentEditable;
+  if(e.key==="Escape"){
+    if(!CP.hidden){e.preventDefault();closePop();return}
+    if(!$("ovl").hidden){e.preventDefault();closeOvl();return}
+    if(!$("gsres").hidden){closeGS();return}
+    if(!typing&&document.body.classList.contains("focus")&&document.body.classList.contains("inquiz")){e.preventDefault();setFocus(false)}
+    return}
+  if(typing)return;
+  if(e.key==="/"&&$("vidTab")?.hidden!==false){e.preventDefault();if(document.body.classList.contains("inquiz"))setFocus(false);closePop();closeOvl();$("gsq").focus();$("gsq").select()}
+  else if(e.key==="?"){e.preventDefault();showKeys()}
+});
 __VIZJS__
 buildSide(); openSec(Math.min(store.get("pfr_sec",Math.max(0,SECS.findIndex(s=>s.id===CONFIG.defaultSection))),SECS.length-1),false); applyBlur();
 setTab(store.get("pfr_tab","quiz"));

@@ -14,8 +14,10 @@ Usage:
   videos.json               explainer videos for the Videos tab (optional; media files are published
                             next to the page, see video_src/publish_media.py)
 """
-import json, glob, os, re, argparse
+import json, glob, os, re, argparse, sys
 here = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, here)
+from codal_link import mark_text, link_html, tag_codal_blocks
 ap = argparse.ArgumentParser(); ap.add_argument('--data', default='example_data'); ap.add_argument('--out', default='build/site.html')
 A = ap.parse_args()
 J = lambda v: json.dumps(v, ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/')
@@ -35,7 +37,18 @@ for x in items:
     if x.get('statements'): o['st'] = x['statements']
     if x.get('key_note'): o['k'] = x['key_note']
     data.append(o)
-rev = '\n'.join(open(f).read() for f in sorted(glob.glob(os.path.join(A.data, 'reviewer', '*.html'))))
+# Article pop-ups: data/codal.json (built by data_src/codal.py) holds the verbatim text; citations in the
+# quiz text become \ue000keys\ue001text\ue002 markers and citations in the reviewer become <a class="cref">.
+codal = load(os.path.join(A.data, 'codal.json'), {})
+NCC_TOPICS = set(cfg.get('nccTopics', ['laws', 'human', 'persons', 'names', 'absence', 'funerals', 'civreg']))
+for o in data:
+    d = 'NCC' if o['t'] in NCC_TOPICS else 'FC'
+    for f in ('q', 'e', 'k'):
+        if o.get(f): o[f] = mark_text(o[f], d, codal)
+    for f in ('c', 'st'):
+        if o.get(f): o[f] = [mark_text(x, d, codal) for x in o[f]]
+rev = '\n'.join(link_html(tag_codal_blocks(open(f).read(), os.path.basename(f)), os.path.basename(f), codal)
+                for f in sorted(glob.glob(os.path.join(A.data, 'reviewer', '*.html'))))
 cl = [{k: x[k] for k in ('id', 'topic', 'art', 'text', 'accept', 'why') if k in x} for x in load(os.path.join(A.data, 'drill', 'cloze.json'), [])]
 al = [{k: x[k] for k in ('id', 'topic', 'art', 'original', 'altered', 'why')} for x in load(os.path.join(A.data, 'drill', 'alter.json'), [])]
 gr = load(os.path.join(A.data, 'drill', 'grids.json'), [])
@@ -66,8 +79,9 @@ for v in vids:
 t = t.replace('__VIDEOCSS__', open(os.path.join(vd, 'video.css')).read()).replace('__VIDEOHTML__', open(os.path.join(vd, 'video.html')).read())
 t = t.replace('__VIDEOJS__', open(os.path.join(vd, 'video.js')).read().replace('__VIDEOS__', J(vids)))
 t = t.replace('__VIZCSS__', open(os.path.join(here, 'viz.css')).read()).replace('__VIZJS__', open(os.path.join(here, 'viz.js')).read())
-t = t.replace('__CONFIG__', J(cfg)).replace('__DATA__', J(data)).replace('__REVIEWER__', rev)
+t = t.replace('__CONFIG__', J(cfg)).replace('__DATA__', J(data)).replace('__REVIEWER__', rev).replace('__CODAL__', J(codal))
 assert '__' not in ''.join(s for s in ['__CONFIG__', '__DATA__', '__REVIEWER__'] if s in t) , 'unfilled placeholder'
 os.makedirs(os.path.dirname(os.path.abspath(A.out)), exist_ok=True)
 open(A.out, 'w').write(t)
-print(f'wrote {A.out}: {len(t):,} bytes · {len(data)} questions · {len(cl)} cloze · {len(al)} alter · {len(gr)} grids · {len(vids)} videos')
+nlinks = rev.count('class="cref"') + sum(json.dumps(o, ensure_ascii=False).count('\ue000') for o in data)
+print(f'wrote {A.out}: {len(t):,} bytes · {len(codal)} provisions, {nlinks} article links · {len(data)} questions · {len(cl)} cloze · {len(al)} alter · {len(gr)} grids · {len(vids)} videos')
