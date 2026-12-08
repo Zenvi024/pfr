@@ -253,6 +253,29 @@ def norm(s):
     return re.sub(r"[^a-z0-9]", "", s.lower())
 
 
+def fc_sources(db):
+    """FC article -> ([source keys], amended?) from the source note that ends each article: "(109a)",
+    "(53a, 55a)", "(161a, 162a, 163a, 202a-205a)", "(27a, E.O. 91 and PD 603)". "(n)" means new."""
+    out = {}
+    for k, v in db.items():
+        if not k.startswith("FC ") or not v["p"]:
+            continue
+        m = re.search(r"\(([^()]*\d[^()]*)\)\s*\.?\s*$", v["p"][-1])
+        if not m or re.search(r"amended|Rule|Sec", m.group(1)):
+            continue
+        note = m.group(1)
+        pre = "PD603" if re.search(r"P\.?\s?D\.?\s*603", note) else "NCC"
+        note = re.sub(r"E\.\s?O\.\s?(?:No\.\s*)?\d+|P\.?\s?D\.?\s*(?:No\.\s*)?603|R\.?\s?A\.?\s*\d+", " ", note)
+        keys, amended = [], False
+        for a, sa, b in re.findall(r"(\d+)([a-z]?)(?:\s*-\s*(\d+)[a-z]?)?", note):
+            amended = amended or sa == "a"
+            for n in range(int(a), int(b or a) + 1):
+                keys.append(f"{pre} {n}")
+        if keys:
+            out[k] = (keys, amended)
+    return out
+
+
 def cited_keys(db):
     """Every key the quiz bank or the reviewer cites (resolved against the full mirror)."""
     from codal_link import find, resolve, section_default
@@ -285,6 +308,7 @@ def main():
         while len(v["p"]) > 1 and re.match(r"(?:SECTION|CHAPTER|TITLE|BOOK)\s+[\w.]+\s*—", v["p"][-1]):
             v["p"].pop()
     apply_amendments(db)
+    sources = fc_sources(db)
     blocks = reviewer_blocks()
     # reviewer bold terms per key; fallback text where the mirror lacks the provision
     strong = {}
@@ -323,6 +347,18 @@ def main():
             if st:
                 v["b"] = st
             keep[k] = v
+    # NCC vs FC comparison: each FC article lists the Civil Code (or P.D. 603) articles it came from
+    for k, (srcs, amended) in sources.items():
+        if k not in keep:
+            continue
+        have = [x for x in srcs if x in db]
+        for x in have:
+            if x not in keep:
+                keep[x] = db[x]
+        if have:
+            keep[k]["s"] = have
+            if not amended:
+                keep[k]["sv"] = 1          # taken without change ("(109)", not "(109a)")
     # diff report: reviewer full blocks that disagree with the mirror text
     diffs = []
     for keys, body, label, full in blocks:

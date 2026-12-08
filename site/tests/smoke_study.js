@@ -1,0 +1,57 @@
+// Study tools: quiz-trap layout, reading settings, highlighter + notes, NCC vs FC comparison, summary sheets.
+// NODE_PATH=$(npm root -g) CHROMIUM=/opt/pw-browsers/chromium node tests/smoke_study.js
+const {chromium}=require('playwright');const path=require('path');
+const URL='file://'+path.resolve(__dirname,'../build/site.html');
+let bad=0;const ok=(c,m)=>{console.log((c?'ok':'FAIL')+' - '+m);if(!c)bad++};
+(async()=>{const b=await chromium.launch(process.env.CHROMIUM?{executablePath:process.env.CHROMIUM}:{});
+for(const [w,scheme] of [[400,'light'],[1280,'dark']]){
+  const ctx=await b.newContext({viewport:{width:w,height:860},colorScheme:scheme});const p=await ctx.newPage();
+  const errs=[];p.on('pageerror',e=>errs.push(e.message));
+  await p.goto(URL);await p.click('#tabRev');
+  // quiz traps
+  const tr=await p.evaluate(()=>({n:document.querySelectorAll('#rcontent .note.trap.tp').length,all:document.querySelectorAll('#rcontent .note.trap').length,vd:document.querySelectorAll('#rcontent .tp .vd.no').length,li:document.querySelectorAll('#rcontent .tp-list>li').length}));
+  ok(tr.n===tr.all&&tr.n>=150,`${w}: every trap note restructured (${tr.n}/${tr.all})`);ok(tr.vd>100&&tr.li>300,`${w}: verdict badges ${tr.vd}, claim bullets ${tr.li}`);
+  // reading settings
+  await p.click('#rdBtn');ok(await p.isVisible('#rdPanel'),`${w}: Aa opens reading settings`);
+  const fs0=await p.evaluate(()=>parseFloat(getComputedStyle(document.documentElement).fontSize));
+  await p.click('#rdPanel [data-rd="size"][data-v="1"]');await p.click('#rdPanel [data-rd="size"][data-v="1"]');
+  const fs1=await p.evaluate(()=>parseFloat(getComputedStyle(document.documentElement).fontSize));ok(fs1>fs0,`${w}: A+ enlarges text ${fs0}→${fs1}`);
+  await p.click('[data-set="measure"] [data-v="60"]');await p.click('[data-set="lh"] [data-v="1.32"]');await p.click('#rdFonts [data-f="dys"]');await p.click('[data-set="theme"] [data-v="sepia"]');
+  const rd=await p.evaluate(()=>{const rv=document.querySelector('section.rv:not([hidden])');const cs=getComputedStyle(rv);return {mw:parseFloat(cs.maxWidth),lh:parseFloat(cs.lineHeight)/parseFloat(cs.fontSize),body:getComputedStyle(document.body).fontFamily,theme:document.documentElement.dataset.theme,bg:getComputedStyle(document.body).backgroundColor}});
+  ok(rd.lh>2.1&&/OpenDyslexic/.test(rd.body)&&rd.theme==='sepia',`${w}: spacing ${rd.lh.toFixed(2)}, font ${rd.body.slice(0,14)}, theme ${rd.theme} (${rd.bg})`);
+  await p.waitForTimeout(300);ok(await p.evaluate(()=>document.fonts.check('16px OpenDyslexic')),`${w}: OpenDyslexic loads from fonts/`);
+  await p.reload();await p.click('#tabRev');ok(await p.evaluate(()=>document.documentElement.dataset.theme==='sepia'),`${w}: reading settings persist`);
+  await p.click('#rdBtn');await p.click('#rdReset');await p.keyboard.press('Escape');ok(!(await p.isVisible('#rdPanel'))&&await p.evaluate(()=>!document.documentElement.dataset.theme),`${w}: reset + Esc`);
+  // highlight + note
+  const i=await p.evaluate(()=>SECS.findIndex(s=>s.id==='rights'));await p.evaluate(i=>openSec(i,false),i);
+  await p.evaluate(()=>{const el=[...document.querySelectorAll('section#rights p')].find(x=>!x.classList.contains('lede')&&x.firstChild&&x.firstChild.nodeType===3);el.scrollIntoView({block:'center'});const r=document.createRange();r.setStart(el.firstChild,0);r.setEnd(el.firstChild,30);getSelection().removeAllRanges();getSelection().addRange(r)});
+  await p.waitForTimeout(450);ok(await p.isVisible('#hlbar'),`${w}: selecting text shows the highlighter`);
+  await p.click('#hlbar [data-note]');ok(await p.isVisible('#hledit'),`${w}: Note opens the editor`);
+  await p.fill('#heNote','zebra mnemonic for Title III');await p.click('#heX');
+  const hl=await p.evaluate(()=>({m:document.querySelectorAll('mark.hl').length,n:document.querySelectorAll('mark.hl.nlast').length,ct:document.getElementById('notesCt').textContent}));
+  ok(hl.m>=1&&hl.n===1&&hl.ct==='1',`${w}: highlight painted with note marker ${JSON.stringify(hl)}`);
+  await p.reload();await p.click('#tabRev');ok(await p.evaluate(()=>document.querySelectorAll('mark.hl.nlast').length===1),`${w}: highlight survives reload`);
+  await p.click('#gsq');await p.keyboard.type('zebra mnemonic');await p.waitForTimeout(400);
+  const g=await p.$$eval('#gsres .gs-g span',x=>x.map(e=>e.textContent));ok(g.some(x=>/My highlights/.test(x)),`${w}: universal search finds notes (${g})`);
+  await p.keyboard.press('Enter');await p.waitForTimeout(300);ok(await p.evaluate(()=>document.querySelector('mark.hl.act')!==null),`${w}: search result jumps to the highlight`);
+  await p.click('#notesBtn');ok(await p.isVisible('#ntList .nt-i'),`${w}: My notes lists it`);
+  await p.fill('#ntQ','nothing-like-this');ok(!(await p.isVisible('#ntList .nt-i')),`${w}: notes filter`);await p.fill('#ntQ','');
+  await p.click('#ntList [data-del]');ok(await p.evaluate(()=>!document.querySelector('mark.hl')&&JSON.parse(localStorage.getItem('pfr_hl')).length===0),`${w}: delete removes it`);await p.keyboard.press('Escape');
+  // NCC vs FC
+  const cb=await p.$('section#rights .cmpbtn');await cb.scrollIntoViewIfNeeded();await cb.click();
+  const cmp=await p.evaluate(()=>{const c=document.querySelector('section#rights .cmp');return c&&{ins:[...c.querySelectorAll('ins')].map(x=>x.textContent),head:c.querySelector('.cmp-h b').textContent}});
+  ok(cmp&&cmp.ins.some(x=>/love/.test(x)),`${w}: FC 68 vs NCC 109 marks "love" as added (${cmp&&cmp.head})`);
+  await p.click('#cmpBtn');const nc=await p.$$eval('.cmp-ovl .cmp',x=>x.length);ok(nc>=10,`${w}: section comparison lists ${nc} articles`);await p.keyboard.press('Escape');
+  await p.evaluate(()=>openPop(['FC 69'],null,true));await p.click('#cpop [data-pcmp]');ok(await p.isVisible('#cpop .cmp'),`${w}: pop-up compare`);await p.keyboard.press('Escape');
+  ok(await p.evaluate(()=>Object.keys(SRCOF).length)>150,`${w}: FC articles with a Civil Code source`);
+  // summary sheets
+  await p.click('#sheetBtn');ok(await p.isVisible('#sheetView .sheet'),`${w}: summary sheet opens`);
+  const fit=await p.textContent('#svFit');ok(/one page/.test(fit),`${w}: ${fit.slice(0,90)}`);
+  const pages=await p.evaluate(()=>SECS.map(s=>prepSheets([s.id],'8.5in 13in',true,'one')[0]).filter(r=>r.pages>1).map(r=>r.id));ok(!pages.length,`${w}: every topic fits one long-bond page ${pages}`);
+  const sw2=await p.evaluate(()=>document.querySelector('#sheetView').scrollWidth);ok(sw2<=w,`${w}: sheet viewer fits the width (${sw2})`);
+  await p.screenshot({path:`build/study_sheet_${w}.png`});await p.keyboard.press('Escape');ok(!(await p.isVisible('#sheetView')),`${w}: Esc closes the sheet`);
+  const sw=await p.evaluate(()=>document.documentElement.scrollWidth);ok(sw<=w,`${w}: no horizontal scroll (${sw})`);
+  ok(!errs.length,`${w}: no page errors ${errs.join('; ')}`);
+  await ctx.close();
+}
+await b.close();console.log(bad?`${bad} FAILED`:'OK');process.exit(bad?1:0)})();

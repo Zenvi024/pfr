@@ -1,0 +1,37 @@
+<!-- study tools (study.js): reading panel, highlighter bar + note editor, summary-sheet viewer, print root -->
+<div id="rdPanel" class="sp-pop" hidden role="dialog" aria-label="Reading settings">
+  <div class="sp-h"><b>Reading settings</b><button class="ghost" id="rdX" aria-label="Close">Close <kbd>Esc</kbd></button></div>
+  <div class="sp-row"><span class="sp-k">Text size</span>
+    <div class="sp-ctl"><button class="ghost" data-rd="size" data-v="-1" aria-label="Smaller text">A−</button><input type="range" id="rdSize" min="85" max="150" step="5" aria-label="Text size"><output id="rdSizeV"></output><button class="ghost" data-rd="size" data-v="1" aria-label="Larger text">A+</button></div></div>
+  <div class="sp-row"><span class="sp-k">Line width</span><div class="seg" data-set="measure"><button data-v="60">Narrow</button><button data-v="74">Medium</button><button data-v="90">Wide</button><button data-v="0">Full</button></div></div>
+  <div class="sp-row"><span class="sp-k">Line spacing</span><div class="seg" data-set="lh"><button data-v="0.88">Tight</button><button data-v="1">Normal</button><button data-v="1.15">Relaxed</button><button data-v="1.32">Loose</button></div></div>
+  <div class="sp-row"><span class="sp-k">Letter spacing</span><div class="seg" data-set="ls"><button data-v="0">Normal</button><button data-v="0.03">Wide</button><button data-v="0.06">Wider</button></div></div>
+  <div class="sp-row sp-col"><span class="sp-k">Font</span><div class="fonts" id="rdFonts"></div></div>
+  <div class="sp-row"><span class="sp-k">Theme</span><div class="seg" data-set="theme"><button data-v="auto">Auto</button><button data-v="light">Light</button><button data-v="sepia">Sepia</button><button data-v="dark">Dark</button></div></div>
+  <p class="sp-prev" id="rdPrev">Art. 36. A marriage contracted by any party who, at the time of the celebration, was <b>psychologically incapacitated</b> to comply with the essential marital obligations of marriage, shall likewise be <b>void</b>.</p>
+  <div class="sp-f"><span class="tiny">Applies to the reviewer, quiz text and pop-ups. Saved on this device.</span><button class="ghost" id="rdReset">Reset</button></div>
+</div>
+<div id="hlbar" hidden role="toolbar" aria-label="Highlight the selected text">
+  <button data-c="y" class="sw sw-y" aria-label="Highlight yellow" title="Yellow"></button><button data-c="g" class="sw sw-g" aria-label="Highlight green" title="Green"></button><button data-c="b" class="sw sw-b" aria-label="Highlight blue" title="Blue"></button><button data-c="p" class="sw sw-p" aria-label="Highlight pink" title="Pink"></button><button data-note="1" class="hl-nb" title="Highlight and add a note">Note</button>
+</div>
+<div id="hledit" hidden role="dialog" aria-label="Highlight">
+  <div class="he-top"><span class="he-sw"><button data-c="y" class="sw sw-y" aria-label="Yellow"></button><button data-c="g" class="sw sw-g" aria-label="Green"></button><button data-c="b" class="sw sw-b" aria-label="Blue"></button><button data-c="p" class="sw sw-p" aria-label="Pink"></button></span><button class="ghost" id="heDel">Remove</button><button class="ghost" id="heX" aria-label="Close">Done</button></div>
+  <textarea id="heNote" rows="3" placeholder="Add a note (saved automatically)"></textarea>
+</div>
+<div id="sheetView" hidden role="dialog" aria-modal="true" aria-labelledby="svT">
+  <div class="sv-bar">
+    <b id="svT">Summary sheet</b>
+    <select id="svSec" aria-label="Topic"></select>
+    <label class="tiny" for="svPaper">Paper</label>
+    <select id="svPaper"><option value="8.5in 13in">Long bond 8.5 × 13 in</option><option value="210mm 297mm">A4</option><option value="8.5in 11in">Letter</option></select>
+    <select id="svLen" aria-label="Length"><option value="one">Fit to one page</option><option value="full">Full (may run longer)</option></select>
+    <button class="primary" id="svPrint">Print this sheet</button>
+    <button class="ghost" id="svPrintAll">Print all topics</button>
+    <a class="ghost btnlike" id="svPdf" target="_blank" rel="noopener">PDF</a>
+    <button class="ghost" id="svX">Close <kbd>Esc</kbd></button>
+  </div>
+  <div class="sv-fit tiny" id="svFit"></div>
+  <div class="sv-body" id="svBody"></div>
+</div>
+<div id="printRoot" aria-hidden="true"></div>
+<template id="sheets">__SHEETS__</template>

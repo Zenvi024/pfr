@@ -18,6 +18,9 @@ import json, glob, os, re, argparse, sys
 here = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, here)
 from codal_link import mark_text, link_html, tag_codal_blocks
+from traps import structure_traps
+from onepager import sheet
+import shutil
 ap = argparse.ArgumentParser(); ap.add_argument('--data', default='example_data'); ap.add_argument('--out', default='build/site.html')
 A = ap.parse_args()
 J = lambda v: json.dumps(v, ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/')
@@ -47,8 +50,11 @@ for o in data:
         if o.get(f): o[f] = mark_text(o[f], d, codal)
     for f in ('c', 'st'):
         if o.get(f): o[f] = [mark_text(x, d, codal) for x in o[f]]
-rev = '\n'.join(link_html(tag_codal_blocks(open(f).read(), os.path.basename(f)), os.path.basename(f), codal)
-                for f in sorted(glob.glob(os.path.join(A.data, 'reviewer', '*.html'))))
+rev_files = sorted(glob.glob(os.path.join(A.data, 'reviewer', '*.html')))
+rev_src = {f: structure_traps(open(f).read()) for f in rev_files}
+rev = '\n'.join(link_html(tag_codal_blocks(rev_src[f], os.path.basename(f)), os.path.basename(f), codal) for f in rev_files)
+# summary sheets: one compact page per section, built from the section's checklist, traps, cases (onepager.py)
+sheets = '\n'.join(link_html(sheet(rev_src[f])[1], os.path.basename(f), codal) for f in rev_files)
 cl = [{k: x[k] for k in ('id', 'topic', 'art', 'text', 'accept', 'why') if k in x} for x in load(os.path.join(A.data, 'drill', 'cloze.json'), [])]
 al = [{k: x[k] for k in ('id', 'topic', 'art', 'original', 'altered', 'why')} for x in load(os.path.join(A.data, 'drill', 'alter.json'), [])]
 gr = load(os.path.join(A.data, 'drill', 'grids.json'), [])
@@ -79,6 +85,11 @@ for v in vids:
 t = t.replace('__VIDEOCSS__', open(os.path.join(vd, 'video.css')).read()).replace('__VIDEOHTML__', open(os.path.join(vd, 'video.html')).read())
 t = t.replace('__VIDEOJS__', open(os.path.join(vd, 'video.js')).read().replace('__VIDEOS__', J(vids)))
 t = t.replace('__VIZCSS__', open(os.path.join(here, 'viz.css')).read()).replace('__VIZJS__', open(os.path.join(here, 'viz.js')).read())
+t = t.replace('__STUDYCSS__', open(os.path.join(here, 'study.css')).read()).replace('__STUDYHTML__', open(os.path.join(here, 'study.html')).read())
+t = t.replace('__STUDYJS__', open(os.path.join(here, 'study.js')).read()).replace('__SHEETS__', sheets)
+# fonts the reading panel offers that Google Fonts lacks (OpenDyslexic, SIL OFL) ship next to the page
+fd = os.path.join(os.path.dirname(os.path.abspath(A.out)), 'fonts'); os.makedirs(fd, exist_ok=True)
+for f in glob.glob(os.path.join(here, 'fonts', '*')): shutil.copy(f, fd)
 t = t.replace('__CONFIG__', J(cfg)).replace('__DATA__', J(data)).replace('__REVIEWER__', rev).replace('__CODAL__', J(codal))
 assert '__' not in ''.join(s for s in ['__CONFIG__', '__DATA__', '__REVIEWER__'] if s in t) , 'unfilled placeholder'
 os.makedirs(os.path.dirname(os.path.abspath(A.out)), exist_ok=True)
