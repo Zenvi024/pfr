@@ -58,6 +58,7 @@ function toggleRD(on){
 }
 
 /* ---------- 1b. modes: focus (reading) mode and blur mode, from the floating Aa panel or F / B ---------- */
+const HLKEY={"1":"y","2":"g","3":"b","4":"p"};
 const tabNow=()=>!$("revTab").hidden?"rev":!$("quizTab").hidden?"quiz":"other";
 let READING=store.get("pfr_reading",false);
 // keep the paragraph you are reading at the same height on screen when the layout around it changes
@@ -98,7 +99,15 @@ document.addEventListener("keydown",e=>{
   const t=e.target,tag=t.tagName;
   if(tag==="INPUT"||tag==="TEXTAREA"||tag==="SELECT"||t.isContentEditable)return;
   if(tabNow()!=="rev"||!$("ovl").hidden||!$("sheetView").hidden)return;
-  const k=e.key.toLowerCase();
+  const k=e.key.toLowerCase(),c=HLKEY[e.key];
+  // highlighter: 1-4 colour the selected text, N highlights it and opens a note; with a highlight open, 1-4 recolour it and Delete removes it
+  if(!e.repeat&&(c||k==="n"||e.key==="Delete"||e.key==="Backspace")){
+    if(edH&&!ED.hidden){
+      if(c){e.preventDefault();ED.querySelector(`.sw[data-c="${c}"]`).click();return}
+      if(e.key==="Delete"||e.key==="Backspace"){e.preventDefault();$("heDel").click();return}
+    }else if((c||k==="n")&&selRange()){
+      e.preventDefault();if(c)addHL(c);else{const h=addHL("y");if(h)openEdit(h,true)}return}
+  }
   if(e.key==="/"&&READING)setReading(false);   // let the search box show; the global handler then focuses it
   else if(e.repeat)return;
   else if(k==="f"){e.preventDefault();setReading(!READING)}
@@ -172,7 +181,9 @@ function addHL(c){
   while(s<e&&/\s/.test(m.text[s]))s++;while(e>s&&/\s/.test(m.text[e-1]))e--;
   if(e-s<2)return null;
   const h={id:Date.now().toString(36)+Math.random().toString(36).slice(2,6),sec:sec.id,s,e,q:m.text.slice(s,e),pre:m.text.slice(Math.max(0,s-40),s),suf:m.text.slice(e,e+40),c,n:"",t:Date.now()};
-  HL.push(h);getSelection().removeAllRanges();hideBar();paint(h,m);saveHL();return h;
+  HL.push(h);getSelection().removeAllRanges();hideBar();paint(h,m);saveHL();
+  const ms=marksOf(h.id);ms.forEach(x=>x.classList.add("fresh"));setTimeout(()=>ms.forEach(x=>x.classList.remove("fresh")),700);
+  return h;
 }
 const BAR=$("hlbar"), COARSE=matchMedia("(pointer:coarse)");
 function hideBar(){BAR.hidden=true}

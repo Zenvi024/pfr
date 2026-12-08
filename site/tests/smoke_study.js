@@ -40,6 +40,13 @@ for(const [w,scheme] of [[400,'light'],[1280,'dark']]){
   const hl=await p.evaluate(()=>({m:document.querySelectorAll('mark.hl').length,n:document.querySelectorAll('mark.hl.nlast').length,ct:document.getElementById('notesCt').textContent}));
   ok(hl.m>=1&&hl.n===1&&hl.ct==='1',`${w}: highlight painted with note marker ${JSON.stringify(hl)}`);
   await p.reload();await p.click('#tabRev');ok(await p.evaluate(()=>document.querySelectorAll('mark.hl.nlast').length===1),`${w}: highlight survives reload`);
+  // highlighter keys: 1-4 colour the selection, then 1-4 recolour / Delete removes the open highlight
+  await p.evaluate(()=>{const el=[...document.querySelectorAll('section#rights p')].filter(x=>!x.classList.contains('lede')&&x.firstChild&&x.firstChild.nodeType===3&&!x.querySelector('mark'))[2];el.scrollIntoView({block:'center'});const r=document.createRange();r.setStart(el.firstChild,0);r.setEnd(el.firstChild,25);getSelection().removeAllRanges();getSelection().addRange(r)});
+  await p.waitForTimeout(400);await p.keyboard.press('3');
+  ok(await p.evaluate(()=>HL.length===2&&HL[1].c==='b'&&document.querySelectorAll('mark.hl-b').length>=1&&getSelection().isCollapsed),`${w}: key 3 highlights the selection blue`);
+  await p.evaluate(()=>openEdit(HL[1],false));await p.keyboard.press('1');ok(await p.evaluate(()=>HL[1].c==='y'),`${w}: key 1 recolours the open highlight`);
+  await p.keyboard.press('Delete');ok(await p.evaluate(()=>HL.length===1&&document.getElementById('hledit').hidden),`${w}: Delete removes it`);
+  await p.keyboard.press('2');ok(await p.evaluate(()=>HL.length===1),`${w}: number keys do nothing without a selection`);
   await p.click('#gsq');await p.keyboard.type('zebra mnemonic');await p.waitForTimeout(400);
   const g=await p.$$eval('#gsres .gs-g span',x=>x.map(e=>e.textContent));ok(g.some(x=>/My highlights/.test(x)),`${w}: universal search finds notes (${g})`);
   await p.keyboard.press('Enter');await p.waitForTimeout(300);ok(await p.evaluate(()=>document.querySelector('mark.hl.act')!==null),`${w}: search result jumps to the highlight`);
