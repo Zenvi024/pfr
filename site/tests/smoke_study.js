@@ -11,6 +11,11 @@ for(const [w,scheme] of [[400,'light'],[1280,'dark']]){
   // quiz traps
   const tr=await p.evaluate(()=>({n:document.querySelectorAll('#rcontent .note.trap.tp').length,all:document.querySelectorAll('#rcontent .note.trap').length,vd:document.querySelectorAll('#rcontent .tp .vd.no').length,li:document.querySelectorAll('#rcontent .tp-list>li').length}));
   ok(tr.n===tr.all&&tr.n>=150,`${w}: every trap note restructured (${tr.n}/${tr.all})`);ok(tr.vd>100&&tr.li>300,`${w}: verdict badges ${tr.vd}, claim bullets ${tr.li}`);
+  // Tolentino notes: header, lead, numbered lists, his-view tags; text kept
+  const tn=await p.evaluate(()=>({n:document.querySelectorAll('#rcontent .note.tol.tn').length,all:document.querySelectorAll('#rcontent .note.tol').length,ol:document.querySelectorAll('#rcontent .tn ol.tl-enum').length,view:document.querySelectorAll('#rcontent .tn .tl-view').length,
+    ex:(()=>{const el=[...document.querySelectorAll('#rcontent .note.tol')].find(n=>n.textContent.includes('valid where celebrated is valid everywhere'));return el&&el.querySelectorAll('ol.tl-enum>li').length})(),
+    tlclash:document.querySelector('#rcontent .tn .tl-tag')&&getComputedStyle(document.querySelector('#rcontent .tn .tl-tag')).display}));
+  ok(tn.n>=215&&tn.all-tn.n<=2&&tn.ol>=40&&tn.view>=15&&tn.ex===2&&tn.tlclash==='inline-block',`${w}: Tolentino notes restructured ${JSON.stringify(tn)}`);
   // reading settings
   await p.click('#rdBtn');ok(await p.isVisible('#rdPanel'),`${w}: Aa opens reading settings`);
   const fs0=await p.evaluate(()=>parseFloat(getComputedStyle(document.documentElement).fontSize));
@@ -41,7 +46,7 @@ for(const [w,scheme] of [[400,'light'],[1280,'dark']]){
   ok(hl.m>=1&&hl.n===1&&hl.ct==='1',`${w}: highlight painted with note marker ${JSON.stringify(hl)}`);
   await p.reload();await p.click('#tabRev');ok(await p.evaluate(()=>document.querySelectorAll('mark.hl.nlast').length===1),`${w}: highlight survives reload`);
   // highlighter keys: 1-4 colour the selection, then 1-4 recolour / Delete removes the open highlight
-  await p.evaluate(()=>{const el=[...document.querySelectorAll('section#rights p')].filter(x=>!x.classList.contains('lede')&&x.firstChild&&x.firstChild.nodeType===3&&!x.querySelector('mark'))[2];el.scrollIntoView({block:'center'});const r=document.createRange();r.setStart(el.firstChild,0);r.setEnd(el.firstChild,25);getSelection().removeAllRanges();getSelection().addRange(r)});
+  await p.evaluate(()=>{const el=[...document.querySelectorAll('section#rights p')].filter(x=>!x.classList.contains('lede')&&x.firstChild&&x.firstChild.nodeType===3&&x.firstChild.nodeValue.length>40&&!x.querySelector('mark'))[2];el.scrollIntoView({block:'center'});const r=document.createRange();r.setStart(el.firstChild,0);r.setEnd(el.firstChild,25);getSelection().removeAllRanges();getSelection().addRange(r)});
   await p.waitForTimeout(400);await p.keyboard.press('3');
   ok(await p.evaluate(()=>HL.length===2&&HL[1].c==='b'&&document.querySelectorAll('mark.hl-b').length>=1&&getSelection().isCollapsed),`${w}: key 3 highlights the selection blue`);
   await p.evaluate(()=>openEdit(HL[1],false));await p.keyboard.press('1');ok(await p.evaluate(()=>HL[1].c==='y'),`${w}: key 1 recolours the open highlight`);

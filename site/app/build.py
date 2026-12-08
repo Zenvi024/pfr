@@ -19,6 +19,7 @@ here = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, here)
 from codal_link import mark_text, link_html, tag_codal_blocks
 from traps import structure_traps
+from tol import structure_tol
 from onepager import sheet
 import shutil
 ap = argparse.ArgumentParser(); ap.add_argument('--data', default='example_data'); ap.add_argument('--out', default='build/site.html')
@@ -51,7 +52,7 @@ for o in data:
     for f in ('c', 'st'):
         if o.get(f): o[f] = [mark_text(x, d, codal) for x in o[f]]
 rev_files = sorted(glob.glob(os.path.join(A.data, 'reviewer', '*.html')))
-rev_src = {f: structure_traps(open(f).read()) for f in rev_files}
+rev_src = {f: structure_tol(structure_traps(open(f).read())) for f in rev_files}
 rev = '\n'.join(link_html(tag_codal_blocks(rev_src[f], os.path.basename(f)), os.path.basename(f), codal) for f in rev_files)
 # summary sheets: one compact page per section, built from the section's checklist, traps, cases (onepager.py)
 sheets = '\n'.join(link_html(sheet(rev_src[f])[1], os.path.basename(f), codal) for f in rev_files)
