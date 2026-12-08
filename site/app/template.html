@@ -396,13 +396,20 @@ __STUDYCSS__
     </div>
     <div class="prog"><i id="progBar" style="width:0"></i></div>
     <div class="tags" id="qtags"></div>
+    <div class="qbody" id="qbody">
+    <div class="qfacts">
+    <p class="qcall" id="qcall" hidden></p>
     <p class="stem" id="qstem"></p>
     <div class="stmts" id="qstmts"></div>
+    </div>
+    <div class="qans">
     <div class="choices" id="qchoices"></div>
     <div id="qfeedback" hidden></div>
     <div class="nav">
       <div><button id="prevBtn" class="ghost">Previous</button><button id="quitBtn" class="ghost">End quiz</button></div>
       <div><button id="nextBtn" class="primary">Next</button></div>
+    </div>
+    </div>
     </div>
     <div class="keyhint" id="keyhint"><span><kbd>1</kbd>–<kbd>5</kbd> or <kbd>A</kbd>–<kbd>E</kbd> answer</span><span><kbd>Enter</kbd> next</span><span><kbd>←</kbd> back</span><span><kbd>F</kbd> focus</span><span><kbd>/</kbd> search</span><span><kbd>?</kbd> all keys</span></div>
   </section>
@@ -862,9 +869,11 @@ $("ovlX").onclick=closeOvl;
 $("ovl").addEventListener("click",e=>{if(e.target.id==="ovl")closeOvl()});
 function showKeys(){openOvl("Keyboard shortcuts",`<dl class="keys">
 <h3>Quiz</h3><dt><kbd>1</kbd>–<kbd>9</kbd> or <kbd>A</kbd>–<kbd>E</kbd></dt><dd>Pick a choice (true/false: <kbd>1</kbd> true, <kbd>2</kbd> false)</dd>
+<dt><kbd>Shift</kbd> + <kbd>1</kbd>–<kbd>9</kbd> or <kbd>A</kbd>–<kbd>E</kbd></dt><dd>Cross out a choice you have eliminated (or right-click it; on a phone, long-press it). Picking a crossed-out choice un-crosses it first.</dd>
 <dt><kbd>Enter</kbd> or <kbd>→</kbd></dt><dd>Next item (or see results on the last one)</dd>
 <dt><kbd>←</kbd></dt><dd>Previous item</dd>
 <dt><kbd>F</kbd></dt><dd>Focus mode on or off (hides the header, tabs and footer)</dd>
+<dt><kbd>H</kbd></dt><dd>Fact colours on or off: numbers, ages, years and amounts in one colour; each person’s name in its own</dd>
 <dt><kbd>Esc</kbd></dt><dd>Close a pop-up, then leave focus mode</dd>
 <h3>Anywhere</h3><dt><kbd>/</kbd></dt><dd>Search everything: reviewer, cases, quiz items and codal text</dd>
 <dt><kbd>↑</kbd> <kbd>↓</kbd> <kbd>Enter</kbd></dt><dd>Move through search results and open one</dd>

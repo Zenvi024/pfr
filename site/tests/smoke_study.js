@@ -84,6 +84,25 @@ for(const [w,scheme] of [[400,'light'],[1280,'dark']]){
   const pages=await p.evaluate(()=>SECS.map(s=>prepSheets([s.id],'8.5in 13in',true,'one')[0]).filter(r=>r.pages>1).map(r=>r.id));ok(!pages.length,`${w}: every topic fits one long-bond page ${pages}`);
   const sw2=await p.evaluate(()=>document.querySelector('#sheetView').scrollWidth);ok(sw2<=w,`${w}: sheet viewer fits the width (${sw2})`);
   await p.screenshot({path:`build/study_sheet_${w}.png`});await p.keyboard.press('Escape');ok(!(await p.isVisible('#sheetView')),`${w}: Esc closes the sheet`);
+  // quiz reading aids
+  await p.click('#tabQuiz');
+  await p.evaluate(()=>startQuiz([DATA.find(x=>x.i==="R-104"),DATA.find(x=>x.i==="X-53"),DATA.find(x=>x.y==="tf")]));
+  ok(await p.textContent('#qcall')==='Was the marriage of Roderick and Faye valid?',`${w}: the question is pulled out first`);
+  ok(!(await p.textContent('#qstem')).includes('Was the marriage of Roderick'),`${w}: and not repeated in the facts`);
+  const fx=await p.evaluate(()=>({r:[...new Set([...document.querySelectorAll('#qstem .fx-nm')].filter(x=>x.textContent==='Roderick').map(x=>x.className))],f:document.querySelector('#qstem .fx-nm.fx-n1')?.textContent,n:[...document.querySelectorAll('#qstem .fx-num')].map(x=>x.textContent)}));
+  ok(fx.r.length===1&&fx.f==='Faye'&&['18','16 years','25 years','5 years'].every(x=>fx.n.includes(x)),`${w}: names keep one colour each and numbers are marked (${fx.n})`);
+  await p.keyboard.press('h');ok(await p.evaluate(()=>document.body.classList.contains('nofx')),`${w}: H turns the colours off`);await p.keyboard.press('h');
+  await p.keyboard.press('Shift+Digit1');await p.keyboard.press('Shift+KeyB');
+  ok(await p.evaluate(()=>[...document.querySelectorAll('#qchoices .struck')].map(x=>x.dataset.i).join()==='0,1'&&ans[cur]===null),`${w}: Shift+1 and Shift+B cross out without answering`);
+  await p.keyboard.press('1');ok(await p.evaluate(()=>ans[cur]===null&&!document.querySelector('#qchoices [data-i="0"]').classList.contains('struck')),`${w}: picking a crossed-out choice un-crosses it first`);
+  await p.click('#qchoices [data-i="1"]');ok(await p.evaluate(()=>ans[cur]===null&&!document.querySelector('#qchoices [data-i="1"]').classList.contains('struck')),`${w}: so does clicking one`);
+  await p.click('#qchoices [data-i="0"]',{button:'right'});ok(await p.evaluate(()=>document.querySelector('#qchoices [data-i="0"]').classList.contains('struck')),`${w}: right-click crosses out`);
+  await p.keyboard.press('3');ok(await p.evaluate(()=>ans[cur]===2&&document.querySelector('#qchoices [data-i="0"]').classList.contains('struck')),`${w}: answering keeps the strikes`);
+  const split=await p.evaluate(()=>{const a=document.querySelector('.qfacts').getBoundingClientRect(),c=document.querySelector('.qans').getBoundingClientRect();return c.left>a.right-1});
+  ok(split===(w>=1000),`${w}: two columns only on wide screens (${split})`);
+  await p.click('#nextBtn');ok(await p.evaluate(()=>!document.querySelector('#qchoices .struck')),`${w}: strikes are per item`);
+  await p.click('#prevBtn');ok(await p.evaluate(()=>document.querySelector('#qchoices [data-i="0"]').classList.contains('struck')),`${w}: and come back with it`);
+  await p.click('#nextBtn');await p.click('#nextBtn');ok(await p.evaluate(()=>$("qcall").hidden),`${w}: no pulled-out question on a true-or-false item`);
   const sw=await p.evaluate(()=>document.documentElement.scrollWidth);ok(sw<=w,`${w}: no horizontal scroll (${sw})`);
   ok(!errs.length,`${w}: no page errors ${errs.join('; ')}`);
   await ctx.close();

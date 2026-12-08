@@ -221,3 +221,37 @@ mark.hl.fresh{animation:hlIn .55s cubic-bezier(.2,.8,.2,1)}
 body:has(#ovl:not([hidden])) #cpop{z-index:75}
 #probsBtn em{font:500 .72rem var(--mono);font-style:normal;color:var(--muted);margin-left:4px}
 #pbBody .pb-show{align-self:flex-start}
+
+/* ---------- quiz reading aids ---------- */
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.qbody,.qfacts,.qans{display:flex;flex-direction:column;gap:18px}
+.qfacts:empty{display:none}
+.qcall{margin:0;font:700 1.08rem/1.5 var(--display);color:var(--ink);border-left:3px solid var(--accent);padding:2px 0 2px 12px}
+.qcall::before{content:"Question";display:block;font-family:system-ui,-apple-system,"Segoe UI",sans-serif;font-weight:600;font-size:.68rem;line-height:1.4;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);margin-bottom:2px}
+.qcall[hidden]{display:none}
+body.focus.inquiz #quiz .qcall{font-size:1.14rem}
+:root{--fx-num:#1d4f91;--fx-num-bg:#e4eefa;--fx0:#b4235a;--fx1:#2e7d32;--fx2:#7b3fb0;--fx3:#a35200;--fx4:#00796b;--fx5:#5d4037}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--fx-num:#a9cbf5;--fx-num-bg:#1d2f47;--fx0:#f48fb1;--fx1:#8fd694;--fx2:#cfa3ef;--fx3:#ffb766;--fx4:#6fd3c6;--fx5:#d7bfb5}}
+:root[data-theme="dark"]{--fx-num:#a9cbf5;--fx-num-bg:#1d2f47;--fx0:#f48fb1;--fx1:#8fd694;--fx2:#cfa3ef;--fx3:#ffb766;--fx4:#6fd3c6;--fx5:#d7bfb5}
+.fx-num{color:var(--fx-num);background:var(--fx-num-bg);border-radius:3px;padding:0 2px;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.fx-nm{font-weight:650}
+.fx-n0{color:var(--fx0)}.fx-n1{color:var(--fx1)}.fx-n2{color:var(--fx2)}.fx-n3{color:var(--fx3)}.fx-n4{color:var(--fx4)}.fx-n5{color:var(--fx5)}
+body.nofx .fx{color:inherit;background:none;font-weight:inherit;padding:0}
+#fxBtn{padding:5px 10px;font-size:.8rem}
+#fxBtn[aria-pressed="true"]{border-color:var(--accent);background:var(--accent-soft);color:var(--accent)}
+/* strike-out */
+.choice{-webkit-touch-callout:none;-webkit-user-select:none;user-select:none}
+.choice.struck{opacity:.5;border-style:dashed}
+.choice.struck > span:not(.vh){text-decoration:line-through;text-decoration-thickness:2px;text-decoration-color:var(--muted)}
+.choice.struck.right,.choice.struck.wrong{opacity:1}
+.choice.struck.right > span{text-decoration:none}
+.touchhint{display:none;margin:0;color:var(--muted)}
+@media (hover:none){.touchhint{display:block}}
+/* two columns on wide screens for long items: facts left, choices right and in view */
+@media (min-width:1000px){
+  body.inquiz.qsplit #quizTab{max-width:1180px}
+  #quiz.split .qbody{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:32px;align-items:start}
+  #quiz.split .qans{position:sticky;top:12px;max-height:calc(100vh - 24px);overflow:auto;overscroll-behavior:contain;padding:2px 4px 2px 2px;margin:-2px -4px -2px -2px}
+  #quiz.split .stem{max-width:66ch}
+}
+@media print{#fxBtn,.touchhint{display:none}}

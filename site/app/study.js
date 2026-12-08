@@ -483,3 +483,175 @@ document.addEventListener("keydown",e=>{
 SECS.forEach(paintSection);
 if(HL.some(h=>h.lost))store.set("pfr_hl",HL);
 updTools();syncModes();
+
+/* ---------- 6. quiz reading aids: question first, fact colours, strike-out, two columns ---------- */
+/* Sentence ends in a stem. Markers (article links) are masked first so "Art. 34" inside one never splits. */
+const QX_ABBR=/(?:\b(?:Art|Arts|Sec|Secs|No|Nos|vs|v|Mr|Mrs|Ms|Dr|Atty|Jr|Sr|Inc|Co|St|par|Par|Gen|Hon|Fr|Rev|Corp|Bros|Sto|Sta)|\b[A-Z]\.[A-Z]|\be\.g|\bi\.e|\bcf)$/;
+function qxMask(s){return s.replace(MRX,m=>"x".repeat(m.length))}
+function qxSentences(s){
+  const m=qxMask(s), cuts=[0];const re=/[.?!]["'”’)]{0,2}\s+(?=["'“‘(]?[A-Z0-9])/g;let r;
+  while((r=re.exec(m))){if(m[r.index]==="."&&QX_ABBR.test(m.slice(Math.max(0,r.index-6),r.index)))continue;cuts.push(r.index+r[0].length)}
+  return cuts.map((c,i)=>s.slice(c,cuts[i+1]??s.length));
+}
+const QX_FILLER=/^(?:decide|rule|explain|choose the best answer|choose the correct answer|answer|why|discuss|resolve)(?: the (?:case|issue|motion|matter))?(?: briefly)?(?: with reasons)?[.?!:]?\s*$/i;
+/* The call of the question: the last sentence when it asks something ("…?" or "The marriage is:"), pulled out
+   of a long stem so it can be read first. Returns null when the stem is short or has no clear call. */
+function qxCall(stem){
+  const s=String(stem||"").trim();if(s.length<200)return null;
+  const lead=/^((?:State|Determine|Identify|Classify|Indicate) whether [^:]{10,150}:)\s+/.exec(s);
+  if(lead)return {call:lead[1],facts:s.slice(lead[0].length)};
+  const ss=qxSentences(s);if(ss.length<2)return null;
+  let n=1, call=ss[ss.length-1].trim();
+  if(QX_FILLER.test(call)){const prev=ss[ss.length-2].trim();if(!/\?$/.test(prev))return null;call=prev;n=2}
+  if(!/[?:]\s*$/.test(call)&&!/^(?:Rule on|Discuss|Decide on|Resolve|Explain|Determine|Identify|Classify)\b.{8,}\.$/.test(call)&&n<2)return null;
+  const facts=ss.slice(0,ss.length-n).join("").trim();
+  if(facts.length<80||call.length>260)return null;
+  return {call,facts};
+}
+
+/* Fact colours: numbers, ages, years, durations and amounts share one colour; each person gets their own. */
+const QX_NW=BLUR_NUMW.split("|").sort((a,b)=>b.length-a.length).join("|");
+const QX_MON="January|February|March|April|May|June|July|August|September|October|November|December|(?:Jan|Feb|Mar|Apr|Jun|Jul|Aug|Sept?|Oct|Nov|Dec)\\.?";
+const QX_NUM=new RegExp([
+  String.raw`(?:${QX_MON})\s\d{1,2},?\s(?:1[89]|20)\d\d\b`,String.raw`\b\d{1,2}\s(?:${QX_MON})\s(?:1[89]|20)\d\d\b`,String.raw`\b(?:${QX_MON})\s(?:1[89]|20)\d\d\b`,
+  String.raw`(?:\bP|\bPHP|\bPhp|\bUS\$|\$|₱)\s?\d(?:[\d,.]*\d)?(?:\s?(?:million|billion|thousand|M|K)\b)?`,String.raw`\b\d(?:[\d,.]*\d)?\s(?:pesos|million|billion|thousand)\b`,
+  String.raw`\b(?:aged?|ages? of)\s(?:\d{1,2}|${QX_NW})(?:\s(?:and|to|or)\s(?:\d{1,2}|${QX_NW}))?\b`,String.raw`\b\d{1,2}-year-old\b`,
+  String.raw`\b\d{1,3}/\d{1,3}\b`,
+  NUMRX.source,
+  String.raw`(?<!(?:No\.|Nos\.|Act|Art\.|Arts\.|Article|Articles|Sec\.|Section|R\.A\.|RA|G\.R\.|Rule|Book|Title|Chapter|Articles?\s\d+\sand|par\.|paragraph|P|No|Blg\.)\s?)(?<![-/])\b(?:(?:1[89]|20)\d\d|\d{1,3})\b(?![.,]\d|\)|-[a-z]\b)(?!\s?(?:of the|FC|NCC|Family Code|Civil Code)\b)`
+].join("|"),"gi");
+const QX_STOP=new Set(("A I The This That These Those There Then When While Where If In On At Of For From By To As An And Or But After Before During Since Upon Under Until " +
+  "Is Was Are Were Will Would Can Could May Might Must Should Shall Does Did Do Has Had Have Which Who Whom Whose What Why How Not No Yes Both Neither Either None All Each " +
+  "True False Choose Decide Rule State Determine Identify Explain Answer Discuss Which Assuming Suppose Supposing Meanwhile However Later Thereafter Subsequently " +
+  "Mr Mrs Ms Dr Atty Judge Justice Fr Rev Father Sister Mayor Senator Congressman Governor Pastor Bishop Imam Consul Ambassador Captain Hon " +
+  "Art Arts Article Articles Sec Section Code Civil Family Penal Revised Rules Rule Court Courts Supreme Trial Regional Municipal Appeals Shari Sharia Office Registrar Register Local General " +
+  "Republic Act Acts Philippines Philippine Filipino Filipina Filipinos American Americans Japanese Chinese Korean Spanish Australian Canadian British German French Indian Saudi Muslim Muslims Christian Catholic Roman Church Islamic God " +
+  "Manila Quezon City Province Japan China Korea Spain Canada Australia Germany France India Arabia Hong Kong Singapore Dubai Nevada Las Vegas California USA US UK Guam Cebu Davao Makati Pasig Taguig Batangas Laguna Cavite " +
+  "Constitution Congress Senate House Department Bureau Agency Commission Ombudsman Government President Secretary Department Hospital University Bank Company Corporation Inc " +
+  "January February March April May June July August September October November December Monday Tuesday Wednesday Thursday Friday Saturday Sunday Christmas " +
+  "NCC FC RPC RTC CA SC PSA NSO DSWD OFW Jr Sr II III It Its According Between Among Following Although Because Despite Without Within Through Unless Except Whether Here Every Some Any Only Also Thus Hence Further Moreover " +
+  "Gazette Official Million Billion Hotel Declaration Nullity Marriage Month National Policy Agreement Authority Decree School Grade Fort Zoo Commerce Rights Principle Control Law Laws Baptist Mosque Temple Chapel Cathedral Parish Bar Exam Examinations " +
+  "London Tokyo Hongkong New York States United Kingdom Maryland Texas Leyte Tarlac Bataan Calatagan Palo Pampanga Bulacan Iloilo Bacolod Baguio Zamboanga Mindanao Visayas Luzon Italy Italian Rome Vatican Thailand Indonesia Malaysia Vietnam Taiwan Kuwait Qatar Europe Asia " +
+  "Islam Blg Marikina Presbyterian Minister Catholics England Boracay Seoul South North Flight Oriental Airlines Greece Libya They Psychological Incapacity Petition Barcelona Los Angeles Bigamy Kenya Embassy Palawan Baby Bethel Rolls Royce Title Book Chapter Mercedes Benz Typhoon Ondoy Vda Metro African Egypt Mabuhay " +
+  "Tolentino Uribe Sempio Diy Paras Jurado Pineda Rabuya Balane Caguioa Tanada Tuvera Jan Feb Mar Apr Jun Jul Aug Sep Sept Oct Nov Dec").split(" "));
+const QX_VERBISH=/^(?:and|or|was|is|had|has|did|does|then|also|later|who|whom|whose|could|would|can|may|will|should|must|never|filed|sold|died|married|left|went|got|gave|took|knew|lived|signed|sued|told|asked|claimed|alleged|refused|agreed|wanted|bought|executed|donated|obtained|became|returned|discovered|found|learned|contracted|acquired|inherited|borrowed|paid|leased|mortgaged|committed|killed|abandoned|adopted|is|were|herself|himself)$/;
+function qxNames(text){
+  const m=qxMask(text), seen=new Map(), starts=new Set([0]);
+  qxSentences(m).reduce((a,s)=>{starts.add(a);return a+s.length},0);
+  const letters=new Set();
+  for(const r of m.matchAll(/\b([B-HJ-Z])\b(?![.'’]?[A-Z0-9])(?!\.\s?[A-Z]\.)/g)){if(!/^[.,]\d/.test(m.slice(r.index+1,r.index+3)))letters.add(r[1])}
+  const out=[];let skipEnd=-1;const add=w=>{if(!seen.has(w)){seen.set(w,seen.size);out.push(w)}};
+  for(const r of m.matchAll(/\b([A-Z][a-z]+(?:[-'’][A-Z]?[a-z]+)?|[A-Z])\b/g)){
+    const w=r[1].replace(/['’]s$/,""), i=r.index;
+    if(w.length===1){
+      if(w==="I")continue;
+      if(w==="A"){
+        if(!letters.size)continue;
+        const nx=/^\s*(['’]s\b|[,;)]|\s([a-z]+))/.exec(m.slice(i+1,i+24));
+        if(!nx||(nx[2]&&!QX_VERBISH.test(nx[2])&&!/(?:ed|s)$/.test(nx[2])))continue;
+      }else if(!letters.has(w))continue;
+      add(w);continue;
+    }
+    const skip=()=>{skipEnd=i+r[1].length};
+    if(QX_STOP.has(w)||w.length<2){skip();continue}
+    const before=m.slice(Math.max(0,i-5),i), after=m.slice(i+w.length,i+w.length+14);
+    if(/\bthe\s$/i.test(before)){skip();continue}
+    if(skipEnd>=0&&/^\s(?:(?:of|de|del|and)\s)?$/.test(m.slice(skipEnd,i))){skip();continue}
+    if(/^\s(?:Code|Court|Act|Church|City|Province|Hospital|University|Bank|Corporation|Trial|Republic|Islands?|Street|Avenue|College|School|Hotel|Gazette|Island|Company)\b/.test(after)){skip();continue}
+    const atStart=[...starts].some(st=>st<=i&&/^[\s"“(]*$/.test(m.slice(st,i)));
+    if(atStart&&!new RegExp(String.raw`[^.?!\s"“(]\s+${w}\b`).test(m)&&!/^(?:['’]s\b|\sand\s[A-Z])/.test(after))continue;
+    add(w);
+  }
+  return out;
+}
+let QX_FX=store.get("pfr_fx",true);
+function qxPaint(root,names,{nums=true,letters=true}={}){
+  if(!root)return;
+  const nameRx=names.length?names.filter(n=>letters||n.length>1).map(n=>n.replace(/[-'’]/g,"\\$&")).join("|"):"";
+  const parts=[nums?`(${QX_NUM.source})`:"",nameRx?String.raw`(?<![\w.])(${nameRx})(?=['’]s\b|\b)(?![.'’]?[A-Z0-9])`:""].filter(Boolean);
+  if(!parts.length)return;
+  const rx=new RegExp(parts.join("|"),"gi"), cs=new RegExp(nameRx?`^(?:${nameRx})$`:"^$");
+  const w=document.createTreeWalker(root,NodeFilter.SHOW_TEXT,{acceptNode:n=>n.parentElement.closest(".cref,.fx,kbd,.L,.kh")?NodeFilter.FILTER_REJECT:NodeFilter.FILTER_ACCEPT});
+  const nodes=[];while(w.nextNode())nodes.push(w.currentNode);
+  nodes.forEach(n=>{const t=n.nodeValue;rx.lastIndex=0;let m,last=0,f=null;
+    while((m=rx.exec(t))){
+      let cls;
+      if(nums&&m[1]!==undefined)cls="fx fx-num";
+      else{const nm=m[0];if(!cs.test(nm))continue;
+        if(nm==="A"){const nx=/^\s*(['’]s\b|[,;)]|\s([a-z]+))/.exec(t.slice(m.index+1,m.index+24));if(!nx||(nx[2]&&!QX_VERBISH.test(nx[2])&&!/(?:ed|s)$/.test(nx[2])))continue}
+        cls="fx fx-nm fx-n"+(names.indexOf(nm)%6)}
+      f=f||document.createDocumentFragment();f.append(t.slice(last,m.index));
+      const sp=document.createElement("span");sp.className=cls;sp.textContent=m[0];f.append(sp);last=m.index+m[0].length}
+    if(f){f.append(t.slice(last));n.replaceWith(f)}});
+}
+
+/* strike-out: per item, cleared when a new quiz starts */
+let QX_STRK=new Map();
+function qxStruck(){return QX_STRK.get(cur)||new Set()}
+function qxToggleStrike(i){
+  const q=Q[cur];if(!q||i<0||i>=q.c.length)return false;
+  const s=new Set(qxStruck());s.has(i)?s.delete(i):s.add(i);QX_STRK.set(cur,s);
+  qxApplyStrike();return true;
+}
+function qxApplyStrike(){
+  const s=qxStruck();
+  $("qchoices").querySelectorAll(".choice").forEach(b=>{const on=s.has(+b.dataset.i);b.classList.toggle("struck",on);
+    let sr=b.querySelector(".sr-strk");if(on&&!sr){sr=document.createElement("span");sr.className="sr-strk vh";sr.textContent=" (crossed out)";b.append(sr)}else if(!on&&sr)sr.remove()});
+}
+{const f=startQuiz;startQuiz=function(items){QX_STRK=new Map();return f(items)}}
+/* a struck choice is protected: the first click or key press un-strikes it, the next one answers */
+{const f=pick;pick=function(idx){if(!(immediate&&ans[cur]!==null)&&qxStruck().has(idx)){qxToggleStrike(idx);return true}return f(idx)}}
+$("qchoices").addEventListener("click",e=>{
+  const b=e.target.closest("[data-i]");if(!b||b.disabled)return;
+  if(QX_LP.fired){QX_LP.fired=false;e.preventDefault();e.stopImmediatePropagation();return}
+  if(qxStruck().has(+b.dataset.i)){e.preventDefault();e.stopImmediatePropagation();qxToggleStrike(+b.dataset.i)}
+},true);
+/* long-press (touch) or right-click crosses out */
+const QX_LP={t:0,x:0,y:0,fired:false,touch:false};
+$("qchoices").addEventListener("pointerdown",e=>{
+  QX_LP.touch=e.pointerType!=="mouse";
+  const b=e.target.closest("[data-i]");if(!b||b.disabled||e.pointerType==="mouse")return;
+  QX_LP.x=e.clientX;QX_LP.y=e.clientY;QX_LP.fired=false;clearTimeout(QX_LP.t);
+  QX_LP.t=setTimeout(()=>{QX_LP.fired=true;qxToggleStrike(+b.dataset.i);navigator.vibrate?.(12)},480);
+});
+["pointerup","pointercancel","pointerleave"].forEach(ev=>$("qchoices").addEventListener(ev,()=>clearTimeout(QX_LP.t)));
+$("qchoices").addEventListener("pointermove",e=>{if(Math.hypot(e.clientX-QX_LP.x,e.clientY-QX_LP.y)>10)clearTimeout(QX_LP.t)});
+$("qchoices").addEventListener("contextmenu",e=>{const b=e.target.closest("[data-i]");if(!b||b.disabled)return;e.preventDefault();
+  if(QX_LP.fired)return;clearTimeout(QX_LP.t);if(QX_LP.touch)QX_LP.fired=true;qxToggleStrike(+b.dataset.i)});
+/* Shift+1–9 or Shift+A–E: cross out (runs before the quiz's own key handler, which would otherwise answer) */
+document.addEventListener("keydown",e=>{
+  if(!e.shiftKey||e.ctrlKey||e.metaKey||e.altKey||$("quiz").hidden||$("quizTab").hidden||!$("ovl").hidden)return;
+  const t=e.target;if(/^(INPUT|SELECT|TEXTAREA)$/.test(t.tagName)||t.isContentEditable)return;
+  const d=/^Digit([1-9])$/.exec(e.code), l=/^Key([A-E])$/.exec(e.code);
+  const i=d?+d[1]-1:l?"ABCDE".indexOf(l[1]):-1;if(i<0)return;
+  if(ans[cur]!==null&&immediate)return;
+  if(qxToggleStrike(i)){e.preventDefault();e.stopImmediatePropagation()}
+},true);
+/* H toggles the fact colours */
+document.addEventListener("keydown",e=>{
+  if(e.key.toLowerCase()!=="h"||e.shiftKey||e.ctrlKey||e.metaKey||e.altKey||$("quiz").hidden||$("quizTab").hidden||!$("ovl").hidden)return;
+  const t=e.target;if(/^(INPUT|SELECT|TEXTAREA)$/.test(t.tagName)||t.isContentEditable)return;
+  e.preventDefault();qxSetFx(!QX_FX);
+});
+function qxSetFx(on){QX_FX=on;store.set("pfr_fx",on);document.body.classList.toggle("nofx",!on);$("fxBtn").setAttribute("aria-pressed",on)}
+{const b=document.createElement("button");b.className="ghost";b.id="fxBtn";b.title="Colour the numbers and each person's name (H)";b.innerHTML="Colours <kbd>H</kbd>";
+ b.onclick=()=>qxSetFx(!QX_FX);$("focusBtn").before(b)}
+qxSetFx(QX_FX);
+{const th=document.createElement("p");th.className="touchhint tiny";th.textContent="Long-press a choice to cross it out.";$("keyhint").after(th)}
+{const kh=$("keyhint"), sp=document.createElement("span");sp.innerHTML="<kbd>Shift</kbd>+<kbd>1</kbd> cross out";kh.children[0].after(sp);
+ const sp2=document.createElement("span");sp2.innerHTML="<kbd>H</kbd> colours";kh.querySelector("span:nth-last-child(2)").before(sp2)}
+
+/* render: pull the call out, colour the facts, restore strikes, pick the layout */
+{const f=renderQ;renderQ=function(){
+  f();
+  const q=Q[cur];if(!q)return;
+  const call=q.y==="mcq"?qxCall(q.q):null, cEl=$("qcall");
+  if(call){cEl.hidden=false;cEl.innerHTML=escL(call.call);$("qstem").innerHTML=escL(call.facts)}else{cEl.hidden=true;cEl.innerHTML=""}
+  const names=qxNames([q.q||"",...(q.st||[])].join("\n"));
+  qxPaint(cEl,names);qxPaint($("qstem"),names);qxPaint($("qstmts"),names);
+  const meta=/\b(?:both|all|none|neither|either)\b/i;
+  $("qchoices").querySelectorAll(".choice > span:nth-child(2)").forEach(sp=>qxPaint(sp,names,{nums:false,letters:!meta.test(sp.textContent)}));
+  qxApplyStrike();
+  const len=(q.q||"").length+(q.st||[]).join("").length;
+  $("quiz").classList.toggle("split",len>=360);document.body.classList.toggle("qsplit",len>=360);
+}}
