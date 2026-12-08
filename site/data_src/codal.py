@@ -264,13 +264,13 @@ def cited_keys(db):
             parts = [it.get("stem"), it.get("explanation"), it.get("key_note")] + list(it.get("statements") or []) + list(it.get("choices") or [])
             for t in parts:
                 if isinstance(t, str):
-                    for _s, _e, raw in find(t, d):
-                        keys.update(k.split("#")[0] for k in resolve(raw, d, db))
+                    for s_, e_, raw in find(t, d):
+                        keys.update(k.split("#")[0] for k in resolve(raw, d, db, t, s_, e_))
     for f in glob.glob(os.path.join(SITE, "data", "reviewer", "*.html")):
         d = section_default(os.path.basename(f))
-        t = re.sub(r"<[^>]+>", " ", open(f, encoding="utf-8").read())
-        for _s, _e, raw in find(unescape(t), d):
-            keys.update(k.split("#")[0] for k in resolve(raw, d, db))
+        t = unescape(re.sub(r"<[^>]+>", " ", open(f, encoding="utf-8").read()))
+        for s_, e_, raw in find(t, d):
+            keys.update(k.split("#")[0] for k in resolve(raw, d, db, t, s_, e_))
     return keys
 
 
@@ -280,6 +280,10 @@ def main():
     db = load_source()
     split_merged(db)
     fix_typos(db)
+    # the mirror sometimes glues the next section's heading onto an article ("SECTION 2. — 'Idda.")
+    for v in db.values():
+        while len(v["p"]) > 1 and re.match(r"(?:SECTION|CHAPTER|TITLE|BOOK)\s+[\w.]+\s*—", v["p"][-1]):
+            v["p"].pop()
     apply_amendments(db)
     blocks = reviewer_blocks()
     # reviewer bold terms per key; fallback text where the mirror lacks the provision
@@ -299,6 +303,8 @@ def main():
             db[k] = {"l": old.get("l") or label.rstrip(". "), "p": paras, "r": 1}
             if old.get("n") and k not in FORCE_REV:
                 db[k]["n"] = old["n"]
+            if old.get("x"):
+                db[k]["x"] = old["x"]
             if k in NOTE_REV:
                 db[k]["n"] = NOTE_REV[k]
             elif k.startswith("RA9048"):

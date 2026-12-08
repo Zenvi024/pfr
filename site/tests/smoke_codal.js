@@ -50,6 +50,15 @@ for(const [w,scheme] of [[400,'light'],[1280,'dark']]){
   const cb=await p.$$eval('#gsres .gs-g',(gs)=>{const g=gs.find(x=>/Cases/.test(x.textContent));return g?g.nextElementSibling.dataset.h:null});
   ok(cb!==null,`${w}: case search finds Cantor`);
   if(cb!==null){await p.click(`#gsres [data-h="${cb}"]`);await p.waitForTimeout(300);ok(await p.isVisible('#revTab')&&!!(await p.$('.flash')),`${w}: case result jumps into the reviewer`)}
+  // context resolution: the same bare "Art. N" goes to the right Code
+  const ctx=await p.evaluate(()=>{const get=(re)=>[...document.querySelectorAll('.cref')].filter(e=>re.test((e.closest('li,p,td')||e.parentNode).textContent)&&/^Arts?\.? ?21$/.test(e.textContent.trim())).map(e=>e.dataset.k);
+    const w=get(/Wassmer/);const all=[...document.querySelectorAll('.cref')];
+    const voidNull=all.filter(e=>/void under\s*$/.test((e.previousSibling||{}).textContent||'')&&e.textContent.trim()==='Art. 36').map(e=>e.dataset.k);
+    const foreign=all.filter(e=>/German Code\s*$/.test((e.previousSibling||{}).textContent||'')).length;
+    return {w,voidNull,foreign}});
+  ok(ctx.w.length>0&&ctx.w.every(k=>k==='NCC 21'),`${w}: Wassmer "Art. 21" opens Civil Code Art. 21 (${[...new Set(ctx.w)]})`);
+  ok(ctx.voidNull.length>0&&ctx.voidNull.every(k=>k==='FC 36'),`${w}: "void under Art. 36" opens FC 36 (${[...new Set(ctx.voidNull)]})`);
+  ok(ctx.foreign===0,`${w}: foreign-code articles stay unlinked`);
   await p.screenshot({path:`build/codal_${w}.png`});
   const sw=await p.evaluate(()=>document.documentElement.scrollWidth);ok(sw<=w,`${w}: no horizontal scroll (${sw})`);
   ok(!errs.length,`${w}: no page errors ${errs.join('; ')}`);
