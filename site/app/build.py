@@ -19,7 +19,7 @@ here = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, here)
 from codal_link import mark_text, link_html, tag_codal_blocks
 from traps import structure_traps
-from tol import structure_tol
+from tol import structure_notes
 from onepager import sheet
 import shutil
 ap = argparse.ArgumentParser(); ap.add_argument('--data', default='example_data'); ap.add_argument('--out', default='build/site.html')
@@ -52,10 +52,12 @@ for o in data:
     for f in ('c', 'st'):
         if o.get(f): o[f] = [mark_text(x, d, codal) for x in o[f]]
 rev_files = sorted(glob.glob(os.path.join(A.data, 'reviewer', '*.html')))
-rev_src = {f: structure_tol(structure_traps(open(f).read())) for f in rev_files}
+rev_trp = {f: structure_traps(open(f).read()) for f in rev_files}
+# Tolentino and professor notes laid out for reading (tol.py); the summary sheets keep working from rev_trp
+rev_src = {f: structure_notes(rev_trp[f], cfg.get('profLabel', 'Professor')) for f in rev_files}
 rev = '\n'.join(link_html(tag_codal_blocks(rev_src[f], os.path.basename(f)), os.path.basename(f), codal) for f in rev_files)
 # summary sheets: one compact page per section, built from the section's checklist, traps, cases (onepager.py)
-sheets = '\n'.join(link_html(sheet(rev_src[f])[1], os.path.basename(f), codal) for f in rev_files)
+sheets = '\n'.join(link_html(sheet(rev_trp[f])[1], os.path.basename(f), codal) for f in rev_files)
 cl = [{k: x[k] for k in ('id', 'topic', 'art', 'text', 'accept', 'why') if k in x} for x in load(os.path.join(A.data, 'drill', 'cloze.json'), [])]
 al = [{k: x[k] for k in ('id', 'topic', 'art', 'original', 'altered', 'why')} for x in load(os.path.join(A.data, 'drill', 'alter.json'), [])]
 gr = load(os.path.join(A.data, 'drill', 'grids.json'), [])

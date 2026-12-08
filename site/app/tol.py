@@ -1,4 +1,4 @@
-"""Restructure the reviewer's Tolentino notes for reading (used by build.py).
+"""Restructure the reviewer's Tolentino and professor (Uribe) notes for reading (used by build.py).
 
 A Tolentino note is one long paragraph, sometimes with "<br><strong>Topic:</strong> …" sub-topics.
 This turns it into
@@ -29,6 +29,10 @@ TURN = re.compile(r"^(?:<[^>]+>)*\s*(?:But|However|Thus|Hence|Accordingly|Conseq
                   r"Conversely|Where|When|If|Under|Unlike|Even|Still|Nevertheless|Moreover|Also|Finally|In private|"
                   r"In the|The rule|The exception|Exceptions?|An exception|As to|With respect to|Regarding|Tolentino)\b")
 MARK = re.compile(r"(?<![\w)\]])\((\d{1,2}|[a-h]|i{1,3}|iv|vi{0,3}|ix|x)\)(?=\s)")
+LABEL = re.compile(r"^(<strong>)?([A-Z][A-Za-z'’/ -]{1,40}?):(</strong>)?\s")
+NOLABEL = {"Art", "Arts", "Sec", "Secs", "Section", "FC", "NCC", "RPC", "RA"}
+_KIND = "tol"
+PROF = "Uribe"
 ROMAN = ["i", "ii", "iii", "iv", "v", "vi", "vii", "viii", "ix", "x"]
 
 
@@ -182,7 +186,7 @@ def _paras(html, lead=False):
                 flush()
                 out.append(f'<p class="tl-in">{_emph(sm[0])}</p><ul class="tl-semi">' + "".join(f"<li>{_emph(it)}</li>" for it in sm[1]) + "</ul>")
                 continue
-        if i == 0 and lead and total > 380 and len(sents) > 2 and not en:
+        if i == 0 and lead and total > 380 and len(sents) > 2 and not en and not LABEL.match(x):
             out.append(f'<p class="tl-lead">{_emph(x)}</p>')
             continue
         if en:
@@ -196,7 +200,13 @@ def _paras(html, lead=False):
                 cur.clear()
             out.append('<ol class="tl-enum">' + "".join(f"<li>{_emph(it)}</li>" for it in items) + "</ol>")
             continue
-        if VIEW.match(x):
+        lm = LABEL.match(x)
+        if lm and len(lm.group(2).split()) <= 5 and lm.group(2).split()[0] not in NOLABEL and not EXAMPLE.match(x) \
+                and (lm.group(1) is None) == (lm.group(3) is None):
+            flush()
+            cur.append(f'<span class="tl-k">{lm.group(2)}:</span> ' + x[lm.end():])
+            continue
+        if _KIND == "tol" and VIEW.match(x):
             flush()
             if out and out[-1].startswith('<p class="tl-view">'):
                 out[-1] = out[-1][:-4] + " " + _emph(x) + "</p>"
@@ -232,15 +242,18 @@ def _segment(html, lead):
     return "".join(out)
 
 
-def structure(inner):
-    m = re.match(r"\s*<strong>((?:[^<]|<em>[^<]*</em>){1,140}?)\s*(:)?\s*</strong>\s*(:)?", inner)
+def structure(inner, kind="tol"):
+    global _KIND
+    _KIND = kind
+    m = re.match(r"\s*<strong>((?:[^<]|<em>[^<]*</em>){1,140}?)\s*([:.])?\s*</strong>\s*(:)?", inner)
     if not m or not (m.group(2) or m.group(3)):
         return None
     label, rest = m.group(1).strip(), inner[m.end():]
-    t = re.match(r"Tolentino(?:'s)?\s*(?:\((.*)\)|(.*))$", label)
+    name = "Tolentino" if kind == "tol" else PROF
+    t = re.match(name + r"(?:'s)?\s*(?:\((.*)\)|(.*))$", label)
     if t:
         topic = (t.group(1) or t.group(2) or "").strip()
-        who = "Tolentino's" if label.startswith("Tolentino's") else "Tolentino"
+        who = name + "'s" if label.startswith(name + "'s") else name
         head = f'<div class="tl-h"><span class="tl-l">{who}</span>' + (f'<span class="tl-s">{topic}</span>' if topic else "") + "</div>"
     else:
         head = f'<div class="tl-h"><span class="tl-l">{label}</span></div>'
@@ -256,15 +269,20 @@ def structure(inner):
     return head + "".join(body)
 
 
-def structure_tol(html):
+def structure_notes(html, prof=None):
+    """Tolentino and professor notes (the professor's note class is "uribe"; prof is the label word, profLabel)."""
+    global PROF
+    PROF = prof or PROF
     def sub(m):
-        out = structure(m.group(1))
-        return f'<aside class="note tol tn">{out}</aside>' if out else m.group(0)
-    return re.sub(r'<aside class="note tol">(.*?)</aside>', sub, html, flags=re.S)
+        kind = m.group(1)
+        out = structure(m.group(2), kind)
+        return f'<aside class="note {kind} tn">{out}</aside>' if out else m.group(0)
+    return re.sub(r'<aside class="note (tol|uribe)">(.*?)</aside>', sub, html, flags=re.S)
+
 
 
 if __name__ == "__main__":
     import sys
     for f in sys.argv[1:]:
-        for m in re.finditer(r'<aside class="note tol tn">(.*?)</aside>', structure_tol(open(f).read()), re.S):
+        for m in re.finditer(r'<aside class="note \w+ tn">(.*?)</aside>', structure_notes(open(f).read()), re.S):
             print(m.group(1), "\n")

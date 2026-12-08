@@ -16,6 +16,9 @@ for(const [w,scheme] of [[400,'light'],[1280,'dark']]){
     ex:(()=>{const el=[...document.querySelectorAll('#rcontent .note.tol')].find(n=>n.textContent.includes('valid where celebrated is valid everywhere'));return el&&el.querySelectorAll('ol.tl-enum>li').length})(),
     tlclash:document.querySelector('#rcontent .tn .tl-tag')&&getComputedStyle(document.querySelector('#rcontent .tn .tl-tag')).display}));
   ok(tn.n>=215&&tn.all-tn.n<=2&&tn.ol>=40&&tn.view>=15&&tn.ex===2&&tn.tlclash==='inline-block',`${w}: Tolentino notes restructured ${JSON.stringify(tn)}`);
+  const un=await p.evaluate(()=>({n:document.querySelectorAll('#rcontent .note.uribe.tn').length,all:document.querySelectorAll('#rcontent .note.uribe').length,k:document.querySelectorAll('#rcontent .note.uribe .tl-k').length,
+    qa:(()=>{const el=[...document.querySelectorAll('#rcontent .note.uribe')].find(n=>n.textContent.includes('De Borja variations'));return el?[...el.querySelectorAll('.tl-k')].map(x=>x.textContent).join('|'):''})()}));
+  ok(un.n>=170&&un.k>=40&&/PROBLEM|Problem/.test(un.qa)&&/Answer/i.test(un.qa),`${w}: professor notes restructured ${JSON.stringify(un)}`);
   // reading settings
   await p.click('#rdBtn');ok(await p.isVisible('#rdPanel'),`${w}: Aa opens reading settings`);
   const fs0=await p.evaluate(()=>parseFloat(getComputedStyle(document.documentElement).fontSize));
