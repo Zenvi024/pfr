@@ -9941,7 +9941,8 @@ Start with "No," then give the articles.</aside>
     <select id="svLen" aria-label="Length"><option value="one">Fit to one page</option><option value="full">Full (may run longer)</option></select>
     <button class="primary" id="svPrint">Print this sheet</button>
     <button class="ghost" id="svPrintAll">Print all topics</button>
-    <a class="ghost btnlike" id="svPdf" target="_blank" rel="noopener">PDF</a>
+    <button class="ghost" id="svPdf" title="Save this topic's sheet as a PDF (long bond, one page)">Save PDF</button>
+    <button class="ghost" id="svPdfAll" title="Save all topics in one PDF (long bond, one page each)">PDF of all topics</button>
     <button class="ghost" id="svX">Close <kbd>Esc</kbd></button>
   </div>
   <div class="sv-fit tiny" id="svFit"></div>
@@ -11247,7 +11248,7 @@ $("ovlB").addEventListener("click",e=>{
   const d=e.target.closest("[data-del]");if(d){unpaint(d.dataset.del);HL=HL.filter(x=>x.id!==d.dataset.del);saveHL();renderNotes();return}
   const id=e.target.id;
   if(id==="ntCopy"){const t=JSON.stringify({v:1,hl:HL});(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(()=>{e.target.textContent="Copied"},()=>{$("ntImpBox").hidden=false;$("ntImpT").value=t;$("ntImpT").select();$("ntImpMsg").textContent="Copy this text and keep it somewhere safe."})}
-  else if(id==="ntDl"){try{const a=document.createElement("a");a.href=URL.createObjectURL(new Blob([JSON.stringify({v:1,hl:HL},null,1)],{type:"application/json"}));a.download=`reviewer-notes-${new Date().toISOString().slice(0,10)}.json`;document.body.appendChild(a);a.click();a.remove()}catch(err){e.target.textContent="Download blocked: use Copy"}}
+  else if(id==="ntDl")saveFile(`reviewer-notes-${new Date().toISOString().slice(0,10)}.json`,JSON.stringify({v:1,hl:HL},null,1),e.target);
   else if(id==="ntImp"){$("ntImpBox").hidden=!$("ntImpBox").hidden;$("ntImpT").focus()}
   else if(id==="ntImpGo"){try{const d=JSON.parse($("ntImpT").value);const arr=Array.isArray(d)?d:d.hl;let n=0;
       arr.forEach(h=>{if(h&&h.id&&h.sec&&typeof h.q==="string"&&!HL.some(x=>x.id===h.id)){HL.push({id:String(h.id),sec:String(h.sec),s:+h.s||0,e:+h.e||0,q:h.q,pre:String(h.pre||""),suf:String(h.suf||""),c:HLCOL[h.c]?h.c:"y",n:String(h.n||""),t:+h.t||Date.now()});n++}});
@@ -11346,6 +11347,22 @@ function openCmpAll(){
 document.addEventListener("change",e=>{if(e.target.id==="cmpOnly")document.querySelectorAll(".cmp-ovl .cmp.same").forEach(x=>x.hidden=e.target.checked)});
 const _closeOvl=closeOvl;closeOvl=function(){_closeOvl();$("ovl").classList.remove("wide")};
 
+/* ---------- file saves: the artifact viewer only saves files through the "downloads" capability ---------- */
+let DL=null;
+if(window.claude&&typeof window.claude.use==="function")window.claude.use("downloads").then(d=>{DL=d}).catch(()=>{});
+function saveFile(name,data,btn){
+  const say=t=>{if(btn){const o=btn.dataset.lab||btn.textContent;btn.dataset.lab=o;btn.textContent=t;setTimeout(()=>{btn.textContent=o},2600)}};
+  if(DL){DL.save({filename:name,data}).then(()=>say("Saved"),err=>say(err&&err.code==="declined"?"Not saved":err&&err.code==="rate_limited"?"Try again":"Saving unavailable here"));return}
+  if(window.claude){say("Saving unavailable here");return}
+  // a local copy of the page, outside the artifact viewer: an ordinary download
+  const a=document.createElement("a");a.href=URL.createObjectURL(data instanceof Blob?data:new Blob([data]));a.download=name;document.body.appendChild(a);a.click();a.remove();
+}
+function savePdf(id,btn){
+  const name=id==="all"?"Summary sheets - all topics.pdf":`Summary sheet - ${(document.getElementById(id)||{dataset:{}}).dataset.short||id}.pdf`;
+  btn.textContent="Preparing…";
+  fetch(`sheets/${id}.pdf`).then(r=>{if(!r.ok)throw 0;return r.blob()}).then(b=>{btn.textContent=btn.dataset.lab||btn.textContent;saveFile(name,b,btn)},()=>{btn.textContent="PDF unavailable";setTimeout(()=>{btn.textContent=btn.dataset.lab},2600)});
+}
+
 /* ---------- 4. summary sheets ---------- */
 const SHEETS=Object.fromEntries([...$("sheets").content.querySelectorAll(".sheet")].map(s=>[s.dataset.sec,s]));
 let svSec=null;
@@ -11354,7 +11371,6 @@ function openSheet(id){
   $("svSec").innerHTML=SECS.filter(s=>SHEETS[s.id]).map((s,i)=>`<option value="${s.id}"${s.id===id?" selected":""}>${SECS.indexOf(s)+1}. ${esc0(s.dataset.title)}</option>`).join("");
   $("svPaper").value=store.get("pfr_paper","8.5in 13in");
   $("svBody").innerHTML="";$("svBody").appendChild(SHEETS[id].cloneNode(true));
-  $("svPdf").href=`sheets/${id}.pdf`;$("svPdf").textContent="PDF (long bond)";
   $("sheetView").hidden=false;document.body.style.overflow="hidden";
   $("svLen").value=store.get("pfr_sheetlen","one");
   const fit=prepSheets([id],$("svPaper").value,true)[0];
@@ -11401,7 +11417,7 @@ function printSheets(ids){
   prepSheets(ids,paper,false);document.body.classList.add("printing");
   const done=()=>{document.body.classList.remove("printing");$("printRoot").innerHTML="";removeEventListener("afterprint",done)};
   addEventListener("afterprint",done);
-  try{window.print()}catch(e){done();$("svFit").textContent="Printing is blocked here. Use the PDF button instead."}
+  try{window.print()}catch(e){done();$("svFit").textContent="Printing is blocked here. Use Save PDF instead, then print the PDF."}
   setTimeout(()=>{if(document.body.classList.contains("printing")&&!matchMedia("print").matches)done()},4000);
 }
 $("svSec").onchange=()=>openSheet($("svSec").value);
@@ -11410,6 +11426,8 @@ $("svLen").onchange=()=>{store.set("pfr_sheetlen",$("svLen").value);openSheet(sv
 $("svPrint").onclick=()=>printSheets([svSec]);
 $("svPrintAll").onclick=()=>printSheets(SECS.map(s=>s.id).filter(id=>SHEETS[id]));
 $("svX").onclick=closeSheet;
+["svPdf","svPdfAll"].forEach(b=>{$(b).dataset.lab=$(b).textContent});
+$("svPdf").onclick=()=>savePdf(svSec,$("svPdf"));$("svPdfAll").onclick=()=>savePdf("all",$("svPdfAll"));
 window.prepSheets=prepSheets;
 
 /* ---------- reviewer tools row, Esc, init ---------- */
