@@ -193,10 +193,16 @@ body.rev .top,body.vid .top{max-width:1180px}
 .rprog{height:2px;background:var(--line);border-radius:1px;overflow:hidden}
 .rprog i{display:block;height:100%;width:0;background:var(--accent)}
 .rv h3{scroll-margin-top:72px}
-#rcontent.blurmode .bl:not(.shown){color:transparent!important;background:color-mix(in srgb,var(--muted) 26%,transparent);border-radius:3px;cursor:pointer;user-select:none;-webkit-user-select:none;-webkit-box-decoration-break:clone;box-decoration-break:clone}
-#rcontent.blurmode .bl:not(.shown) *{color:transparent!important}
-#rcontent.blurmode .bl:not(.shown):hover{background:color-mix(in srgb,var(--accent) 30%,transparent)}
-#rcontent.blurmode .bl.shown{background:var(--warn-soft);border-radius:3px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+/* blur mode: key terms are frosted (a real blur, not hidden), and come into focus with a short glow when tapped */
+#rcontent.blurmode .bl{border-radius:4px;-webkit-box-decoration-break:clone;box-decoration-break:clone;transition:filter .55s cubic-bezier(.2,.8,.2,1),opacity .55s ease,background-color .5s ease,box-shadow .5s ease}
+#rcontent.blurmode .bl:not(.shown){filter:blur(.3em);opacity:.62;background:color-mix(in srgb,var(--muted) 24%,transparent);cursor:pointer;user-select:none;-webkit-user-select:none}
+#rcontent.blurmode .bl:not(.shown):hover{opacity:.8;background:color-mix(in srgb,var(--accent) 30%,transparent)}
+#rcontent.blurmode .bl.shown{background:var(--warn-soft);animation:blReveal .8s cubic-bezier(.2,.8,.2,1)}
+@keyframes blReveal{0%{background:color-mix(in srgb,var(--accent) 34%,transparent);box-shadow:0 0 0 4px color-mix(in srgb,var(--accent) 22%,transparent)}55%{box-shadow:0 0 0 2px color-mix(in srgb,var(--warn) 25%,transparent)}100%{background:var(--warn-soft);box-shadow:0 0 0 0 transparent}}
+#blurCt.bump{animation:ctBump .35s ease}
+@keyframes ctBump{40%{color:var(--accent);transform:scale(1.08)}}
+#blurCt{display:inline-block}
+@media (prefers-reduced-motion: reduce){#rcontent.blurmode .bl{transition:none}#rcontent.blurmode .bl.shown,#blurCt.bump{animation:none}}
 @media (max-width:520px){.blurct{display:none}.mtoc a{max-width:20ch}}
 
 /* quiz-trap notes, restructured by app/traps.py: label + source tag, one bullet per claim, verdict badges */
@@ -718,7 +724,10 @@ function applyBlur(){
 function updateBlurCt(){if(!BLUR)return;const all=SECS[curSec].querySelectorAll(".bl").length,shown=SECS[curSec].querySelectorAll(".bl.shown").length;$("blurCt").textContent=`${shown} of ${all} revealed`}
 $("blurBtn").onclick=()=>{BLUR=!BLUR;store.set("pfr_blur",BLUR);applyBlur()};
 $("blurReset").onclick=()=>{SECS[curSec].querySelectorAll(".bl.shown").forEach(x=>x.classList.remove("shown"));updateBlurCt()};
-$("rcontent").addEventListener("click",e=>{if(!BLUR)return;const el=e.target.closest(".bl:not(.shown)");if(!el)return;e.preventDefault();e.stopPropagation();el.classList.add("shown");el.querySelectorAll(".bl").forEach(x=>x.classList.add("shown"));updateBlurCt()},true);
+function bumpCt(){const c=$("blurCt");c.classList.remove("bump");void c.offsetWidth;c.classList.add("bump")}
+$("rcontent").addEventListener("click",e=>{if(!BLUR)return;const el=e.target.closest(".bl:not(.shown)");if(!el)return;e.preventDefault();e.stopPropagation();el.classList.add("shown");el.querySelectorAll(".bl").forEach(x=>x.classList.add("shown"));updateBlurCt();bumpCt()},true);
+// tap a revealed term again to blur it (not when tapping a link or a highlight, or ending a text selection)
+$("rcontent").addEventListener("click",e=>{if(!BLUR||e.defaultPrevented||e.target.closest("a,.cref,mark.hl,button"))return;const el=e.target.closest(".bl.shown");if(!el||!getSelection().isCollapsed)return;el.classList.remove("shown");el.querySelectorAll(".bl").forEach(x=>x.classList.remove("shown"));updateBlurCt()});
 /* sticky mini table of contents + reading progress */
 function buildMtoc(){const hs=[...SECS[curSec].querySelectorAll("h3[id]")];$("mtoc").innerHTML=hs.map(h=>`<a href="#" data-h="${h.id}" title="${esc(h.textContent)}">${esc(h.textContent)}</a>`).join("")}
 $("mtoc").addEventListener("click",e=>{const a=e.target.closest("[data-h]");if(a){e.preventDefault();goTo(document.getElementById(a.dataset.h))}});
