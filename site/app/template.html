@@ -103,8 +103,9 @@ details.item summary .mk.ok{color:var(--good)} details.item summary .mk.no{color
 details.item summary .t{min-width:0;font-family:var(--display);font-size:.95rem}
 details.item .body{padding:0 14px 14px;display:flex;flex-direction:column;gap:10px}
 .anslist{margin:0;padding-left:0;list-style:none;display:flex;flex-direction:column;gap:4px;font-size:.9rem}
-.anslist li.c{color:var(--good);font-weight:600}
-.anslist li.x{color:var(--bad);text-decoration:line-through}
+.anslist li.x .at{color:var(--bad);text-decoration:line-through}
+.anslist li.c .at{color:var(--good);font-weight:600}
+.anslist li .cw{display:block;margin:1px 0 4px 1.3em}
 .toolbar{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
 input[type=search]{font:inherit;padding:8px 10px;border-radius:7px;border:1px solid var(--line);background:var(--surface);color:var(--ink);flex:1 1 220px;min-width:0}
 footer{color:var(--muted);font-size:.8rem}
@@ -559,13 +560,13 @@ function renderQ(){
   const stem = q.q || (q.y==="pair"?CONFIG.pairInstruction:"");
   $("qstem").innerHTML=escL(stem); $("qstem").hidden=!stem;
   $("qstmts").hidden=!q.st;
-  $("qstmts").innerHTML=(q.st||[]).map(s=>`<p>${escL(s)}</p>`).join("");
   const reveal = answered && immediate;
+  $("qstmts").innerHTML=(q.st||[]).map((s,j)=>`<p>${escL(s)}</p>${reveal?svHTML(q,j):""}`).join("");
   $("qchoices").innerHTML=q.c.map((c,i)=>{
     let cls="choice";
     if(reveal){ if(i===q.a)cls+=" right"; else if(i===a)cls+=" wrong"; }
     else if(i===a) cls+=" sel";
-    return `<button class="${cls}" data-i="${i}" ${reveal?"disabled":""}><span class="L">${q.y==="tf"?"":LETTERS[i]+"."}</span><span>${esc(c)}</span>${reveal||i>8?"":`<kbd class="kh" aria-hidden="true">${i+1}</kbd>`}</button>`}).join("");
+    return `<button class="${cls}" data-i="${i}" ${reveal?"disabled":""}><span class="L">${q.y==="tf"?"":LETTERS[i]+"."}</span><span>${esc(c)}${reveal?cwHTML(q,i,a):""}</span>${reveal||i>8?"":`<kbd class="kh" aria-hidden="true">${i+1}</kbd>`}</button>`}).join("");
   const n=q.c.length;$("keyhint").firstElementChild.innerHTML=q.y==="tf"?`<kbd>1</kbd> true · <kbd>2</kbd> false`:`<kbd>1</kbd>–<kbd>${n}</kbd> or <kbd>A</kbd>–<kbd>${LETTERS[Math.min(n,5)-1].toUpperCase()}</kbd> answer`;
   const fb=$("qfeedback");
   if(reveal){fb.hidden=false;fb.innerHTML=feedbackHTML(q,a)} else {fb.hidden=true;fb.innerHTML=""}
@@ -575,7 +576,30 @@ function renderQ(){
 function feedbackHTML(q,a){
   const ok=a===q.a;
   const L=q.y==="tf"?q.c[q.a]:`${LETTERS[q.a]}. ${q.c[q.a]}`;
-  return `<div class="expl"><div class="verdict ${ok?"ok":"no"}">${ok?"Correct.":"Not quite."} Answer: ${esc(L)}</div><p>${escL(q.e)}</p>${q.k?`<div class="keynote"><b>Key note:</b> ${escL(q.k)}</div>`:""}<div class="src">Source: ${esc(q.s||ONAME[q.o])}</div></div>`;
+  return `<div class="expl"><div class="verdict ${ok?"ok":"no"}">${ok?"Correct.":"Not quite."} Answer: ${esc(L)}</div>${xplHTML(q)}${q.k?`<div class="keynote"><b>Key note:</b> ${escL(q.k)}</div>`:""}<div class="src">Source: ${esc(q.s||ONAME[q.o])}</div></div>`;
+}
+/* Structured explanations (data/quiz_explain): Rule, then the rule applied; the reason for each choice sits under
+   the choice itself (cwHTML), and for two-statement items under each statement (svHTML). The original text stays
+   one tap away. Items without one show the original explanation as before. */
+const PAIRV=[[1,1],[0,0],[1,0],[0,1]];
+function xplHTML(q){
+  const x=q.x;if(!x)return `<p>${escL(q.e)}</p>`;
+  const sec=(l,t,cls="")=>t?`<div class="xp ${cls}"><span class="xp-l">${l}</span><p>${escL(t)}</p></div>`:"";
+  const lab=q.y==="tf"?`Why it is ${q.a===0?"true":"false"}`:q.y==="pair"?"Applied":(q.q||"").length>=160?"Applied to these facts":`Why ${LETTERS[q.a]} is right`;
+  return `<div class="xps">${sec("Rule",x.r,"xp-r")}${sec(lab,x.a,"xp-a")}</div><details class="xp-more"><summary>Original explanation</summary><p>${escL(q.e)}</p></details>`;
+}
+function cwHTML(q,i,a){
+  let t="";
+  if(q.y==="mcq"&&q.x&&q.x.w)t=q.x.w[i];
+  else if(q.y==="pair"&&q.x&&q.x.s){const T=PAIRV[q.a],C=PAIRV[i];
+    t=i===q.a?`No. 1 is ${T[0]?"true":"false"} and No. 2 is ${T[1]?"true":"false"}.`:[0,1].filter(j=>C[j]!==T[j]).map(j=>`No. ${j+1} is ${T[j]?"true":"false"}`).join(", and ")+".";}
+  if(!t)return "";
+  return `<span class="cw ${i===q.a?"ok":i===a?"no":""}">${escL(t)}</span>`;
+}
+function svHTML(q,j){
+  if(q.y!=="pair"||!q.x||!q.x.s)return "";
+  const t=PAIRV[q.a][j];
+  return `<div class="sv ${t?"t":"f"}"><b>${t?"True":"False"}.</b> ${escL(q.x.s[j])}</div>`;
 }
 $("qchoices").addEventListener("click",e=>{
   const b=e.target.closest("[data-i]"); if(!b||b.disabled)return;
@@ -631,9 +655,9 @@ function itemHTML(q,a,openIt,full){
   const head=plain((q.q?q.q:"")+(q.st?" "+q.st.join(" "):""));
   return `<details class="item"${openIt?" open":""}><summary><span class="mk ${ok?"ok":"no"}">${mk}</span><span class="t"><span class="tag ${q.o}" style="margin-right:6px">${ONAME[q.o]}</span>${full?"":esc(head.length>220?head.slice(0,220)+"…":head)}</span></summary><div class="body">
     ${q.q&&(head.length>220||full)?`<p class="stem" style="font-size:.95rem">${escL(q.q)}</p>`:""}
-    ${q.st&&(head.length>220||full)?`<div class="stmts">${q.st.map(s=>`<p>${escL(s)}</p>`).join("")}</div>`:""}
-    <ul class="anslist">${q.c.map((c,i)=>`<li class="${i===q.a?"c":i===a?"x":""}">${q.y==="tf"?"":LETTERS[i]+". "}${escL(c)}</li>`).join("")}</ul>
-    <p style="margin:0">${escL(q.e)}</p>${q.k?`<div class="keynote"><b>Key note:</b> ${escL(q.k)}</div>`:""}
+    ${q.st&&(head.length>220||full||q.x)?`<div class="stmts">${q.st.map((s,j)=>`<p>${escL(s)}</p>${svHTML(q,j)}`).join("")}</div>`:""}
+    <ul class="anslist">${q.c.map((c,i)=>`<li class="${i===q.a?"c":i===a?"x":""}"><span class="at">${q.y==="tf"?"":LETTERS[i]+". "}${escL(c)}</span>${cwHTML(q,i,a)}</li>`).join("")}</ul>
+    ${xplHTML(q)}${q.k?`<div class="keynote"><b>Key note:</b> ${escL(q.k)}</div>`:""}
     <div class="src">${esc(TNAME[q.t])} · ${esc(q.s||ONAME[q.o])}</div></div></details>`;
 }
 function renderReview(){

@@ -1,0 +1,738 @@
+{
+"P-1": {
+"r": "Under Art. 2 (as amended by E.O. 200), a law takes effect after fifteen days following its complete publication in the Official Gazette or in a newspaper of general circulation, unless it provides otherwise.",
+"a": "Publication in either one is enough. The statement says the Official Gazette \"and\" a newspaper, so it wrongly requires both."
+},
+"P-2": {
+"r": "Under Art. 2, a law takes effect \"after fifteen days following\" its complete publication in the Official Gazette or in a newspaper of general circulation.",
+"a": "The statement has two errors. It limits publication to the Official Gazette, and \"fifteen days after\" is not the same as Uribe's reading of \"after fifteen days following\", under which the law takes effect only on the 16th day."
+},
+"P-3": {
+"r": "The clause \"unless it is otherwise provided\" in Art. 2 can change only the fifteen-day period. Publication itself can never be dispensed with (Tañada v. Tuvera).",
+"a": "A law that fixes its own date still cannot take effect on that date if it has not been fully published by then. It takes effect only once publication is complete, so the statement is not absolutely true."
+},
+"P-4": {
+"r": "Art. 4: laws have no retroactive effect unless the contrary is provided. Some laws are retroactive even without saying so, and some can never be retroactive even if they say so.",
+"s": [
+"Procedural, curative and interpretative laws, penal laws favourable to an accused who is not a habitual criminal, and laws creating new rights (Art. 2253) may apply retroactively without an express provision, as long as no vested right is impaired.",
+"An express provision does not guarantee retroactivity. An ex post facto law, a bill of attainder, or a law impairing contracts or vested rights cannot apply retroactively even if it says so. Uribe calls this an \"incorrect translation\" of Art. 4."
+]
+},
+"P-5": {
+"r": "Laws that cannot be retroactive even if they say so are ex post facto laws, bills of attainder, and laws impairing contracts or vested rights.",
+"a": "None of the listed laws is barred as such. A law creating new rights takes effect at once under Art. 2253, and curative, interpretative and procedural laws are retroactive by nature.",
+"w": [
+"Not barred: under Art. 2253, rights declared for the first time take effect at once, unless a vested right is impaired. (Uribe's 2025 key, however, is this choice.)",
+"Curative laws are meant to apply retroactively, to cure defects in past acts.",
+"Interpretative laws apply from the date of the law they interpret.",
+"Procedural laws apply to pending actions.",
+"Correct: none of the listed laws is barred from retroactive effect."
+]
+},
+"P-6": {
+"r": "Several kinds of laws may be retroactive even without an express provision, as long as no vested right is impaired.",
+"a": "Every listed law may be retroactive without saying so. The word \"may\" makes each one possible, so none is an exception.",
+"w": [
+"Procedural laws apply to pending actions.",
+"Curative laws validate acts that were defective under the old law.",
+"Penal laws are retroactive insofar as they favour an accused who is not a habitual criminal (RPC Art. 22).",
+"Laws creating new rights take effect at once under Art. 2253.",
+"Correct: none of the listed laws is an exception (Uribe's own answer)."
+]
+},
+"P-7": {
+"r": "The Constitution (Art. III, Sec. 22) bans ex post facto laws and bills of attainder. Such a law cannot be applied retroactively even if it expressly says so.",
+"a": "Of the choices, only the ex post facto law is barred outright.",
+"w": [
+"Procedural laws may be retroactive.",
+"Curative laws may be retroactive.",
+"Correct: an ex post facto law can never be applied retroactively.",
+"Laws creating new rights may be retroactive under Art. 2253.",
+"Wrong, because choice C is barred."
+]
+},
+"P-8": {
+"r": "Art. 15 (nationality principle): laws on family rights and duties, and on the status, condition and legal capacity of persons, bind Filipinos even when they live abroad.",
+"a": "This is the text of Art. 15, so it is true. A Filipino's capacity to marry or to contract abroad is governed by Philippine law."
+},
+"P-9": {
+"r": "Art. 16 par. 1 applies the law of the place where property is situated (lex situs). Par. 2 makes an exception: succession is governed by the national law of the decedent, wherever the property is.",
+"a": "The statement copies par. 1 but ignores the succession exception, so it is not absolutely true. Uribe marked it false."
+},
+"P-10": {
+"r": "Art. 13 par. 1: years are of 365 days, months of thirty days, days of 24 hours, and nights run from sunset to sunrise.",
+"a": "The statement makes a month 31 days. A month is thirty days, so the statement is false."
+},
+"P-11": {
+"r": "Art. 13 par. 1: years are of 365 days, months of thirty days, days of 24 hours, and nights from sunset to sunrise.",
+"s": [
+"Nights run from sunset to sunrise, not from sunrise to sunset.",
+"A year is 365 days under Art. 13, not 366, even in a leap year."
+]
+},
+"P-12": {
+"r": "Art. 14 (territoriality): penal laws and laws of public security and safety bind everyone who lives or sojourns in the Philippines, subject to international law and treaties.",
+"s": [
+"This is the text of Art. 14.",
+"Art. 14 rests on territory, not citizenship. Philippine penal laws do not, as a rule, follow Filipinos abroad."
+]
+},
+"P-13": {
+"r": "Art. 2: a law takes effect after fifteen days following its publication, that is, on the 16th day. Art. 13: exclude the first day and include the last.",
+"a": "Excluding January 20, January 21–31 is 11 days and February 1–4 adds 4, so February 4 is the 15th day. The law takes effect the next day, February 5, 2020.",
+"w": [
+"February 4 is only the 15th day; the law takes effect after it.",
+"Correct: the 16th day after publication.",
+"One day too late.",
+"Too late: this counts a full month.",
+"Too late."
+]
+},
+"P-14": {
+"r": "The law takes effect on the 16th day after publication, excluding the day of publication (Arts. 2 and 13).",
+"a": "2016 is a leap year, so February has 29 days. February 16–29 is 14 days, making March 1 the 15th day. The law takes effect on March 2, 2016.",
+"w": [
+"This is the day of publication itself.",
+"March 1 is only the 15th day.",
+"Correct: the 16th day, counting February 29.",
+"One day too late (forgets that 2016 is a leap year).",
+"Two days too late."
+]
+},
+"P-15": {
+"r": "Art. 13: a month is thirty days. In counting, exclude the first day and include the last.",
+"a": "February 2021 has 28 days. February 2–28 is 27 days, and March 1, 2 and 3 complete the thirty, so the answer is March 3, 2021.",
+"w": [
+"This is a calendar month, not thirty days.",
+"February 2021 has no 29th day.",
+"Only 29 days.",
+"Correct: thirty days counted under Art. 13.",
+"Wrong, because choice D is correct."
+]
+},
+"P-16": {
+"r": "Art. 13: a month is thirty days. Exclude the first day and include the last.",
+"a": "2016 is a leap year, so February has 29 days. February 2–29 is 28 days, and March 1 and 2 complete the thirty: March 2, 2016.",
+"w": [
+"February 31 does not exist.",
+"Only 29 days (a calendar-month reading).",
+"Correct: thirty days, counting February 29.",
+"One day too many.",
+"Wrong, because choice C is correct."
+]
+},
+"P-17": {
+"r": "Under current law, a year is twelve calendar months (Administrative Code of 1987, Book I, Sec. 31). CIR v. Primetown held that this impliedly repealed the 365-day year of Art. 13.",
+"a": "Twelve calendar months from January 1, 2016 ends on January 1, 2017.",
+"w": [
+"Too early under either rule.",
+"This is the old Art. 13 answer (365 days in a leap year), which was the samplex key. It no longer applies after CIR v. Primetown.",
+"Correct: twelve calendar months.",
+"One day too late.",
+"Wrong, because choice C is correct."
+]
+},
+"P-18": {
+"r": "Art. 15 applies national law to family rights and duties and to legal capacity. Wills are split: their intrinsic validity follows national law (Art. 16), but their form follows the law of the place of execution (Art. 17).",
+"a": "Since the validity of wills is not wholly governed by nationality, it is the exception.",
+"w": [
+"Governed by national law under Art. 15.",
+"Correct: the form of a will follows the law of the place where it is executed.",
+"Governed by national law under Art. 15.",
+"Wrong: A and C do follow the nationality principle.",
+"Wrong, because B is an exception."
+]
+},
+"P-19": {
+"r": "Art. 3: ignorance of the law excuses no one. It rests on a conclusive presumption that everyone knows the law, justified by expediency and by necessity (Zulueta v. Zulueta).",
+"a": "The question describes exactly this rationale.",
+"w": [
+"Stare decisis is about following precedent, not presumed knowledge of the law.",
+"In pari delicto concerns parties equally at fault.",
+"Estoppel bars a party from denying his own acts or representations.",
+"Correct: the presumption that everyone knows the law.",
+"\"The law is harsh, but it is the law\" is not based on that presumption."
+]
+},
+"P-20": {
+"r": "Art. 2's default rule (effect after fifteen days following publication, so on the 16th day) yields when the law fixes its own period.",
+"a": "B.P. 22 itself says \"fifteen days after its publication.\" Excluding June 14, the 15th day is June 29, 1979, so it took effect on June 29, not June 30 (People v. Veridiano)."
+},
+"P-21": {
+"r": "Art. 13: a month is thirty days, excluding the first day and including the last. An obligor is liable for a fortuitous event only if he was already in delay (Arts. 1165, 1169, 1174).",
+"a": "February 16–28 is 13 days and March 1–17 adds 17, so the lease ended on March 17. B's demand on March 15 was premature, A was not in delay, and the fire was a fortuitous event.",
+"w": [
+"A was not yet in delay: the lease still had two days to run.",
+"A lessee is not liable for a loss that happened without his fault (Art. 1667).",
+"Correct: the demand was premature, so A was not in delay when the fortuitous event occurred.",
+"A demand need not be in any particular form; the problem is that it was premature.",
+"Wrong, because choice C is correct."
+]
+},
+"P-22": {
+"r": "Art. 17: the forms and solemnities of wills (extrinsic validity) are governed by the law of the country where they are executed. Art. 815 lets a Filipino abroad follow the forms of that country.",
+"a": "X's will is valid in form if it follows the law of the place where he executed it.",
+"w": [
+"Correct: lex loci celebrationis.",
+"The place of death does not govern the form of a will.",
+"Residence does not govern the form of a will.",
+"The heir's nationality is irrelevant to the will's form.",
+"Lex situs does not govern the will's form; succession follows the decedent's national law."
+]
+},
+"P-23": {
+"r": "Art. 7 par. 1: laws are repealed only by subsequent ones, and disuse, custom or contrary practice does not excuse their violation.",
+"s": [
+"It says \"existing\" instead of \"subsequent.\"",
+"This is the text of Art. 7 par. 1."
+]
+},
+"P-24": {
+"r": "Art. 7 par. 2: when a law is inconsistent with the Constitution, \"the former\" (the law) is void and \"the latter\" (the Constitution) governs.",
+"s": [
+"This is the text of the article.",
+"It reverses the terms, voiding the Constitution in favour of the law."
+]
+},
+"P-25": {
+"r": "Art. 7 par. 3: administrative or executive acts, orders and regulations are valid only when they are not contrary to the laws or the Constitution.",
+"s": [
+"It leaves out the Constitution and drops \"only\", so it makes conformity with existing laws enough for validity.",
+"This is the text of Art. 7 par. 3."
+]
+},
+"P-26": {
+"r": "Art. 16 par. 2: the order of succession, the amount of successional rights and the intrinsic validity of testamentary provisions are governed by the national law of the decedent.",
+"a": "The statement restates that rule, so it is true. Only the form of the will (extrinsic validity) follows a different law (Art. 17)."
+},
+"P-27": {
+"r": "Art. 15: laws on the legal capacity of persons bind Filipinos even when they live abroad.",
+"a": "Capacity to marry is a matter of legal capacity, so Juan's capacity is governed by Philippine law. Only the form of the marriage follows Japanese law as the place of celebration.",
+"w": [
+"Correct: capacity follows the national law.",
+"The law of the place of celebration governs the form of the marriage, not capacity.",
+"Philippine law follows nationality, not domicile.",
+"The governing law is not a matter of choice."
+]
+},
+"P-28": {
+"r": "Under Art. 2 and Tañada v. Tuvera, the full text of a law must be published before it takes effect.",
+"a": "The Agreement was neither published nor attached to P.D. 755, so it cannot be given the status of law (Cojuangco, Jr. v. Republic, 2012).",
+"w": [
+"Incorporating a document by reference is not enough if its text was never published.",
+"Correct: the full text must be published or annexed.",
+"The publication rule is not limited this way; what was to be given force of law had to be published.",
+"Too broad: the reason is the lack of publication, not that agency contracts can never have the force of law."
+]
+},
+"P-29": {
+"r": "Art. 6: rights may be waived unless the waiver is contrary to law, public order, public policy, morals or good customs, or prejudicial to a third person.",
+"a": "The waiver would free the school in advance from liability for its future negligence toward pupils in its custody. That is contrary to public policy, so the waiver is void.",
+"w": [
+"Voluntariness does not save a waiver that is contrary to public policy.",
+"Prejudice to third persons is only one of the limits; this waiver fails on public policy.",
+"Correct: a waiver of liability for future negligence is against public policy.",
+"The law does not require a waiver to be notarized."
+]
+},
+"P-30": {
+"r": "Stare decisis (Art. 8) requires following precedent, but the Supreme Court may abandon a precedent that has ceased to be beneficial and useful, or that is shown to be wrong.",
+"a": "Only choice D states a recognised ground.",
+"w": [
+"The Government losing a case is not a ground to abandon precedent.",
+"Prejudice to a foreign national is not a ground.",
+"Promoting a new law is not a ground.",
+"Correct: a precedent may be abandoned once it ceases to be beneficial and useful."
+]
+},
+"P-31": {
+"r": "Philippine courts may apply Philippine law instead of an otherwise applicable foreign law when the foreign law is against a sound and important public policy of the forum (Art. 17 par. 3), when it is penal, or when it is procedural (procedure follows the law of the forum).",
+"a": "The location of property abroad is not such a ground. If anything, it points to the foreign law of the place where the property is (Art. 16).",
+"w": [
+"A recognised ground: prohibitive laws and public policy cannot be defeated by foreign laws (Art. 17 par. 3).",
+"Correct: property located abroad is not a reason to apply Philippine law.",
+"A recognised ground: courts do not enforce foreign penal laws.",
+"A recognised ground: procedure is governed by the law of the forum."
+]
+},
+"P-32": {
+"r": "Laws are prospective unless retroactivity is expressly declared or necessarily implied (Art. 4). Penal laws favourable to the accused are an exception (RPC Art. 22).",
+"s": [
+"In case of doubt, the doubt is resolved against retroactivity, not in favour of it.",
+"This is RPC Art. 22: favourable penal laws are retroactive for an accused who is not a habitual criminal, even after final sentence."
+]
+},
+"P-33": {
+"r": "Art. 5: acts against mandatory or prohibitory laws are void, except when the law itself authorises their validity.",
+"s": [
+"Such acts are void, not voidable.",
+"FC Art. 4 par. 3 keeps the marriage valid despite an irregularity in the formal requisites while punishing those responsible. That is a law authorising the validity of the act."
+]
+},
+"P-34": {
+"r": "Art. 6: rights may be waived, unless the waiver is contrary to law, public order, public policy, morals or good customs, or prejudicial to a third person with a right recognised by law.",
+"s": [
+"This is the text of Art. 6.",
+"Patrimonial rights may generally be waived, but rights of personality and family rights may not. For example, future support cannot be waived (Art. 2035; FC Art. 203)."
+]
+},
+"P-35": {
+"r": "Art. 17: the form of public instruments follows the law of the place of execution. But when they are executed before Philippine diplomatic or consular officials abroad, Philippine solemnities must be observed (par. 2).",
+"a": "X and Y executed the deed before the Philippine Consul, so Philippine law governs its solemnities.",
+"w": [
+"This is the general rule, but the consular exception applies here.",
+"Correct: the deed was executed before a Philippine consul.",
+"The parties cannot choose; Art. 17 par. 2 is mandatory.",
+"The location of property does not govern the form of a deed.",
+"Wrong, because choice B is correct."
+]
+},
+"P-36": {
+"r": "Art. 9: no judge may decline to decide because the law is silent, obscure or insufficient. Art. 10: in case of doubt, the lawmaker is presumed to have intended right and justice to prevail.",
+"s": [
+"Insufficiency of the law is also not a ground to decline judgment. The judge must decide using customs, analogy, precedent and general principles.",
+"This is the text of Art. 10."
+]
+},
+"P-37": {
+"r": "Art. 11: customs contrary to law, public order or public policy are not countenanced. Art. 12: a custom must be proved as a fact.",
+"s": [
+"This is the text of Art. 11.",
+"Courts do not take judicial notice of customs. The party relying on a custom must prove it as a fact (Art. 12)."
+]
+},
+"P-38": {
+"r": "Art. 18: in matters governed by the Code of Commerce and special laws, the Civil Code only supplies their deficiency.",
+"a": "The Civil Code is merely suppletory. In a conflict, the Code of Commerce or the special law prevails, so the statement is false."
+},
+"P-39": {
+"r": "The original Art. 2 made the Civil Code effective one year after publication. In Lara v. Del Rosario (1954), the Supreme Court held that it took effect on August 30, 1950.",
+"a": "The answer is August 30, 1950.",
+"w": [
+"This is when R.A. 386 was approved, not when it took effect.",
+"Correct: per Lara v. Del Rosario.",
+"This is the effectivity of the Family Code, not the Civil Code.",
+"No basis for this date.",
+"Wrong, because choice B is correct."
+]
+},
+"P-40": {
+"r": "Tañada v. Tuvera: all statutes, including those of local application and private laws, must be published. Interpretative rules and purely internal regulations, including letters of instruction on how subordinates should perform their duties, need not be.",
+"a": "Only the internal letter of instructions is exempt.",
+"w": [
+"Presidential decrees of general application must be published.",
+"Correct: an internal letter of instructions to subordinates need not be published.",
+"Even laws of purely local application must be published.",
+"Regulations that implement a law and impose penalties must be published.",
+"Wrong, because choice B is exempt."
+]
+},
+"P-41": {
+"r": "Art. 22 (unjust enrichment): whoever acquires something at another's expense without just or legal ground must return it.",
+"a": "The statement drops \"without just or legal ground\". One who receives something with a just ground, such as payment of a debt actually due, need not return it. So the statement is false."
+},
+"P-42": {
+"r": "Art. 19: every person must, in the exercise of his rights and in the performance of his duties, act with justice, give everyone his due, and observe honesty and good faith.",
+"a": "The statement leaves out \"in the exercise of his rights\", which is the very core of abuse of rights. It is incomplete, so it is not absolutely true."
+},
+"P-43": {
+"r": "Art. 20 covers wilful or negligent acts contrary to law. Art. 21 covers only wilful acts contrary to morals, good customs or public policy.",
+"s": [
+"This is the text of Art. 20.",
+"Art. 21 requires a wilful act. A merely negligent act falls under quasi-delict (Art. 2176), not Art. 21."
+]
+},
+"P-44": {
+"r": "The Civil Code abandoned the old rule that \"he who uses a right injures no one.\" Under Art. 19, a right exercised in bad faith or to injure another gives rise to liability.",
+"s": [
+"The classical rule was abandoned. An abusive exercise of a right can create liability.",
+"Bad faith is essential to abuse of right. Without it, any harm is damnum absque injuria."
+]
+},
+"P-45": {
+"r": "Arts. 19 and 21: a person who wilfully causes injury in a manner contrary to morals, good customs or public policy is liable, even while exercising a right. Moral damages are recoverable for Art. 21 acts (Art. 2219[10]).",
+"a": "The landlord cut the water and electricity on purpose to force Rosa out despite the Rent Control Law. That is an abuse of right, so she may recover actual and moral damages.",
+"w": [
+"An owner's rights must be exercised in good faith, not to injure another.",
+"The human relations articles give a remedy beyond the lease contract.",
+"Correct: Arts. 19, 20 and 21 apply, and moral damages are recoverable.",
+"Moral damages are also recoverable under Art. 2219(10)."
+]
+},
+"P-46": {
+"r": "A mere breach of promise to marry is not actionable (Hermosisima v. CA). But walking out on a wedding capriciously, causing injury, may be actionable under Arts. 19 and 21 (Wassmer v. Velez).",
+"s": [
+"A promise to marry has no obligatory force, and its mere breach is not an actionable wrong.",
+"The right to withdraw must not be abused. A capricious walk-out, especially just before the wedding, may make the party liable."
+]
+},
+"P-47": {
+"r": "A mere breach of promise to marry is not actionable. But going through all the wedding preparations and publicity and then walking out is contrary to good customs, so damages are recoverable under Art. 21 (Wassmer v. Velez).",
+"a": "F walked out just before a fully prepared and publicised wedding. B may recover actual, moral and exemplary damages.",
+"w": [
+"The breach alone is not actionable, but the manner of F's walk-out is.",
+"The recovery is under Art. 21, not for breach of contract, and is not limited to expenses.",
+"Correct: these are the facts of Wassmer v. Velez.",
+"Marriage can never be compelled by specific performance.",
+"Wrong, because choice C is correct."
+]
+},
+"P-48": {
+"r": "Seduction under Art. 21 requires deceit or abuse that makes the woman yield against her will (Tanjanco v. CA). A promise to marry used as a fraudulent ruse is actionable (Baksh v. CA).",
+"s": [
+"A year of voluntary relations by a woman of legal age shows mutual passion, not seduction, so there is no Art. 21 action (Tanjanco).",
+"The liability rests on the fraud and deceit behind the promise, not on the breach itself (Baksh)."
+]
+},
+"P-49": {
+"r": "Art. 22 requires the return of anything acquired without just or legal ground. Art. 23 makes a person who benefited from an event that damaged another's property liable, even without fault.",
+"s": [
+"This is the text of Art. 22.",
+"Under Art. 23, the defendant is liable to the extent of the benefit, even if the damage was not his fault."
+]
+},
+"P-50": {
+"r": "Art. 24 tells courts to protect parties at a disadvantage. Art. 25 lets thoughtless extravagance during public want be stopped, but only at the instance of a government or private charitable institution.",
+"s": [
+"This is the text of Art. 24.",
+"Only a government or private charitable institution may ask the court to stop it, not any person."
+]
+},
+"P-51": {
+"r": "Art. 26 lists acts that give rise to damages, prevention and other relief even if not criminal: prying into another's residence, meddling with his private life or family relations, alienating him from friends, and vexing or humiliating him for his beliefs, station in life, birthplace, physical defect or other personal condition.",
+"a": "All four choices appear in the list, so none is an exception.",
+"w": [
+"Listed in Art. 26.",
+"Listed in Art. 26.",
+"Listed in Art. 26.",
+"Listed in Art. 26.",
+"Correct: every choice is in the enumeration."
+]
+},
+"P-52": {
+"r": "Art. 27 gives an action against a public servant who refuses or neglects, without just cause, to perform his duty. Art. 28 gives an action for unfair competition by unjust, oppressive or highhanded methods.",
+"s": [
+"This is the text of Art. 27.",
+"Art. 28 does not require that the unfair competition be a crime. Force, deceit or any unjust or highhanded method is enough."
+]
+},
+"P-53": {
+"r": "Art. 29: an acquittal on reasonable doubt does not bar a civil action for the same act, which needs only a preponderance of evidence. But a finding that the act did not exist extinguishes the civil action based on the crime (Rule 111, Sec. 2).",
+"s": [
+"This is Art. 29.",
+"If the judgment of acquittal declares that the act did not exist, the civil action based on the crime is extinguished."
+]
+},
+"P-54": {
+"r": "Art. 33: in defamation, fraud and physical injuries, an independent civil action may be brought and needs only a preponderance of evidence. Art. 30: the same standard applies when no criminal case is filed during the civil case.",
+"s": [
+"The independent civil action requires only a preponderance of evidence, not proof beyond reasonable doubt.",
+"This is the text of Art. 30."
+]
+},
+"P-55": {
+"r": "Art. 32 gives an independent civil action for violations of constitutional rights, provable by a preponderance of evidence, with moral damages. A judge is liable only if his act also violates a penal law.",
+"s": [
+"A judge is not liable under Art. 32 unless his act or omission is a violation of the Penal Code or another penal statute.",
+"This states the rule of Art. 32 correctly."
+]
+},
+"P-56": {
+"r": "Art. 32 makes liable any public officer who directly or indirectly violates the listed rights. Good faith is not a defense (Lim v. Ponce de Leon), and superiors who are indirectly responsible are liable (Aberca v. Ver).",
+"a": "General V ordered the raids, so he is indirectly responsible, and his good faith does not excuse him. The motion should be denied.",
+"w": [
+"Art. 32 also covers those who indirectly violate the rights.",
+"Good faith is not a defense under Art. 32.",
+"Correct: indirect participation is enough, and good faith is no excuse.",
+"The Art. 32 action is independent of any criminal case.",
+"Wrong, because choice C is correct."
+]
+},
+"P-57": {
+"r": "Art. 34: a police officer who fails to give aid or protection is primarily liable, and the city or municipality is subsidiarily liable.",
+"a": "The statement makes the city or municipality solidarily liable. Its liability is only subsidiary, so the statement is false."
+},
+"P-58": {
+"r": "Art. 31: a civil action based on an obligation not arising from the crime proceeds independently. Art. 35: if an information is filed while the civil action is pending, the civil action is suspended.",
+"s": [
+"This is the text of Art. 31.",
+"It is the civil action that is suspended until the criminal case ends, not the other way around."
+]
+},
+"P-59": {
+"r": "Rule 111, Sec. 7: a prejudicial question exists when a previously instituted civil action involves an issue intimately related to the later criminal case, and its resolution decides whether the criminal case can proceed.",
+"s": [
+"The civil action must have been filed first. One filed after the criminal action cannot be a prejudicial question (Dreamwork Construction v. Janiola).",
+"This is Rule 111, Sec. 6 on where and when to file the petition."
+]
+},
+"P-60": {
+"r": "An action to annul the second marriage may be a prejudicial question in a bigamy case when the accused claims his consent to it was vitiated by force or intimidation (Zapanta v. Montesa).",
+"a": "Only the annulment of the second marriage can be prejudicial. A voidable first marriage is valid until annulled, and nullity of the second for psychological incapacity is no defense (Tenebro v. CA).",
+"w": [
+"Legal separation does not affect the existence of either marriage.",
+"A voidable first marriage is valid until annulled, and the crime is complete upon the second marriage.",
+"Correct: if the second marriage was forced, contracting it was not voluntary.",
+"A later declaration of nullity of the second marriage on this ground is no defense to bigamy (Tenebro v. CA).",
+"Wrong, because choice C may be prejudicial."
+]
+},
+"P-61": {
+"r": "A voidable marriage is valid until annulled (FC Arts. 45–47), and bigamy is complete once the second marriage is contracted while the first subsists.",
+"a": "A's first marriage was still valid when he married C. A later annulment of the first marriage cannot undo the crime, so the case to annul it is not a prejudicial question.",
+"w": [
+"A voidable marriage exists until annulled, so there was a prior marriage when A remarried.",
+"Too broad: only an action to annul the second marriage for vitiated consent can be prejudicial.",
+"Correct: the first marriage subsisted, and its later annulment does not erase the crime.",
+"A prejudicial question is precisely a civil issue that suspends a criminal case.",
+"Wrong, because choice C is correct."
+]
+},
+"P-62": {
+"r": "A prejudicial question requires a previously instituted civil action whose resolution determines whether the criminal case may proceed (Rule 111, Sec. 7).",
+"a": "W filed the nullity case after the criminal case, and H and W were married when he attacked her. The civil case cannot determine his guilt (Pimentel v. Pimentel).",
+"w": [
+"Relationship is judged at the time of the attack, when they were still married.",
+"Retroactivity of nullity does not change the relationship at the time of the crime.",
+"Correct: the civil case came later and would not decide guilt.",
+"Too broad: a nullity case can, in principle, raise a prejudicial question.",
+"Wrong, because choice C is correct."
+]
+},
+"P-63": {
+"r": "Art. 37: juridical capacity is the fitness to be the subject of legal relations, inherent in every natural person and lost only through death. Capacity to act is the power to do acts with legal effect, acquired and may be lost.",
+"s": [
+"This is the first sentence of Art. 37.",
+"It gives juridical capacity the definition of capacity to act. Juridical capacity is inherent; capacity to act is what is acquired and may be lost."
+]
+},
+"P-64": {
+"r": "Art. 37: capacity to act is the power to do acts with legal effect, and it is acquired and may be lost.",
+"a": "Only choice C describes capacity to act. Choices A and B describe juridical capacity.",
+"w": [
+"This defines juridical capacity.",
+"Juridical capacity, not capacity to act, is inherent in every natural person.",
+"Correct: capacity to act is acquired and may be lost.",
+"Wrong: A and B describe juridical capacity.",
+"Wrong, because choice C is correct."
+]
+},
+"P-65": {
+"r": "Art. 38 lists restrictions on capacity to act (minority, insanity, imbecility, deaf-mutism, prodigality, civil interdiction). Art. 39 lists, \"among others\", circumstances that modify or limit it, including insanity, penalty and alienage.",
+"a": "Each choice limits capacity to act, so none is an exception. Civil interdiction is both an Art. 38 restriction and a \"penalty\" under Art. 39.",
+"w": [
+"Alienage is listed in Art. 39.",
+"Insanity is listed in Arts. 38 and 39.",
+"Civil interdiction is a restriction under Art. 38 and a penalty under Art. 39. (The samplex key, and possibly Uribe, chose this.)",
+"Wrong: each one limits capacity to act.",
+"Correct: none of the choices is an exception."
+]
+},
+"P-66": {
+"r": "Art. 39 lists, among others, age, insanity, imbecility, deaf-mutism, penalty, prodigality, family relations, alienage, absence, insolvency and trusteeship as circumstances that modify or limit capacity to act.",
+"a": "Imbecility, prodigality and alienage are all on the list.",
+"w": [
+"Listed in Arts. 38 and 39.",
+"Listed in Arts. 38 and 39.",
+"Listed in Art. 39.",
+"Correct: all three limit capacity to act.",
+"Wrong, because all three are listed."
+]
+},
+"P-67": {
+"r": "Art. 38: minority, insanity, imbecility, deaf-mutism, prodigality and civil interdiction are mere restrictions on capacity to act. They do not exempt the person from obligations arising from his acts or from property relations. Art. 39: religious belief or political opinion does not limit capacity.",
+"s": [
+"These restrictions do not exempt the person from obligations arising from his acts or property relations, such as easements.",
+"This is the last sentence of Art. 39 par. 1."
+]
+},
+"P-68": {
+"r": "Art. 40: the conceived child is considered born for all purposes favourable to it, provided it is later born under the conditions of Art. 41.",
+"s": [
+"It is considered born only for purposes favourable to it, not for all purposes.",
+"Donations and support are favourable to it, so it may receive them through those who would represent it (Art. 742; Quimiguing v. Icao)."
+]
+},
+"P-69": {
+"r": "Art. 41: a foetus alive at complete delivery is considered born. But if it had an intra-uterine life of less than seven months, it is not deemed born if it dies within 24 hours after delivery.",
+"a": "The statement gives only the general rule and leaves out the seven-month exception, so it is not absolutely true."
+},
+"P-70": {
+"r": "Art. 41: the 24-hour survival requirement applies when the foetus had an intra-uterine life of less than seven months.",
+"a": "The test is the length of the pregnancy, not the time since the father's death, so none of the choices states it.",
+"w": [
+"Measures from the father's death instead of the length of gestation.",
+"Wrong test and wrong period.",
+"Wrong test and wrong period.",
+"Wrong: none uses the correct test.",
+"Correct: none states the intra-uterine life test."
+]
+},
+"P-71": {
+"r": "Art. 40: a conceived child is considered born for favourable purposes, such as a devise, if later born under Art. 41. With seven months of intra-uterine life, it need only be alive at complete delivery.",
+"a": "The baby had seven months of intra-uterine life and was born alive. It also lived from December 1 to December 3, more than 24 hours. Either way it acquired personality and could take the devise.",
+"w": [
+"Correct: born alive after seven months, so it acquired personality.",
+"Probate is not needed for the right to vest at death; capacity is judged at the testator's death.",
+"The 24-hour rule applies only below seven months, and the baby survived it anyway.",
+"A conceived child may receive a devise under Art. 40."
+]
+},
+"P-72": {
+"r": "Art. 41: a foetus with less than seven months of intra-uterine life is not deemed born if it dies within 24 hours after delivery.",
+"a": "Angela was born after six months and died after 20 hours, so she never acquired personality. The donation never took effect, and Ricky may recover the money.",
+"w": [
+"Correct: Angela was never considered born.",
+"Baptism is irrelevant; the Art. 41 conditions were not met.",
+"Acceptance cannot cure the donee's lack of personality.",
+"Too broad: donations to conceived children are valid if the child is later born under Art. 41."
+]
+},
+"P-73": {
+"r": "An aborted foetus never born alive never acquired personality, so no indemnity for its death is due. But the parents may recover for injuries done directly to them (Geluz v. CA).",
+"a": "The couple cannot recover for the loss of the unborn child's life. They may recover for the mother's injuries, moral damages for their anguish, and exemplary damages for gross negligence.",
+"w": [
+"There is no indemnity for the life of one who never became a person.",
+"Too strict: they may recover for their own injuries and anguish.",
+"Correct: this follows Geluz v. CA.",
+"Both parents may recover for their own injuries."
+]
+},
+"P-74": {
+"r": "Art. 40: a conceived child may be designated a beneficiary because it is favourable to it. But its personality becomes definite only if it is born under Art. 41.",
+"a": "Since Marian was already due, the baby had at least seven months of intra-uterine life and only had to be born alive. Whoever claims for it must prove that; without proof, the baby acquired nothing.",
+"w": [
+"A conceived child has provisional personality for favourable purposes.",
+"Correct: valid designation, but the right depends on proof of live birth.",
+"The right is conditional on being born under Art. 41.",
+"The 24-hour rule does not apply after seven months of pregnancy."
+]
+},
+"P-75": {
+"r": "Art. 43 applies only to persons called to succeed each other. Other survivorship questions follow the Rules of Court (Rule 131, Sec. 3[jj]): if one is under 15 and the other between 15 and 60, the latter is deemed to have survived.",
+"a": "The question is about insurance, not succession, so the Rules of Court apply. Marian, at 18, is deemed to have survived the baby, so the baby is presumed to have died first, assuming it was born alive.",
+"w": [
+"No such presumption exists.",
+"Art. 43 applies only to succession between persons called to succeed each other.",
+"Correct: under the Rules of Court, Marian (18) is deemed to have outlived the baby.",
+"The Rules of Court presumptions resolve it."
+]
+},
+"P-76": {
+"r": "Art. 42: civil personality is extinguished by death. The effect of death on the deceased's rights and obligations is determined by law, by contract and by will.",
+"s": [
+"This is Art. 42 par. 1.",
+"It leaves out contract. A contract may, for example, make rights under it intransmissible (Art. 1311)."
+]
+},
+"P-77": {
+"r": "Art. 43: between persons called to succeed each other, whoever alleges that one died first must prove it. Without proof, they are presumed to have died at the same time. The presumption is disputable.",
+"a": "The age and sex presumptions belong to the Rules of Court and do not apply to succession, and the Art. 43 presumption is not conclusive. None of the choices is correct.",
+"w": [
+"A Rules of Court presumption, which does not apply to persons called to succeed each other.",
+"A Rules of Court presumption, which does not apply here.",
+"A Rules of Court presumption, which does not apply here.",
+"The presumption is disputable, not conclusive.",
+"Correct: none of the choices states Art. 43."
+]
+},
+"P-78": {
+"r": "Art. 43: whoever alleges that one died before the other must prove it. Only in the absence of proof is it presumed that they died at the same time.",
+"a": "The statement skips the burden of proof and makes simultaneous death automatic (\"deemed\"). It is only a presumption that applies when there is no proof, so the statement is false."
+},
+"P-79": {
+"r": "Art. 43 applies only to persons \"who are called to succeed each other.\"",
+"a": "The statement drops that qualifier and applies the rule to any two persons. Outside succession, the Rules of Court presumptions apply instead, so the statement is false."
+},
+"P-80": {
+"r": "For succession, Art. 43 presumes simultaneous death absent proof, so no rights pass between the two. For other matters such as insurance, the Rules of Court apply: between one over 60 and one between 15 and 60, the younger is deemed to have survived.",
+"a": "Estate: Roberto inherited nothing from his father, and Marilyn cannot inherit by representation (only the children can). Insurance: Roberto (between 15 and 60) is deemed to have outlived Dr. Lopez (70), so his one-third share passes to his heirs, including Marilyn.",
+"w": [
+"The age presumption does not apply to the estate, which is governed by Art. 43.",
+"Correct: no share in the estate, but a share in Roberto's portion of the insurance proceeds.",
+"Reversed: she gets nothing from the estate but shares in the insurance.",
+"Simultaneous death applies only to succession, not to the insurance."
+]
+},
+"P-81": {
+"r": "For purposes of its settlement, the estate of a deceased person is treated as a continuation of the decedent's personality and may sue and be sued (Limjoco v. Intestate Estate of Fragante).",
+"a": "Only the settlement of the estate continues the deceased's personality.",
+"w": [
+"A missing person who reappears never died.",
+"Intellectual property passes to heirs as property; it does not continue the author's personality.",
+"This concerns a living person presumed dead.",
+"Correct: the estate continues the decedent's personality during settlement."
+]
+},
+"P-82": {
+"r": "A minor who actively misrepresents his age to induce the other party to contract is estopped from annulling the contract on the ground of minority (Mercado v. Espiritu).",
+"a": "The principle is estoppel.",
+"w": [
+"This is about ignorance of the law, not misrepresentation.",
+"Prescription concerns the lapse of time to sue.",
+"In pari delicto concerns parties equally at fault.",
+"Correct: estoppel bars the minor from invoking his own misrepresented minority.",
+"Wrong, because choice D is correct."
+]
+},
+"P-83": {
+"r": "Art. 45: the State, its subdivisions and public-interest entities are governed by the laws creating or recognising them. Private corporations follow general laws, and private partnerships follow the Civil Code provisions on partnerships.",
+"s": [
+"This is Art. 44(2).",
+"Private partnerships and associations are governed by the Civil Code provisions on partnerships, not by \"the laws creating or recognising them.\""
+]
+},
+"P-84": {
+"r": "Art. 46: juridical persons may acquire property, incur obligations, and bring civil or criminal actions. Art. 47 governs the assets of dissolved public-interest entities.",
+"s": [
+"Juridical persons may also bring criminal actions.",
+"This is the rule of Art. 47."
+]
+},
+"P-85": {
+"r": "Art. 49: naturalization and the loss and reacquisition of Philippine citizenship are governed by special laws.",
+"a": "They are governed by special laws such as C.A. 473, R.A. 9139, C.A. 63 and R.A. 9225, not by the Civil Code. The statement is false."
+},
+"P-86": {
+"r": "Art. 50: the domicile of natural persons is the place of their habitual residence. Art. 51 fixes the domicile of juridical persons.",
+"s": [
+"It is habitual residence, not mere actual residence.",
+"This is the text of Art. 51."
+]
+},
+"P-87": {
+"r": "FC Art. 69: the husband and wife jointly fix the family domicile, and the court decides if they disagree. The court may exempt a spouse from living with the other in certain cases.",
+"s": [
+"The spouses fix it together, and the court decides any disagreement. The husband's decision prevailed only under the old Civil Code.",
+"This is FC Art. 69 par. 2."
+]
+},
+"P-88": {
+"r": "To change domicile, there must be (1) an actual removal, (2) a bona fide intention to abandon the old residence and establish a new one, and (3) definite acts matching that purpose (Romualdez-Marcos v. COMELEC).",
+"a": "No minimum period of physical presence is required, so choice D is the exception.",
+"w": [
+"A requisite.",
+"A requisite.",
+"A requisite.",
+"Correct: no minimum stay is required to change domicile.",
+"Wrong, because choice D is not a requisite."
+]
+},
+"P-89": {
+"r": "R.A. 6809 lowered the age of majority to 18. It also provides that existing instruments favourable to minors shall not retroact to their prejudice.",
+"s": [
+"This is Sec. 1 of R.A. 6809.",
+"Sec. 4 says such instruments will not retroact to the minors' prejudice."
+]
+},
+"P-90": {
+"r": "FC Art. 257: the Family Code took effect one year after its publication was completed on August 4, 1987, that is, on August 3, 1988.",
+"a": "On September 4, 1987, the Civil Code still governed, and it allowed municipal mayors to solemnise marriages. The marriage is valid.",
+"w": [
+"The Family Code was not yet in effect.",
+"Correct: the Civil Code still applied and empowered mayors.",
+"The Family Code took effect one year after publication, not fifteen days.",
+"The Family Code did not originally list mayors; they were authorised later by the Local Government Code of 1991."
+]
+}
+}

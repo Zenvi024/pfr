@@ -42,6 +42,17 @@ for x in items:
     if x.get('statements'): o['st'] = x['statements']
     if x.get('key_note'): o['k'] = x['key_note']
     data.append(o)
+# Structured explanations (quiz_explain/*.json, keyed by item id): r = the rule, a = the rule applied to the facts,
+# w = one short reason per choice (MCQ), s = a verdict and reason per statement (pairs). Items without one keep 'e' alone.
+xpl = {}
+for f in sorted(glob.glob(os.path.join(A.data, 'quiz_explain', '*.json'))): xpl.update(json.load(open(f)))
+_ids = {o['i']: o for o in data}
+for k, v in xpl.items():
+    assert k in _ids, f'quiz_explain: unknown item {k}'
+    o = _ids[k]
+    if o['y'] == 'mcq' and 'w' in v: assert len(v['w']) == len(o['c']), f'quiz_explain: {k} needs one reason per choice'
+    if o['y'] == 'pair': assert len(v.get('s', [])) == len(o.get('st', [])), f'quiz_explain: {k} needs one line per statement'
+    o['x'] = v
 # Article pop-ups: data/codal.json (built by data_src/codal.py) holds the verbatim text; citations in the
 # quiz text become \ue000keys\ue001text\ue002 markers and citations in the reviewer become <a class="cref">.
 codal = load(os.path.join(A.data, 'codal.json'), {})
@@ -52,6 +63,8 @@ for o in data:
         if o.get(f): o[f] = mark_text(o[f], d, codal)
     for f in ('c', 'st'):
         if o.get(f): o[f] = [mark_text(x, d, codal) for x in o[f]]
+    if o.get('x'):
+        o['x'] = {k: ([mark_text(y, d, codal) for y in v] if isinstance(v, list) else mark_text(v, d, codal)) for k, v in o['x'].items()}
 rev_files = sorted(glob.glob(os.path.join(A.data, 'reviewer', '*.html')))
 rev_trp = {f: structure_traps(open(f).read()) for f in rev_files}
 # Tolentino and professor notes laid out for reading (tol.py); the summary sheets keep working from rev_trp

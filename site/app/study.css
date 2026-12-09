@@ -255,3 +255,23 @@ body.nofx .fx{color:inherit;background:none;font-weight:inherit;padding:0}
   #quiz.split .stem{max-width:66ch}
 }
 @media print{#fxBtn,.touchhint{display:none}}
+
+/* ---------- structured explanations (data/quiz_explain) ---------- */
+.xps{display:flex;flex-direction:column;gap:10px}
+.xp{--nc:var(--accent);border-left:3px solid var(--nc);padding:1px 0 1px 12px}
+.xp.xp-r{--nc:var(--good)}
+.xp.xp-a{--nc:var(--accent)}
+.xp.xp-o{--nc:var(--line)}
+.xp-l{display:block;font:700 .66rem/1.3 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--nc);margin-bottom:3px}
+.xp.xp-o .xp-l{color:var(--muted)}
+.xp p{margin:0;max-width:68ch}
+.xp-more{font-size:.86rem;color:var(--muted)}
+.xp-more summary{cursor:pointer;font-size:.8rem;width:max-content}
+.xp-more p{margin:6px 0 0;max-width:68ch}
+.cw{display:block;margin-top:5px;font-size:.84rem;line-height:1.45;font-weight:400;color:var(--muted)}
+.cw.ok{color:var(--good)}
+.cw.no{color:var(--bad)}
+.choice .cw::before,.anslist .cw::before{content:"→ ";opacity:.7}
+.sv{margin:-4px 0 2px;font-size:.86rem;line-height:1.45;font-family:system-ui,-apple-system,"Segoe UI",sans-serif}
+.sv b{font-weight:700}
+.sv.t b{color:var(--good)} .sv.f b{color:var(--bad)}

@@ -576,7 +576,7 @@ function qxPaint(root,names,{nums=true,letters=true}={}){
   nodes.forEach(n=>{const t=n.nodeValue;rx.lastIndex=0;let m,last=0,f=null;
     while((m=rx.exec(t))){
       let cls;
-      if(nums&&m[1]!==undefined)cls="fx fx-num";
+      if(nums&&m[1]!==undefined){if(m.index===0&&/^\d{1,2}\.\s/.test(t))continue;cls="fx fx-num"}
       else{const nm=m[0];if(!cs.test(nm))continue;
         if(nm==="A"){const nx=/^\s*(['’]s\b|[,;)]|\s([a-z]+))/.exec(t.slice(m.index+1,m.index+24));if(!nx||(nx[2]&&!QX_VERBISH.test(nx[2])&&!/(?:ed|s)$/.test(nx[2])))continue}
         cls="fx fx-nm fx-n"+(names.indexOf(nm)%6)}
