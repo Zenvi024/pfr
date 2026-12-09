@@ -1,0 +1,866 @@
+{
+"R-1": {
+"r": "FC Art. 1: marriage is a special contract of permanent union. Its nature, consequences and incidents are fixed by law, except that marriage settlements may fix property relations within the limits of the Code.",
+"s": [
+"This is the first sentence of Art. 1.",
+"Marriage settlements may fix property relations only \"within the limits provided by this Code\", not without limitation."
+]
+},
+"R-2": {
+"r": "FC Art. 1: marriage is a permanent union, and its nature, consequences and incidents cannot be stipulated on. Only property relations may be fixed by marriage settlement.",
+"a": "A clause making the marriage last only five years tries to fix its duration by agreement. It is void.",
+"w": [
+"Spouses may stipulate only on property relations, not on the marriage's duration.",
+"Writing and registration cannot validate a stipulation the law forbids.",
+"Correct: the duration of marriage is fixed by law.",
+"Marriage settlements must be executed before the marriage, not after (Art. 76)."
+]
+},
+"R-3": {
+"r": "Rule 131, Sec. 3(aa): a man and woman living as husband and wife are disputably presumed married. Civil Code Art. 220: every presumption favours the validity of marriage.",
+"s": [
+"The presumption is disputable, not conclusive.",
+"This is the text of Civil Code Art. 220."
+]
+},
+"R-4": {
+"r": "A couple living as husband and wife is disputably presumed married (Rule 131, Sec. 3[aa]). The marriage certificate is the best evidence, but not the only evidence, of marriage.",
+"a": "Thirty years of open cohabitation and the children's birth records raise the presumption. The relatives may still rebut it with contrary evidence.",
+"w": [
+"Other evidence, such as witnesses and birth records, may prove the marriage.",
+"Correct: the presumption applies but is disputable.",
+"The presumption is disputable, not conclusive.",
+"The law does not require the officer's testimony.",
+"Wrong, because choice B is correct."
+]
+},
+"R-5": {
+"r": "FC Art. 2(1) requires that the parties be a male and a female. Sex is determined at birth and cannot be changed in the civil register because of sex reassignment (Silverio v. Republic).",
+"a": "Jose is still legally male, so both parties are male. An essential requisite is missing, and the marriage is void.",
+"w": [
+"Philippine law governs a Filipino's capacity to marry (Art. 15), and the parties here are of the same sex.",
+"An essential requisite, a male and a female, is absent.",
+"Correct: the marriage lacks an essential requisite.",
+"Absence of an essential requisite makes a marriage void, not voidable; this is not fraud under Art. 46."
+]
+},
+"R-6": {
+"r": "FC Arts. 2(2), 3(3) and 6: the parties must personally appear before the solemnising officer and declare, before two witnesses, that they take each other as husband and wife.",
+"a": "The mayor only signed papers elsewhere. There was no ceremony and no declaration before him, so the marriage is void.",
+"w": [
+"A license and a signed certificate cannot replace the ceremony.",
+"The absence of the ceremony itself is not a mere irregularity.",
+"Correct: both the ceremony and consent before the officer are missing.",
+"There was no marriage to annul; the requisites were absent."
+]
+},
+"R-7": {
+"r": "Age is a matter of legal capacity (Arts. 2[1] and 5). \"Legal impediments\" refer only to the incestuous and public-policy marriages of Arts. 37 and 38.",
+"a": "Being 17 is a lack of capacity, not an impediment.",
+"w": [
+"Legal impediments are those under Arts. 37 and 38.",
+"Correct: age is legal capacity.",
+"Age is not an impediment.",
+"Age is an essential requisite (capacity), not a formal one."
+]
+},
+"R-8": {
+"r": "Legitimation is allowed if, at conception, the parents had no impediment to marry, or were disqualified only because they were below 18 (Art. 177, as amended by R.A. 9858).",
+"a": "The distinction matters because a child of underage parents may still be legitimated, while a child of parents under an Art. 37 or 38 impediment may not.",
+"w": [
+"Correct: the distinction matters for legitimation.",
+"Lack of capacity makes the marriage void, not voidable.",
+"Neither can be ratified by cohabitation.",
+"The terms have different consequences."
+]
+},
+"R-9": {
+"r": "FC Art. 5: anyone 18 or older and not under an Art. 37 or 38 impediment may marry. Art. 35(1): a marriage of a party below 18 is void even with parental consent.",
+"s": [
+"This is the text of Art. 5.",
+"Parental consent does not save it; the marriage is void. Consent matters only for parties 18 to below 21 (Art. 14)."
+]
+},
+"R-10": {
+"r": "Under FC Art. 35(1), a marriage of a party below 18 is void even with parental consent. R.A. 11596 also declares child marriages void and punishes those who facilitate or solemnise them.",
+"a": "A was 17, so the marriage is void. The RPC rule that marriage extinguishes criminal liability presupposes a valid marriage, and Tolentino's older view allowing such marriages no longer holds.",
+"w": [
+"The RPC rule assumes a valid marriage; it cannot validate a void one.",
+"Correct: void, and those involved may be punished under R.A. 11596.",
+"Below 18, the marriage is void, not voidable, even with consent.",
+"The marriage is void, not valid.",
+"Wrong, because choice B is correct."
+]
+},
+"R-11": {
+"r": "The Family Code took effect on August 3, 1988. Under Art. 35(1), a marriage of a party below 18 is void even with parental consent.",
+"a": "A and B married on September 2, 1988, under the Family Code, at 17. The marriage is void.",
+"w": [
+"Parental consent does not cure lack of capacity.",
+"Below 18, the marriage is void, not voidable.",
+"Parental advice concerns ages 21 to 25 only.",
+"Correct: void even with parental consent.",
+"Misrepresenting one's age cannot supply capacity."
+]
+},
+"R-12": {
+"r": "FC Art. 3 lists only three formal requisites: the officer's authority, a valid marriage license, and a marriage ceremony.",
+"a": "The marriage certificate is not one of them. It is only the best evidence of the marriage, so the statement is false."
+},
+"R-13": {
+"r": "FC Art. 4 par. 1: the absence of any essential or formal requisite makes the marriage void, except as stated in Art. 35(2).",
+"a": "A marriage by an officer without authority is not void if either party believed in good faith that he had authority. License-exempt marriages also need no license. Because of these exceptions, the statement is false."
+},
+"R-14": {
+"r": "FC Art. 4 par. 1: the absence of a requisite makes the marriage void. Its only exception (Art. 35[2]) concerns a formal requisite.",
+"a": "There is no exception for a missing essential requisite, such as no capacity or no consent at all. The statement is true."
+},
+"R-15": {
+"r": "FC Art. 4 par. 2: a defect in an essential requisite makes the marriage voidable under Art. 45.",
+"a": "The statement confuses this with an irregularity in a formal requisite, which does not affect validity. It is false."
+},
+"R-16": {
+"r": "FC Art. 4 par. 3: an irregularity in the formal requisites does not affect the validity of the marriage, but those responsible are civilly, criminally and administratively liable.",
+"a": "The answer is that it does not affect validity.",
+"w": [
+"Only the absence of a requisite makes a marriage void.",
+"Only a defect in an essential requisite makes it voidable.",
+"Correct: validity is unaffected.",
+"The Code makes those responsible liable; it does not provide for correction."
+]
+},
+"R-17": {
+"r": "FC Art. 4 par. 1 has an exception in Art. 35(2). Art. 34 exempts from the license requirement a couple who lived together as husband and wife for at least five years without legal impediment.",
+"s": [
+"Not absolutely true: a marriage by an unauthorised officer is not void if a party believed in good faith that he had authority.",
+"This is the first sentence of Art. 34."
+]
+},
+"R-18": {
+"r": "Only the absence of a requisite makes a marriage void. Lack of parental consent makes it voidable, and irregularities do not affect validity.",
+"a": "None of the three situations makes the marriage void.",
+"w": [
+"The certificate of legal capacity is needed only for the license; its absence is an irregularity.",
+"Lack of parental consent for a party aged 18 to below 21 makes the marriage voidable, not void.",
+"A judge marrying outside his territory commits only an irregularity (Navarro v. Domagtoy).",
+"Correct: none of them makes the marriage void.",
+"Wrong, because all three are not void."
+]
+},
+"R-19": {
+"r": "A marriage by an officer without authority is void unless either or both parties believed in good faith that he had authority (Art. 35[2]). Defects in the license process or venue are mere irregularities.",
+"a": "Both parties knew the officer had no authority, so the good-faith exception cannot apply. That marriage is void.",
+"w": [
+"Correct: no authority and no good faith.",
+"Issuing the license early is an irregularity.",
+"The wrong venue without a written request is an irregularity.",
+"Missing documents behind the license are an irregularity.",
+"Wrong, because choice A is void."
+]
+},
+"R-20": {
+"r": "A valid license is a formal requisite, and a marriage without it is void (Arts. 3[2], 35[3]). Defects in how the license was issued are mere irregularities.",
+"s": [
+"A license issued after the ceremony cannot validate the marriage retroactively.",
+"The officer has no such duty, and a license from the wrong registrar is only an irregularity. It cannot make the marriage voidable."
+]
+},
+"R-21": {
+"r": "FC Art. 6: no particular form or religious rite is required, but the parties must personally appear before the solemnising officer and declare their consent before two witnesses.",
+"s": [
+"This is the first sentence of Art. 6.",
+"The parties must appear personally, so marriage by proxy is not possible in the Philippines."
+]
+},
+"R-22": {
+"r": "Signing the marriage certificate is not a requisite of marriage. In an articulo mortis marriage, if the dying party cannot sign, a witness writes his name and the officer attests to it (Art. 6 par. 2).",
+"s": [
+"Not signing the certificate does not void the marriage; the certificate is only evidence.",
+"This is Art. 6 par. 2."
+]
+},
+"R-23": {
+"r": "FC Art. 7 authorises judges within their jurisdiction, priests and ministers, ship captains and airplane chiefs, military commanders, and consuls. Mayors were added by the Local Government Code of 1991.",
+"a": "Provincial governors have never been given authority to solemnise marriages.",
+"w": [
+"Correct: governors have no authority.",
+"Authorised under Art. 7(2).",
+"Authorised under Arts. 7(5) and 10.",
+"Authorised under Art. 7(1).",
+"Wrong, because choice A has no authority."
+]
+},
+"R-24": {
+"r": "August 2, 1988 is the day before the Family Code took effect, so the Civil Code applied. It authorised judges, priests and ministers, and mayors. Imams could solemnise under P.D. 1083.",
+"a": "All four had authority on that date.",
+"w": [
+"Authorised under the Civil Code.",
+"Authorised under the Civil Code.",
+"Authorised for Muslim marriages under P.D. 1083.",
+"Mayors were still authorised under the Civil Code on that date.",
+"Correct: all four had authority."
+]
+},
+"R-25": {
+"r": "The Family Code, in force from August 3, 1988, dropped mayors from the list of solemnising officers. Their authority returned only with the Local Government Code of 1991.",
+"a": "On August 2, 1989, a city mayor had no authority.",
+"w": [
+"Authorised under Art. 7(2).",
+"Authorised under Art. 7(1).",
+"Authorised under Art. 7(2).",
+"Correct: mayors had no authority between August 3, 1988 and the LGC of 1991.",
+"Wrong, because choice D had no authority."
+]
+},
+"R-26": {
+"r": "Age is judged at the time of the ceremony. A party aged 18 to below 21 without parental consent makes the marriage voidable (Arts. 14, 45[1]). A marriage by an unauthorised officer is saved by the parties' good faith (Art. 35[2]). Other defects here are mere irregularities.",
+"a": "Alex was 18 at the wedding but had no parental consent, so the marriage is voidable. The mayor lacked authority, but both parties believed in good faith that he had it. The underage witnesses, the Manila license and the unsigned certificate are irregularities.",
+"w": [
+"The parties' good faith saves the marriage from the mayor's lack of authority.",
+"Underage witnesses are only an irregularity.",
+"Correct: the only remaining defect is lack of parental consent.",
+"Lack of parental consent is a defect in an essential requisite, not an irregularity.",
+"A license from the wrong place is only an irregularity."
+]
+},
+"R-27": {
+"r": "Art. 35(2): a marriage by an officer without authority is not void if either or both parties believed in good faith that he had authority.",
+"s": [
+"A mayor marrying outside his territory commits at most an irregularity (by analogy with Navarro v. Domagtoy). Even if it were lack of authority, the good-faith exception could save it.",
+"Not absolutely true because of the good-faith exception in Art. 35(2)."
+]
+},
+"R-28": {
+"r": "A judge who marries a couple outside his territorial jurisdiction commits only an irregularity (Navarro v. Domagtoy). Lack of parental consent has no suspension period; it makes the marriage voidable.",
+"s": [
+"The marriage is valid; only the judge is administratively liable.",
+"The three-month suspension applies to missing parental advice (Art. 15) or counselling (Art. 16), not to missing consent."
+]
+},
+"R-29": {
+"r": "Art. 7(2) requires that at least one party belong to the minister's church. Uribe treats non-compliance as a mere irregularity in the officer's authority.",
+"a": "Following Uribe, the minister is authorised and the marriage is valid; only he is liable. (Some commentators disagree: see the key note.)"
+},
+"R-30": {
+"r": "Art. 7(2): a priest or minister must be authorised by his church, registered with the Civil Registrar General, and act within his church's written authority. At least one party must belong to his church.",
+"s": [
+"This restates the proviso of Art. 7(2).",
+"Registration is with the Civil Registrar General, not the local registrar, and registration alone is not enough."
+]
+},
+"R-31": {
+"r": "Consuls-general, consuls and vice-consuls may marry Filipinos abroad (Arts. 7[5], 10). Ship captains and airplane chiefs (Art. 31) and military commanders (Art. 32) may solemnise articulo mortis marriages.",
+"a": "An ambassador, though head of the mission, is not given this authority.",
+"w": [
+"Authorised: two Filipinos abroad.",
+"Authorised: Art. 31 covers stopovers at ports of call.",
+"Authorised: Art. 32 covers civilians in the zone of military operation.",
+"Correct: ambassadors have no authority to solemnise marriages.",
+"Wrong, because choice D has no authority."
+]
+},
+"R-32": {
+"r": "Art. 7(3) authorises only the \"airplane chief\" to solemnise an articulo mortis marriage on board.",
+"a": "A First Officer is not the airplane chief, so he has no authority. The marriage is void unless a party believed in good faith that he had authority. The statement is false."
+},
+"R-33": {
+"r": "An airplane chief may solemnise only an articulo mortis marriage while the plane is in flight or during stopovers (Arts. 7[3], 31).",
+"a": "In a hotel, he has no authority. The marriage is void unless a party believed in good faith that he had authority, so \"would be valid\" is not absolutely true."
+},
+"R-34": {
+"r": "Consuls may solemnise marriages only between Filipinos abroad (Arts. 7[5], 10). A venue affidavit (Art. 8) cures only an irregularity of place.",
+"a": "The Consul General had no authority in Manila. The marriage is void unless a party believed in good faith that he had authority.",
+"w": [
+"The affidavit cannot supply the officer's missing authority.",
+"A consul's authority is limited to marriages abroad.",
+"Correct: no authority on Philippine soil, subject to the good-faith exception.",
+"Lack of authority is never a ground for annulment."
+]
+},
+"R-35": {
+"r": "A Philippine consul may solemnise only marriages between Filipino citizens abroad (Arts. 7[5], 10).",
+"a": "Topacio is Australian, so the consul had no authority. Australian law defers to the consul's own law, so the place of celebration gives no separate basis for validity. The marriage is void.",
+"w": [
+"Correct: the consul could marry only Filipinos.",
+"Australian law itself defers to Philippine law on the consul's authority.",
+"Lack of authority is not an irregularity and never makes a marriage voidable.",
+"The place of celebration's law makes validity depend on Philippine law."
+]
+},
+"R-36": {
+"r": "Any incumbent member of the judiciary may solemnise marriages within his court's jurisdiction (Art. 7[1]). The venue is neither an essential nor a formal requisite, so a wrong venue is at most an irregularity.",
+"a": "A Supreme Court Justice's jurisdiction covers the whole country. Marrying the couple in a church does not affect validity, so the action fails.",
+"w": [
+"Judges may solemnise marriages too; the venue does not limit who may officiate.",
+"Correct: the Justice had authority, and venue is not a requisite.",
+"A wrong venue is only an irregularity, not a ground for nullity.",
+"Irregularities never make a marriage voidable."
+]
+},
+"R-37": {
+"r": "FC Art. 8: marriages must be solemnised publicly in chambers, in open court, in a church, chapel or temple, or in a consular office. Exceptions: articulo mortis, remote places under Art. 29, or when both parties request another venue in writing.",
+"s": [
+"This is one of the Art. 8 exceptions.",
+"Both parties must make the written request, not just either one."
+]
+},
+"R-38": {
+"r": "Art. 3 lists only three formal requisites. Art. 9: the license is issued by the registrar where either party habitually resides.",
+"s": [
+"The certificate is only evidence of marriage, not a formal requisite.",
+"Either party's residence is enough; it need not be where both reside."
+]
+},
+"R-39": {
+"r": "Art. 10: for Filipinos married abroad by a consul, the consul issues the license and performs the registrar's duties. Art. 9: the license is issued where either party resides.",
+"s": [
+"This restates Art. 10.",
+"A license from the wrong place is only an irregularity, so the marriage remains valid."
+]
+},
+"R-40": {
+"r": "Marriages of exceptional character (Arts. 27–34) need no license. But for Filipinos married abroad by a consul, a license is still required; the consul issues it (Art. 10).",
+"a": "Only the consular marriage requires a license.",
+"w": [
+"Exempt: articulo mortis on board (Arts. 27, 31).",
+"Exempt: articulo mortis in a military zone (Arts. 27, 32).",
+"Correct: the consul issues the license (Art. 10).",
+"Exempt: no means of transportation (Art. 28).",
+"Wrong, because choice C requires a license."
+]
+},
+"R-41": {
+"r": "Marriages of exceptional character (Arts. 27–34) need no license.",
+"a": "All four choices are license-exempt, so none requires a license.",
+"w": [
+"Exempt under Arts. 27 and 31.",
+"Exempt under Arts. 27 and 32.",
+"Exempt under Art. 28.",
+"Exempt under Art. 33.",
+"Correct: none of them requires a license."
+]
+},
+"R-42": {
+"r": "FC Art. 11: each party files a separate sworn application. Applicants, their parents or guardians are not required to show residence certificates.",
+"s": [
+"This is the opening clause of Art. 11.",
+"Art. 11 says they shall not be required to exhibit residence certificates."
+]
+},
+"R-43": {
+"r": "FC Art. 12: substitute proof of age may be used if the birth certificate was requested at least fifteen days before the application. The certificate is not needed if the registrar is convinced of the parties' age by looking at them.",
+"s": [
+"The period is fifteen days, not thirty.",
+"This is the last clause of Art. 12."
+]
+},
+"R-44": {
+"r": "FC Art. 13: a widowed applicant presents the death certificate of the deceased spouse. If it cannot be secured, he executes an affidavit stating this, his civil status, and the name and date of death of the spouse.",
+"a": "A should execute that affidavit.",
+"w": [
+"Correct: this is what Art. 13 requires.",
+"Presumptive death is for an absent spouse whose death is uncertain, not one known to be dead.",
+"A previously married applicant must show how the prior marriage ended.",
+"No waiting period applies.",
+"Wrong, because choice A is correct."
+]
+},
+"R-45": {
+"r": "FC Art. 14: parties aged 18 to below 21 need parental consent. Art. 15: parties aged 21 to 25 need only parental advice.",
+"a": "The statement requires consent from parties aged 21 to 25. They need only ask for advice, so it is false."
+},
+"R-46": {
+"r": "FC Art. 15: parties between 21 and 25 must ask their parents or guardian for advice.",
+"a": "This is the first sentence of Art. 15, so it is true. Without favourable advice, the license is delayed three months."
+},
+"R-47": {
+"r": "FC Art. 14: consent is given in writing before the registrar or by affidavit, by the father, mother, surviving parent or guardian, or those having legal charge, in the order mentioned.",
+"s": [
+"This is the second sentence of Art. 14.",
+"The persons must give consent in the order mentioned, not in any order."
+]
+},
+"R-48": {
+"r": "Art. 14 applies only to parties 18 to below 21 \"not having been emancipated by a previous marriage.\" R.A. 6809 kept parental consent until 21.",
+"s": [
+"A widowed person below 21 was emancipated by the first marriage and needs no new consent.",
+"R.A. 6809 expressly kept the consent requirement until age 21."
+]
+},
+"R-49": {
+"r": "A party aged 18 to below 21 who marries without parental consent makes the marriage voidable (Arts. 14, 45[1]). A license is valid for 120 days (Art. 20).",
+"a": "B, 20 and never married, had no parental consent, so the marriage is voidable. The license issued January 15 had not expired on May 5.",
+"w": [
+"B's consent was defective because parental consent was missing.",
+"Correct: lack of parental consent makes it voidable.",
+"The license was still within its 120 days.",
+"There was more than an irregularity: B lacked parental consent. (This was the samplex key.)"
+]
+},
+"R-50": {
+"r": "A party emancipated by a previous marriage needs no parental consent (Art. 14). Issuing a license without parental advice before the three-month wait is an irregularity (Arts. 15, 16).",
+"a": "B, a widow, needed no consent. A, 22, lacked parental advice, so issuing the license on January 15 was an irregularity. The marriage is valid.",
+"w": [
+"There was an irregularity: the license was issued too early.",
+"B was emancipated by her first marriage and needed no consent.",
+"The license was within its 120 days.",
+"Correct: valid, but the license was irregularly issued."
+]
+},
+"R-51": {
+"r": "Parties 18 to below 21 have capacity but need parental consent (Arts. 5, 14). Without it, the marriage is voidable (Art. 45[1]).",
+"a": "Both parties are 19 and had no parental consent, so the marriage is voidable.",
+"w": [
+"Lack of consent affects validity: it makes the marriage voidable.",
+"Correct: voidable under Art. 45(1).",
+"They have capacity, being 18 or older.",
+"Capacity alone is not enough below 21; consent is also required."
+]
+},
+"R-52": {
+"r": "Uribe's view: the registrar's duty to issue the license is ministerial. Even for a known impediment, he must issue it unless a court orders otherwise (Art. 18).",
+"a": "Lack of parental consent only makes the marriage voidable, so on Uribe's reading the registrar cannot refuse. The statement is false (but see the key note)."
+},
+"R-53": {
+"r": "Parental advice is required only of parties between 21 and 25 (Art. 15). A party between 18 and 21 needs consent instead (Art. 14).",
+"a": "Since advice is not required of an 18-to-21-year-old, its absence causes no irregularity. The statement is true."
+},
+"R-54": {
+"r": "Without parental advice, the license is merely delayed until three months after publication (Art. 15). Issuing it after that is regular.",
+"a": "Lack of advice need not involve any irregularity. The other choices are always irregularities.",
+"w": [
+"Correct: once the three months pass, the license is properly issued.",
+"A license from a place where neither party resides is an irregularity (Art. 9).",
+"A missing certificate of legal capacity is an irregularity (Art. 21).",
+"No publication is an irregularity (Art. 17).",
+"Wrong, because choice A may involve no irregularity."
+]
+},
+"R-55": {
+"r": "For parties aged 21 to 25, lack of parental advice only delays the license for three months (Art. 15). Early issuance is an irregularity that does not affect validity.",
+"a": "The marriage is valid. Lack of advice is not a ground for annulment.",
+"w": [
+"Correct: valid.",
+"Only lack of consent (ages 18 to 21) makes a marriage voidable.",
+"The license is still a valid license.",
+"The license can be issued after the three-month wait."
+]
+},
+"R-56": {
+"r": "A widow below 21 needs no parental consent (Art. 14). Without parental advice, the license may be issued three months after publication (Art. 15), and it is valid for 120 days (Art. 20).",
+"a": "The issuance date is not given. A license issued in mid-April would be regular and still valid on May 31, so the marriage may be valid with no irregularity.",
+"w": [
+"Correct: it may be valid with no irregularity.",
+"Y was emancipated by her prior marriage and needs no consent.",
+"An irregularity cannot be assumed when the issuance date is unknown.",
+"Expiry cannot be assumed either. (This was the quiz key.)",
+"Wrong, because choice A is correct."
+]
+},
+"R-57": {
+"r": "FC Art. 16: where parental consent or advice is needed, the parties attach a certificate of marriage counselling. If only one needs consent or advice, the other must be present at the counselling.",
+"s": [
+"This paraphrases Art. 16 par. 1.",
+"The other party must also attend the counselling."
+]
+},
+"R-58": {
+"r": "Issuing a license before the ten-day posting ends is an irregularity (Art. 17). Under Art. 18, a registrar who knows of an impediment notes it but still issues the license unless a court orders otherwise.",
+"s": [
+"Early issuance is an irregularity that does not void the marriage.",
+"This is the text of Art. 18."
+]
+},
+"R-59": {
+"r": "FC Art. 18: a registrar who knows of an impediment notes it but must still issue the license after publication, unless a court orders otherwise.",
+"a": "The statement says he shall not issue the license, which is the opposite of Art. 18. It is false."
+},
+"R-60": {
+"r": "The certificate of legal capacity is needed only to get the license, so its absence does not affect validity. Art. 18 lets a court stop the license at its own instance or that of any interested party.",
+"s": [
+"Its absence is at most an irregularity.",
+"It leaves out \"or that of any interested party.\""
+]
+},
+"R-61": {
+"r": "FC Art. 19: licenses are free for indigent parties. Art. 24: the registrar prepares the documents and administers oaths without charge.",
+"s": [
+"This is the last sentence of Art. 19.",
+"Art. 24 requires this to be done without any charge, not for a fee."
+]
+},
+"R-62": {
+"r": "FC Art. 20: a license is valid anywhere in the Philippines for 120 days from issue.",
+"a": "A month is thirty days, so four months is 120 days. The statement is true."
+},
+"R-63": {
+"r": "FC Art. 20: a license is valid for 120 days and is automatically cancelled if not used. A marriage without a valid license is void (Art. 35[3]).",
+"a": "The license expired on May 2, 2025. The June 15 marriage had no license, so it is void.",
+"w": [
+"Correct: the license had expired.",
+"The absence of a license is not an irregularity.",
+"The absence of a formal requisite makes a marriage void, not voidable.",
+"The license is valid anywhere, but only within 120 days.",
+"Wrong, because choice A is correct."
+]
+},
+"R-64": {
+"r": "FC Art. 21 par. 2: stateless persons and refugees submit an affidavit showing their capacity, in lieu of the certificate of legal capacity.",
+"a": "They submit an affidavit, not a certificate, so the statement is false."
+},
+"R-65": {
+"r": "The certificate of legal capacity (Art. 21) is needed only to obtain the license. It is neither an essential nor a formal requisite.",
+"a": "Its absence is at most an irregularity, so the statement is true."
+},
+"R-66": {
+"r": "FC Art. 21: foreigners submit a certificate of legal capacity from their diplomatic or consular officials. Stateless persons and refugees submit an affidavit instead.",
+"s": [
+"This is Art. 21 par. 1.",
+"This is Art. 21 par. 2."
+]
+},
+"R-67": {
+"r": "FC Art. 25 requires a registry of license applications in order of receipt. Art. 22 lists what the marriage certificate states.",
+"s": [
+"This is Art. 25.",
+"This is Art. 22(7)."
+]
+},
+"R-68": {
+"r": "The marriage certificate is the best, but not the only, proof of marriage. Its registration is not a requisite of marriage.",
+"s": [
+"Witnesses or the parties may also prove the marriage.",
+"Failing to send the copies within fifteen days (Art. 23) exposes the officer to liability but does not affect validity."
+]
+},
+"R-69": {
+"r": "FC Art. 29: in articulo mortis and remote-place marriages, the solemnising officer executes the affidavit. Art. 30 requires him to send it with a copy of the contract to the registrar within thirty days.",
+"s": [
+"The solemnising officer, not the parties, executes the affidavit.",
+"This is the text of Art. 30."
+]
+},
+"R-70": {
+"r": "Key periods: posting for ten days (Art. 17); copies of the certificate within fifteen days (Art. 23); the Art. 29 affidavit within thirty days (Art. 30); three months from completion of publication for missing counselling (Art. 16).",
+"a": "Only choice C is correctly stated.",
+"w": [
+"Posting is for ten days, not fifteen.",
+"The copies must be sent within fifteen days, not thirty.",
+"Correct: Art. 30 gives thirty days.",
+"The suspension is three months from completion of publication, not ninety days from filing.",
+"Wrong, because choice C is correct."
+]
+},
+"R-71": {
+"r": "FC Art. 26 par. 1: a marriage valid where celebrated is valid here, except those prohibited under Arts. 35(1), (4), (5), (6), 36, 37 and 38.",
+"a": "The statement leaves out these exceptions (such as a party below 18, bigamy, or incest), so it is not absolutely true."
+},
+"R-72": {
+"r": "FC Art. 26 par. 1: a marriage valid where celebrated is valid here, except those under Arts. 35(1), (4), (5), (6), 36, 37 and 38. The form of the ceremony follows the law of the place of celebration.",
+"a": "A proxy marriage concerns form, which is not among the exceptions. If valid in London, it is valid here.",
+"w": [
+"First cousins are within Art. 38(1), an exception.",
+"A party below 18 falls under Art. 35(1), an exception.",
+"Correct: proxy appearance is a matter of form, governed by London law. (Some authors disagree.)",
+"A bigamous marriage not under Art. 41 falls under Art. 35(4), an exception.",
+"Wrong, because choice C may be valid."
+]
+},
+"R-73": {
+"r": "FC Art. 26 par. 1 excepts marriages under Arts. 35(1), (4), (5), (6), 36, 37 and 38 from the rule that a marriage valid where celebrated is valid here.",
+"a": "Every choice falls under one of these exceptions, so the marriage would be void here in each case.",
+"w": [
+"Art. 38(1): collateral relatives up to the fourth civil degree.",
+"Art. 35(1): a party below 18.",
+"Art. 35(4): bigamy not under Art. 41.",
+"Art. 35(5): mistake as to identity.",
+"Correct: each choice is an exception."
+]
+},
+"R-74": {
+"r": "Art. 26 par. 1 excepts only bigamous marriages \"not falling under Article 41.\" A subsequent marriage under Art. 41, after a declaration of presumptive death, is valid.",
+"a": "Choice C says only \"bigamous\", without excluding Art. 41, so the marriage may still be valid.",
+"w": [
+"Always void under Art. 38(1).",
+"Always void under Art. 35(1).",
+"Correct: an Art. 41 subsequent marriage may be valid.",
+"Always void under Art. 35(5).",
+"Wrong, because choice C may be valid."
+]
+},
+"R-75": {
+"r": "Only marriages under Arts. 35(1), (4), (5), (6), 36, 37 and 38 are void here despite being valid where celebrated.",
+"a": "None of the choices falls under those articles.",
+"w": [
+"Lack of parental consent at 18 makes a marriage voidable, not void.",
+"A proxy marriage concerns form, governed by the law of the place of celebration.",
+"Step-siblings are not within the prohibited degrees of Art. 38.",
+"The officer's authority is a matter of form, governed by the law of the place.",
+"Correct: none of these makes the marriage void here."
+]
+},
+"R-76": {
+"r": "Marriages under Art. 38 are among the Art. 26 par. 1 exceptions. Art. 38(8) prohibits marriage between adopted children of the same adopter.",
+"a": "Choice D is void here even if valid in London.",
+"w": [
+"Lack of parental consent makes it voidable only.",
+"A proxy marriage concerns form, governed by London law. (The samplex key chose this.)",
+"Step-siblings are not prohibited under Art. 38.",
+"Correct: Art. 38(8) is an exception under Art. 26.",
+"The officer's authority is governed by the law of the place."
+]
+},
+"R-77": {
+"r": "Uribe's view: a proxy marriage abroad is valid if valid where celebrated (Art. 26 par. 1), even for Filipinos, because personal appearance is a matter of form.",
+"a": "The marriage is valid if New York law allows it, unless it falls under the Art. 26 exceptions.",
+"w": [
+"Correct: lex loci celebrationis governs the form.",
+"A proxy marriage is barred only in the Philippines (Art. 6), not everywhere.",
+"There was no mistake as to identity.",
+"Filipinos also benefit from Art. 26 par. 1."
+]
+},
+"R-78": {
+"r": "A Filipino's capacity to marry is governed by Philippine law even abroad (Civil Code Art. 15). A marriage with a party below 18 is void (Art. 35[1]) and is an exception under Art. 26.",
+"a": "A and B were 17 and 16, so the marriage is void even though Hong Kong allows marriage at 15. B's petition will prosper.",
+"w": [
+"Art. 35(1) is an express exception to Art. 26.",
+"Correct: capacity follows Philippine law, and the marriage is void.",
+"Below 18, the marriage is void, not voidable, and cannot be ratified.",
+"Estoppel cannot validate a void marriage."
+]
+},
+"R-79": {
+"r": "Under Civil Code Art. 15, laws on family rights and status bind Filipinos abroad. Their marriage may be annulled only on a ground recognised by Philippine law.",
+"a": "Sterility is not a ground under Art. 45, and it is different from impotence. The English decree has no effect here, so Gene is still married.",
+"w": [
+"The ground must be one recognised by Philippine law.",
+"Art. 26(2) applies only when one spouse is an alien.",
+"Sterility is not the same as incapacity to consummate.",
+"Correct: sterility is not a ground under Philippine law."
+]
+},
+"R-80": {
+"r": "Republic v. Orbecido III: for Art. 26 par. 2, what matters is the parties' citizenship when the divorce is obtained, not when they married.",
+"a": "The statement restates that holding, so it is true."
+},
+"R-81": {
+"r": "Under Orbecido, citizenship is reckoned when the divorce is obtained. A divorce obtained by a Filipino married to a Filipino is not recognised (Civil Code Art. 15).",
+"a": "A was still a Filipino in 1998 when he got the divorce. It did not capacitate B, so her 2003 marriage to D is bigamous and void.",
+"w": [
+"A divorce obtained by a Filipino against a Filipino has no effect here.",
+"Right result, wrong reason: citizenship at the time of marriage is not the test.",
+"The test is citizenship at the time of the divorce, not of B's remarriage.",
+"Correct: A was still Filipino when he obtained the divorce."
+]
+},
+"R-82": {
+"r": "Under Orbecido, citizenship is reckoned when the divorce is obtained. A divorce between two Filipinos is not recognised (Civil Code Art. 15).",
+"a": "A obtained the divorce in 2009 while still a Filipino, so B's 2013 marriage to D is bigamous and void. None of the choices gives that reason.",
+"w": [
+"A divorce obtained by a Filipino against a Filipino has no effect here.",
+"Right result, wrong reason: the test is not citizenship at the time of marriage.",
+"The test is citizenship at the time of the divorce.",
+"Manalo covers a divorce obtained by the Filipino against an alien spouse, not one between two Filipinos.",
+"Correct: the marriage is void, but none of the choices gives the right reason."
+]
+},
+"R-83": {
+"r": "Under Orbecido, Art. 26 par. 2 applies when one spouse is already an alien when the divorce is obtained.",
+"a": "A became American in 1998 and got the divorce in 2001, so B gained capacity to remarry. Her marriage to D is valid, subject to judicial recognition of the divorce.",
+"w": [
+"Citizenship at the time of marriage is not the test.",
+"The relevant time is when the divorce was obtained, not B's remarriage.",
+"Misstates the facts: A was already American in 2001.",
+"Correct: the alien spouse's divorce capacitated B."
+]
+},
+"R-84": {
+"r": "A marriage valid where celebrated is valid here (Art. 26 par. 1). A divorce validly obtained abroad by the alien spouse capacitates the Filipino spouse to remarry (Art. 26 par. 2).",
+"a": "The Tokyo marriage was valid. Johnson, an American, validly divorced Maris, so the marriage no longer exists, subject to judicial recognition.",
+"w": [
+"A marriage abroad is valid if valid where celebrated.",
+"Correct: valid when celebrated, dissolved by Johnson's divorce.",
+"Art. 26 par. 2 recognises a divorce obtained by the alien spouse.",
+"Johnson's divorce already dissolved it."
+]
+},
+"R-85": {
+"r": "Under Orbecido, citizenship is reckoned at the time of divorce. Under Manalo, it does not matter that the Filipino spouse obtained the divorce, as long as it is valid and capacitates the alien spouse.",
+"a": "Pedro was already American when Maris obtained the Maryland divorce. Maris could remarry, so her marriage to Vincent is valid, subject to judicial recognition of the divorce.",
+"w": [
+"Outdated: this was the pre-Orbecido, pre-Manalo answer.",
+"Correct: Pedro was an alien at the time of the divorce.",
+"There is no ground for voidability.",
+"Johnson's divorce validly freed Maris to marry Pedro."
+]
+},
+"R-86": {
+"r": "Under Orbecido, Art. 26 par. 2 applies even if both spouses were Filipinos when they married, as long as one was an alien when the divorce was obtained.",
+"a": "Flor was already Canadian when she divorced Virgilio, so Virgilio may remarry once the divorce is judicially recognised.",
+"w": [
+"Citizenship at the time of marriage is not the test (the bar key chose this).",
+"Correct: Flor was an alien when she obtained the divorce.",
+"Art. 26 par. 2 expressly recognises such divorces.",
+"Presumptive death applies only to an absent spouse."
+]
+},
+"R-87": {
+"r": "Under Orbecido, a divorce obtained by a spouse who was already an alien capacitates the Filipino spouse. The divorce must first be judicially recognised (Corpuz v. Sto. Tomas; Garcia v. Recio).",
+"a": "Wilma was already a foreigner when she divorced Harry. Harry may remarry after the divorce is recognised in a Philippine court.",
+"w": [
+"Citizenship at the time of marriage is not the test.",
+"Wilma's remarriage alone does not free Harry; the divorce must be judicially recognised.",
+"Correct: after judicial recognition of the divorce.",
+"Psychological incapacity is unrelated."
+]
+},
+"R-88": {
+"r": "A divorce obtained while both spouses are Filipinos has no effect in the Philippines (Civil Code Art. 15; Tenchavez v. Escaño).",
+"a": "Sonny and Lulu were both Filipinos in 1987, so the divorce had no effect and their marriage subsisted.",
+"w": [
+"Validity in Canada does not bind Filipinos under Art. 15.",
+"Art. 26(2) needs one spouse to be an alien at the time of the divorce.",
+"Correct: the divorce had no effect.",
+"A foreign divorce cannot change a marriage's status in this way."
+]
+},
+"R-89": {
+"r": "A divorce validly obtained abroad by the alien spouse capacitates the Filipino spouse to remarry (Art. 26 par. 2). A marriage abroad valid where celebrated is valid here (Art. 26 par. 1).",
+"a": "Shelley, an American, divorced Marvin, so Marvin could remarry. His Hong Kong marriage to Manel is valid.",
+"w": [
+"Art. 26(2) recognises the alien spouse's divorce.",
+"Correct: Shelley's divorce capacitated Marvin.",
+"The reason for marrying abroad has no legal effect.",
+"Capacity still matters; Marvin had it because of the divorce."
+]
+},
+"R-90": {
+"r": "Republic v. Manalo: Art. 26 par. 2 requires only a divorce validly obtained abroad that capacitates the alien spouse. It does not matter who filed it.",
+"a": "Eka may have the divorce recognised even though she alone filed it. The RTC is wrong.",
+"w": [
+"Manalo rejected this reading.",
+"Art. 15 does not bar recognition in a mixed marriage (Manalo).",
+"Correct: it applies regardless of who initiated the divorce.",
+"Judicial recognition is always required."
+]
+},
+"R-91": {
+"r": "Under Art. 26 par. 2 and Republic v. Manalo, a foreign divorce in a mixed marriage may be recognised whether the alien or the Filipino spouse obtained it.",
+"a": "Recognition does not depend on which spouse obtained the decree, so the statement is false."
+},
+"R-92": {
+"r": "Art. 26 par. 2 gives the Filipino spouse capacity to remarry after a valid foreign divorce. Manalo extended this to divorces obtained by the Filipino spouse.",
+"s": [
+"This is the text of Art. 26 par. 2.",
+"Outdated: under Manalo, the Filipino spouse's divorce may be recognised if it capacitates the alien spouse to remarry."
+]
+},
+"R-93": {
+"r": "Garcia v. Recio: the Filipino spouse must prove both the divorce and that it is valid under the alien's national law and capacitates the alien to remarry.",
+"a": "Proving only that a divorce was obtained is not enough, so the statement is false."
+},
+"R-94": {
+"r": "A foreign divorce has no effect in the Philippines until judicially recognised. The decree and the foreign law must be proven (Corpuz v. Sto. Tomas).",
+"a": "Ted must file a petition for judicial recognition before remarrying here.",
+"w": [
+"The Philippine record of his first marriage still needs recognition of the divorce.",
+"Correct: judicial recognition is required.",
+"The registrar cannot annotate it without a court order.",
+"A divorce obtained by a former Filipino who was already an alien is recognisable."
+]
+},
+"R-95": {
+"r": "FC Art. 28: no license is needed if either party's residence has no means of transportation to the registrar. Art. 27: an articulo mortis marriage stays valid even if the ailing party survives.",
+"s": [
+"The 15-km rule for the female's residence was in the Civil Code; the Family Code dropped it.",
+"This is the text of Art. 27."
+]
+},
+"R-96": {
+"r": "No license is needed for couples who cohabited as husband and wife for five years without impediment (Art. 34) or for articulo mortis marriages (Art. 27). A priest's authority is not territorial.",
+"a": "X and Y lived together for more than five years (January 1, 2006 to March 1, 2011), so the marriage is valid without a license.",
+"w": [
+"A priest's authority is not limited to his parish.",
+"They were exempt from the license requirement.",
+"Surviving does not invalidate an articulo mortis marriage.",
+"Wrong reason: survival is not what makes it valid.",
+"Correct: more than five years of cohabitation exempted them."
+]
+},
+"R-97": {
+"r": "FC Art. 27: an articulo mortis marriage needs no license and remains valid even if the ailing party survives. Art. 34 needs five full years of cohabitation.",
+"a": "April 1, 2006 to March 1, 2011 is less than five years, so Art. 34 does not apply. The marriage is valid as an articulo mortis marriage, but no choice gives that reason.",
+"w": [
+"Wrong reason: it is valid because X was at the point of death, not because he survived.",
+"Less than five years of cohabitation.",
+"A priest's authority is not territorial.",
+"The articulo mortis exemption applies.",
+"Correct: valid, but for a reason none of the choices gives."
+]
+},
+"R-98": {
+"r": "Lack of parental consent makes a marriage voidable. Articulo mortis marriages on board are license-exempt (Arts. 27, 31). Failure to file the affidavit is an irregularity.",
+"a": "None of the parents' contentions makes the marriage void. (Contention C is debatable; see the key note.)",
+"w": [
+"Lack of consent at 18 makes it voidable, not void.",
+"The articulo mortis marriage needed no license.",
+"The bar answer treats the assistant pilot as authorised in these circumstances; the parties' good faith would also save it.",
+"Correct: none of the contentions voids the marriage."
+]
+},
+"R-99": {
+"r": "FC Art. 31: a ship captain or airplane pilot may solemnise articulo mortis marriages at sea, in flight, or during stopovers. Art. 32: a military commander may do so for persons in the zone of military operation, whether soldiers or civilians.",
+"s": [
+"This is the text of Art. 31.",
+"Art. 32 also covers civilians in the zone of military operation."
+]
+},
+"R-100": {
+"r": "Art. 33 exempts marriages among Muslims or ethnic cultural communities from the license requirement if solemnised by their customs. It does not dispense with the essential requisites.",
+"s": [
+"R.A. 11596 now declares child marriages void, including in ethnic and Muslim communities.",
+"This is the text of Art. 33."
+]
+},
+"R-101": {
+"r": "FC Art. 34: no license is needed for a man and a woman who have lived together as husband and wife for at least five years without any legal impediment.",
+"a": "This is the first sentence of Art. 34, so it is true."
+},
+"R-102": {
+"r": "Under the Civil Code (Art. 76) and Niñal v. Bayadog, the five years of cohabitation immediately before the marriage must be free of legal impediment.",
+"a": "With six years of cohabitation, an impediment in the first year may leave the last five years free of it. So the marriage may be valid. The statement is true."
+},
+"R-103": {
+"r": "Uribe reads Art. 34 (and Manzano v. Sanchez) as requiring five years of cohabitation and no legal impediment at the time of the marriage.",
+"a": "B was already dead when A and C married, so there was no impediment then. On Uribe's view, the marriage is valid. (Stricter cases say otherwise; see the key note.)",
+"w": [
+"Correct on Uribe's view: no impediment at the time of the marriage.",
+"This is the stricter view (Niñal; Republic v. Dayot), which Uribe does not follow.",
+"A false affidavit is not a ground for annulment.",
+"The affidavit is not merely an irregularity; the validity turns on the Art. 34 exemption.",
+"Wrong, because choice A is Uribe's answer."
+]
+},
+"R-104": {
+"r": "FC Art. 34 requires at least five years of continuous, exclusive cohabitation as husband and wife, immediately before the marriage and free of any legal impediment (Niñal v. Bayadog).",
+"a": "Faye was 16 when they began living together, then married Brad, and Roderick only visited her. That is neither cohabitation as husband and wife nor free of impediment. With no license, the marriage is void.",
+"w": [
+"They did not have five years of cohabitation free of impediment.",
+"A license is a formal requisite, and its absence voids the marriage.",
+"Correct: no license and no valid exemption.",
+"Faye's age when cohabitation began does not make the later marriage voidable."
+]
+},
+"R-105": {
+"r": "A license from the wrong registrar (Art. 9) and a judge marrying outside his jurisdiction (Navarro v. Domagtoy) are irregularities. Irregularities do not affect validity (Art. 4 par. 3).",
+"a": "The marriage is valid despite these two irregularities.",
+"w": [
+"There are irregularities here.",
+"Irregularities never make a marriage voidable.",
+"Solemnising outside the judge's jurisdiction is only an irregularity.",
+"A license from the wrong city is only an irregularity.",
+"Correct: valid, despite the irregularities."
+]
+}
+}
