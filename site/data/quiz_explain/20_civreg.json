@@ -1,0 +1,106 @@
+{
+"CR-1": {
+"r": "RA 9048 as amended by RA 10172 allows administrative correction of clerical errors, first names, and day, month or sex in patent errors.",
+"a": "Not every change needs a court. False."
+},
+"CR-2": {
+"r": "NCC Art. 410: civil register entries are prima facie evidence.",
+"a": "Not conclusive. False."
+},
+"CR-3": {
+"r": "NCC Art. 411: the registrar may prove he took every reasonable precaution.",
+"a": "There is an exception. False."
+},
+"CR-4": {
+"r": "Rule 108, Sec. 4: publication once a week for three consecutive weeks.",
+"a": "True."
+},
+"CR-5": {
+"r": "RA 10172 allows only the day and month of birth; no change of age.",
+"a": "False."
+},
+"CR-6": {
+"r": "NCC Art. 408(14), (15).",
+"a": "True, though voluntary emancipation is now obsolete."
+},
+"CR-7": {
+"r": "Republic v. Valencia: substantial errors may be corrected under Rule 108 in an adversarial proceeding.",
+"a": "Yes, if adversarial.",
+"w": [
+"Correct.",
+"Rule 108 covers substantial errors if adversarial.",
+"Courts handle substantial errors.",
+"A summary hearing is not enough."
+]
+},
+"CR-8": {
+"r": "Labayo-Rowe v. Republic: changing marital status affects legitimacy and needs an adversarial proceeding with all affected parties.",
+"a": "Denied as to the marital status.",
+"w": [
+"Correct.",
+"Not clerical.",
+"She did not implead the affected parties.",
+"Not the reason."
+]
+},
+"CR-9": {
+"r": "RA 9048 Sec. 4: ridiculous or hard names, habitual use, or avoiding confusion.",
+"a": "Copying a celebrity is not a ground.",
+"w": [
+"A ground.",
+"A ground.",
+"Correct.",
+"A ground."
+]
+},
+"CR-10": {
+"r": "RA 10172: sex may be corrected administratively only for a patent clerical error (Cagandahan; Silverio).",
+"a": "Choice C.",
+"w": [
+"Denied in Silverio.",
+"Not any change.",
+"Correct.",
+"Needs Rule 108 (Cagandahan)."
+]
+},
+"CR-11": {
+"r": "Braza v. City Civil Registrar: validity of a marriage and legitimation cannot be attacked collaterally in Rule 108.",
+"a": "Dismissed.",
+"w": [
+"Correct.",
+"Not an administrative matter.",
+"Lack of opposition does not cure it.",
+"It must be raised directly."
+]
+},
+"CR-12": {
+"r": "Bartolome v. Republic: first-name changes and clerical surname errors go first to the civil registrar under RA 9048.",
+"a": "File administratively first.",
+"w": [
+"Courts come after denial.",
+"Correct.",
+"Not the first step.",
+"The local registrar may act."
+]
+},
+"CR-13": {
+"r": "Republic v. Magpayo: a change of status needs Rule 108 where the registry is, impleading the registrar and affected persons.",
+"a": "Void.",
+"w": [
+"Not the reason.",
+"Rule 103 cannot change status.",
+"Consent does not cure it.",
+"Correct."
+]
+},
+"CR-14": {
+"r": "Republic v. Olaybar: there was no marriage to declare void; Rule 108 cancels the false entries.",
+"a": "Rule 108.",
+"w": [
+"There was no marriage.",
+"Not a clerical error.",
+"There was no marriage to nullify.",
+"Correct."
+]
+}
+}

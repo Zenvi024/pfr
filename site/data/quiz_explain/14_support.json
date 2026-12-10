@@ -1,0 +1,184 @@
+{
+"SU-1": {
+"r": "FC Art. 203: payment within the first five days of each month.",
+"a": "Fifteen days is wrong. False."
+},
+"SU-2": {
+"r": "FC Art. 203, third paragraph.",
+"a": "Verbatim. True."
+},
+"SU-3": {
+"r": "FC Art. 204: the obligor may pay the allowance or receive the recipient in the family dwelling, absent a moral or legal obstacle.",
+"a": "Paying is only one option. False."
+},
+"SU-4": {
+"r": "FC Art. 204: receiving the recipient is an option, unavailable if there is a moral or legal obstacle.",
+"a": "It is not the only way. False."
+},
+"SU-5": {
+"r": "FC Art. 196: such siblings support each other, except when an adult claimant's need is due to their own fault or negligence.",
+"a": "The exception is missing. False."
+},
+"SU-6": {
+"r": "FC Art. 206: a stranger may recover support given without the obligor's knowledge, unless given without intent to be reimbursed.",
+"a": "The exception is missing. False."
+},
+"SU-7": {
+"r": "FC Art. 200, first paragraph.",
+"a": "Verbatim. True."
+},
+"SU-8": {
+"r": "FC Art. 200: the obligation is divided in proportion to each obligor's resources.",
+"a": "In proportion to resources.",
+"w": [
+"Not equally.",
+"Correct: Art. 200.",
+"Birth order is irrelevant.",
+"All obligors share.",
+"Wrong, because choice B is correct."
+]
+},
+"SU-9": {
+"r": "FC Art. 199: spouse, nearest descendants, ascendants, then siblings; nephews are not obliged (Art. 195).",
+"a": "With the spouse dead, the grandchild Rupert comes first.",
+"w": [
+"Ascendants come after descendants.",
+"Correct: nearest descendant.",
+"Siblings come after ascendants.",
+"Nephews are not obliged."
+]
+},
+"SU-10": {
+"r": "FC Art. 198: mutual support ceases after final judgment of legal separation, annulment or nullity; death also ends it.",
+"a": "Mutual support ceases in all four cases.",
+"w": [
+"Ends with death.",
+"Ends with nullity.",
+"Ends with annulment.",
+"Mutual support ends; only a discretionary order may remain.",
+"Correct: no exception."
+]
+},
+"SU-11": {
+"r": "FC Art. 199: after the parents, the nearest ascendants, then siblings; uncles and cousins are not obliged (Lim v. Lim).",
+"a": "The grandfather comes first.",
+"w": [
+"Correct: nearest ascendant.",
+"Siblings come after ascendants.",
+"Uncles are not obliged.",
+"Cousins are not obliged."
+]
+},
+"SU-12": {
+"r": "A wife who leaves without just cause forfeits support (Lerma; Goitia; Arts. 100(1), 127(1)).",
+"a": "She is not entitled.",
+"w": [
+"Submissiveness is not the legal reason.",
+"Leaving without cause forfeits support.",
+"Correct: per the UPLC answer.",
+"Support is conditioned on cause."
+]
+},
+"SU-13": {
+"r": "FC Arts. 195(4) and 196: illegitimate children owe their parent support; a stepchild and an informally adopted child do not.",
+"a": "Only Amy, Jon and Ryan.",
+"w": [
+"Jane and Sandy owe nothing.",
+"He has no legitimate children.",
+"Correct.",
+"Sandy was never legally adopted."
+]
+},
+"SU-14": {
+"r": "FC Art. 194: education support may extend beyond the age of majority.",
+"a": "\"Only until majority\" is wrong. False."
+},
+"SU-15": {
+"r": "FC Art. 198: support during the proceedings comes from the ACP or CPG.",
+"a": "Not from separate property. False."
+},
+"SU-16": {
+"r": "FC Art. 200, last paragraph: the child under parental authority is preferred.",
+"a": "The child, not the spouse. False."
+},
+"SU-17": {
+"r": "FC Art. 203: support is demandable from need but paid only from judicial or extrajudicial demand.",
+"a": "False."
+},
+"SU-18": {
+"r": "FC Art. 205; Art. 208 allows levy on the excess of contractual or testamentary support.",
+"a": "Verbatim. True."
+},
+"SU-19": {
+"r": "FC Art. 195 excludes relatives by affinity (Pelayo v. Lauron).",
+"a": "A man and his mother-in-law owe no support.",
+"w": [
+"Obliged under Art. 195.",
+"Obliged under Art. 195.",
+"Obliged under Art. 195.",
+"Correct: affinity is excluded."
+]
+},
+"SU-20": {
+"r": "Canonizado: changed circumstances suspend demandability but not the right; a judgment for support is never final.",
+"a": "Choice A states Canonizado.",
+"w": [
+"Correct: Canonizado.",
+"Support judgments are never final.",
+"Past payments are not recoverable.",
+"The right is not extinguished."
+]
+},
+"SU-21": {
+"r": "Reyes v. Ines-Luciano: adultery must be shown by competent evidence, not mere allegation, to defeat support pendente lite.",
+"a": "Grant support.",
+"w": [
+"There is no half rule.",
+"Correct: allegation is not proof.",
+"Denial needs prima facie proof.",
+"No suspension is needed."
+]
+},
+"SU-22": {
+"r": "FC Arts. 197, 94(9) and 122: the parent-spouse's separate property; if none, the regime advances it, deducted at liquidation.",
+"a": "Choice D states the rule.",
+"w": [
+"It is an advance, not a charge.",
+"The family home is not the source.",
+"The other spouse's property is not liable.",
+"Correct."
+]
+},
+"SU-23": {
+"r": "FC Art. 207: a third person may give support when the obligor unjustly refuses, with right to reimbursement.",
+"a": "The neighbor may recover.",
+"w": [
+"Correct: Art. 207.",
+"No consent is needed.",
+"Any third person may recover.",
+"Art. 207 applies even with the father's knowledge."
+]
+},
+"SU-24": {
+"r": "FC Art. 199: spouse, nearest descendants, ascendants, siblings; affinity is excluded (Art. 195).",
+"a": "Melitona's nearest descendants are her children, Natividad and Generoso; only Generoso is listed.",
+"w": [
+"Melitona cannot support herself.",
+"A great-grandchild is more remote.",
+"Correct: her son.",
+"A grandchild is more remote.",
+"Mariano is dead and only a son-in-law."
+]
+},
+"SU-25": {
+"r": "FC Arts. 195–196 list spouses, ascendants and descendants, and siblings; uncles and nephews are not included.",
+"a": "Uncle and nephew are not obliged.",
+"w": [
+"Obliged.",
+"Obliged.",
+"Obliged.",
+"Obliged under Art. 196.",
+"Correct: not in Art. 195."
+]
+}
+}

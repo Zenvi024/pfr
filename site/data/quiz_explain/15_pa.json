@@ -1,0 +1,194 @@
+{
+"PA-1": {
+"r": "FC Arts. 214 and 216 govern substitute parental authority; special parental authority belongs to schools and child-care institutions (Art. 218).",
+"a": "The grandparent exercises substitute, not special, authority. False."
+},
+"PA-2": {
+"r": "FC Art. 214: the surviving grandparent, or if several survive, the one the court designates.",
+"a": "One grandparent, not grandparents jointly. False."
+},
+"PA-3": {
+"r": "FC Art. 211: joint parental authority, but the father's decision prevails absent a contrary judicial order.",
+"a": "The court does not decide first. False."
+},
+"PA-4": {
+"r": "FC Art. 212: remarriage does not affect parental authority unless the court appoints another guardian.",
+"a": "False."
+},
+"PA-5": {
+"r": "FC Art. 213, second paragraph (Perez v. CA).",
+"a": "Verbatim. True."
+},
+"PA-6": {
+"r": "FC Art. 210: parental authority cannot be renounced or transferred except as authorized by law.",
+"a": "A public instrument is not enough. False."
+},
+"PA-7": {
+"r": "FC Art. 216: the surviving grandparent first, then the oldest sibling over 21.",
+"a": "Wrong order and wrong age. False."
+},
+"PA-8": {
+"r": "FC Art. 219: the school, administrators and teachers are principally and solidarily liable; parents are subsidiarily liable.",
+"a": "The school is principally, not subsidiarily, liable. False."
+},
+"PA-9": {
+"r": "FC Art. 233: in no case may they inflict corporal punishment.",
+"a": "False."
+},
+"PA-10": {
+"r": "FC Art. 215: except when the testimony is indispensable in a crime against the descendant or by one parent against the other.",
+"a": "There are exceptions. False."
+},
+"PA-11": {
+"r": "FC Art. 225, second paragraph.",
+"a": "Correct. True."
+},
+"PA-12": {
+"r": "FC Art. 230: authority is automatically reinstated upon service of the penalty, pardon or amnesty.",
+"a": "No judgment is needed. False."
+},
+"PA-13": {
+"r": "FC Art. 232: sexual abuse permanently deprives the offender of parental authority.",
+"a": "Correct. True."
+},
+"PA-14": {
+"r": "Substitute authority displaces the parents'; special authority concurs and lasts while the child is in the school's custody.",
+"a": "Choice C states the distinction.",
+"w": [
+"Special authority does not displace.",
+"Schools are not relatives.",
+"Correct.",
+"Special authority concurs; it does not displace."
+]
+},
+"PA-15": {
+"r": "FC Arts. 218–219: the school and teachers are principally and solidarily liable; the parents, subsidiarily.",
+"a": "The negligent teacher and school authorities answer first.",
+"w": [
+"Age does not remove the others' liability.",
+"Correct: Arts. 218–219.",
+"School authorities are also liable.",
+"The parents are only subsidiarily liable."
+]
+},
+"PA-16": {
+"r": "FC Arts. 218–219 cover authorized activities inside or outside the premises.",
+"a": "The school is liable; the parents subsidiarily.",
+"w": [
+"Correct.",
+"The school is also liable.",
+"Others are liable too.",
+"The field trip was authorized."
+]
+},
+"PA-17": {
+"r": "FC Art. 176: the mother has sole parental authority over an illegitimate child; Art. 213: a child under seven stays with the mother absent compelling reasons (Perez v. CA).",
+"a": "Anita keeps custody.",
+"w": [
+"The mother has sole authority.",
+"Her work alone is not a compelling reason.",
+"Correct.",
+"The mother is fit."
+]
+},
+"PA-18": {
+"r": "FC Art. 176 (Briones v. Miguel; David v. CA): the mother has parental authority; recognition gives the father support and visitation claims.",
+"a": "The mother keeps custody unless unfit.",
+"w": [
+"Wealth is not the test.",
+"Recognition does not give custody.",
+"There is no joint authority.",
+"Correct."
+]
+},
+"PA-19": {
+"r": "Salvosa: a student is in the school's custody while in attendance, including recess.",
+"a": "Choice D states Salvosa.",
+"w": [
+"Too narrow.",
+"Enrollment alone is not custody.",
+"Too narrow.",
+"Correct."
+]
+},
+"PA-20": {
+"r": "Amadora: a student on campus for a legitimate school purpose is in the school's custody; the negligent teacher-in-charge answers under NCC Art. 2180.",
+"a": "The teacher-in-charge, if negligent.",
+"w": [
+"Custody continued after classes.",
+"The school itself is not liable under Art. 2180.",
+"Correct: Amadora.",
+"They exercised only general authority."
+]
+},
+"PA-21": {
+"r": "St. Mary's Academy v. Carpitanos: the school's negligence must be the proximate cause.",
+"a": "The detached steering guide, not the school, caused the accident.",
+"w": [
+"No liability without proximate cause.",
+"The drive was an authorized activity.",
+"Correct.",
+"Liability is not automatic."
+]
+},
+"PA-22": {
+"r": "Lindain: a parent as legal administrator may only possess and manage; disposition needs court approval.",
+"a": "The sale is void as to the children.",
+"w": [
+"Correct: Lindain.",
+"A fair price does not cure lack of authority.",
+"It is void, not voidable.",
+"Natural guardians cannot sell without approval."
+]
+},
+"PA-23": {
+"r": "FC Art. 228: death of the parents or child and emancipation terminate permanently; Art. 229 grounds may be revived.",
+"a": "Emancipation terminates permanently.",
+"w": [
+"Correct: Art. 228.",
+"Revivable under Art. 229.",
+"Revivable under Art. 229.",
+"Revivable under Art. 229."
+]
+},
+"PA-24": {
+"r": "FC Art. 231: harshness or cruelty, corrupting orders, compelling to beg, acts of lasciviousness (Salvaña v. Gaela).",
+"a": "Refusing consent to marry is not a ground.",
+"w": [
+"A ground.",
+"A ground.",
+"Correct.",
+"A ground."
+]
+},
+"PA-25": {
+"r": "The child's welfare is paramount (Luna v. IAC; Medina v. Makabali).",
+"a": "Choice D states the rule.",
+"w": [
+"Not always.",
+"The child's wishes are considered.",
+"Execution may be stayed.",
+"Correct."
+]
+},
+"PA-26": {
+"r": "FC Art. 236 preserves NCC Art. 2180 liability of parents for children below 21 living with them.",
+"a": "Julio's parents are liable.",
+"w": [
+"Their liability is not merely subsidiary.",
+"Correct.",
+"Art. 236 keeps the liability despite emancipation.",
+"Both parents are liable."
+]
+},
+"PA-27": {
+"r": "FC Art. 230: conviction of a crime carrying civil interdiction suspends parental authority.",
+"a": "Suspended.",
+"w": [
+"Suspended, not terminated.",
+"Correct.",
+"It is reinstated only after service, pardon or amnesty.",
+"Not a recognized effect."
+]
+}
+}

@@ -1,0 +1,108 @@
+{
+"AB-1": {
+"r": "NCC Art. 390: for succession, ten years of absence, or five if the absentee disappeared after age 75.",
+"a": "X was 76, so five years.",
+"w": [
+"Too short.",
+"Correct: over 75.",
+"Seven years is for other purposes.",
+"Ten years applies at 75 or below.",
+"Not a statutory period."
+]
+},
+"AB-2": {
+"r": "NCC Art. 391(3): a person in danger of death unheard of for four years is presumed dead for all purposes, including succession; age is irrelevant.",
+"a": "Four years from disappearance.",
+"w": [
+"Too short.",
+"Art. 390's over-75 rule does not apply.",
+"Seven years is the ordinary rule.",
+"Ten years is the ordinary succession rule.",
+"Two years is the FC Art. 41 remarriage period.",
+"Correct: Art. 391."
+]
+},
+"AB-3": {
+"r": "NCC Art. 390: ten years for succession if the absentee was 75 or below.",
+"a": "X was 69, so ten years.",
+"w": [
+"Too short.",
+"Five years is for those over 75.",
+"Seven years is for other purposes.",
+"Correct.",
+"Not a statutory period."
+]
+},
+"AB-4": {
+"r": "NCC Arts. 390–391: five years suffice if over 75, and four years if in danger of death.",
+"a": "The exceptions make the statement not absolutely true. False."
+},
+"AB-5": {
+"r": "NCC Art. 384.",
+"a": "Verbatim. True."
+},
+"AB-6": {
+"r": "NCC Art. 386: the declaration takes effect six months after its publication.",
+"a": "False."
+},
+"AB-7": {
+"r": "NCC Art. 385 lists the spouse, testamentary heirs, intestate relatives and those with rights subordinated to death; a friend may ask only for a provisional representative (Art. 381).",
+"a": "Friends are not listed. False."
+},
+"AB-8": {
+"r": "NCC Art. 390: seven years for all purposes except succession.",
+"a": "False."
+},
+"AB-9": {
+"r": "NCC Art. 391: for all purposes, including the division of the estate.",
+"a": "False."
+},
+"AB-10": {
+"r": "NCC Art. 392: the absentee recovers his property as found, but not its fruits or rents.",
+"a": "False."
+},
+"AB-11": {
+"r": "NCC Art. 388: the wife-administrator cannot alienate or encumber without judicial authority.",
+"a": "False."
+},
+"AB-12": {
+"r": "FC Art. 41: four consecutive years and a well-founded belief of death, or two years in danger of death, plus a summary declaration.",
+"a": "Four consecutive years.",
+"w": [
+"Correct.",
+"Seven years is the NCC rule.",
+"Two years applies in danger of death.",
+"Not the rule."
+]
+},
+"AB-13": {
+"r": "A declaration of absence is needed when the absentee has property to administer, and may be joined with the administration petition (Reyes v. Alejandro; Peyer v. Martinez).",
+"a": "Choice C states the rule.",
+"w": [
+"Others may petition.",
+"It may be combined in one case.",
+"Correct.",
+"Its purpose is to protect property."
+]
+},
+"AB-14": {
+"r": "Eastern Shipping Lines v. Lucero: where facts give moral certainty of death, the presumption yields to evidence.",
+"a": "The wife gets death benefits instead of allotments.",
+"w": [
+"No waiting period applies.",
+"The presumption yields to evidence.",
+"Correct.",
+"No declaration is needed."
+]
+},
+"AB-15": {
+"r": "NCC Art. 393: one claiming a right through an absentee must prove he was alive when the right accrued.",
+"a": "They must prove X was alive in 1942.",
+"w": [
+"Time alone does not prove it.",
+"The presumption does not help acquire rights.",
+"His later death is irrelevant.",
+"Correct."
+]
+}
+}

@@ -1,0 +1,104 @@
+{
+"NM-1": {
+"r": "NCC Art. 370: a married woman may use her husband's surname in one of three ways (Remo v. Sec. of Foreign Affairs).",
+"a": "\"Shall\" is wrong. False."
+},
+"NM-2": {
+"r": "NCC Art. 371: the guilty wife shall resume her maiden name; the innocent wife may choose.",
+"a": "False."
+},
+"NM-3": {
+"r": "NCC Art. 372: after legal separation, the wife shall continue using the name she used before.",
+"a": "False."
+},
+"NM-4": {
+"r": "NCC Art. 373.",
+"a": "Correct, and optional. True."
+},
+"NM-5": {
+"r": "NCC Art. 375: only a son may use \"Junior\"; grandsons use other means.",
+"a": "False."
+},
+"NM-6": {
+"r": "NCC Art. 374: the younger person adds a name.",
+"a": "False."
+},
+"NM-7": {
+"r": "Johnston v. Republic: the adoptee bears the adopter's own surname, not her married surname.",
+"a": "False."
+},
+"NM-8": {
+"r": "FC Art. 176 as amended: they may use the father's surname (Grande v. Antonio).",
+"a": "\"Shall\" is wrong. False."
+},
+"NM-9": {
+"r": "Naldoza v. Republic: changing a legitimate child's surname to the mother's may suggest illegitimacy; the children may decide later.",
+"a": "Deny.",
+"w": [
+"The father's conduct is not a ground.",
+"Correct.",
+"Consent is not the test.",
+"Parental authority does not justify the change."
+]
+},
+"NM-10": {
+"r": "Llaneta v. Agrava: the change is allowed where the name has long been used and refusal would cause confusion without prejudice.",
+"a": "Grant.",
+"w": [
+"Use is allowed absent prejudice.",
+"A judicial change is proper.",
+"Correct.",
+"No prejudice or false impression arises."
+]
+},
+"NM-11": {
+"r": "Tolentino v. CA: the action had prescribed, and mere use without legal injury is not usurpation.",
+"a": "Injunction denied.",
+"w": [
+"Not the ruling.",
+"Not the ruling.",
+"Correct.",
+"No damages."
+]
+},
+"NM-12": {
+"r": "Legamia: CA 142 is construed in light of culture; use without sinister purpose or personal gain is no violation (Ursua).",
+"a": "No violation.",
+"w": [
+"Marriage is not the test.",
+"She was not his widow.",
+"Not a violation.",
+"Correct."
+]
+},
+"NM-13": {
+"r": "NCC Art. 377 (Dapar v. Biascan): actual pecuniary damage need not be proved.",
+"a": "Choice C is not an element.",
+"w": [
+"An element.",
+"An element.",
+"Correct.",
+"An element."
+]
+},
+"NM-14": {
+"r": "Tolentino's grounds include a ridiculous, dishonorable or very hard name; mere convenience is not enough (Wang).",
+"a": "Choice B is sufficient.",
+"w": [
+"Preference is not enough.",
+"Correct.",
+"Denied in Wang.",
+"Not enough by itself."
+]
+},
+"NM-15": {
+"r": "NCC Art. 379 and CA 142 as amended: pseudonyms in good faith for literary, entertainment and similar purposes, never in dealings with the State.",
+"a": "Choice D states the rule.",
+"w": [
+"They are allowed.",
+"Not for bank accounts.",
+"Never with the government.",
+"Correct."
+]
+}
+}

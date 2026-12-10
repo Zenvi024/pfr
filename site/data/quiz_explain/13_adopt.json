@@ -1,0 +1,214 @@
+{
+"AD-1": {
+"r": "FC Arts. 183 and 187 and RA 11642 Sec. 22 allow some adults to be adopted, such as the adopter's illegitimate child or one treated as their own during minority.",
+"a": "Adults may be adopted in some cases. False."
+},
+"AD-2": {
+"r": "RA 8552 Sec. 7 and RA 11642 Sec. 21(a): the 16-year gap is waived for a biological parent or the spouse of the adoptee's parent.",
+"a": "The general rule has exceptions. False."
+},
+"AD-3": {
+"r": "RA 11642 Sec. 21(a): a Filipino adopter must be at least 25 years old.",
+"a": "Legal age is not enough under current law. False."
+},
+"AD-4": {
+"r": "RA 8552 Sec. 7 and RA 11642 Sec. 21: a spouse may adopt their own illegitimate child alone, with the other spouse's consent.",
+"a": "Consent is not joint adoption. False."
+},
+"AD-5": {
+"r": "FC Art. 186 and RA 11642 Sec. 42: joint parental authority follows joint adoption or adoption of the other spouse's legitimate child.",
+"a": "Adopting one's own illegitimate child needs only consent, not joint authority.",
+"w": [
+"Joint authority applies.",
+"Joint authority applies.",
+"Correct: consent does not give parental authority.",
+"A and B carry joint authority.",
+"Wrong, because choice C is correct."
+]
+},
+"AD-6": {
+"r": "RA 8552 Sec. 9 and RA 11642 Sec. 23 list the adoptee (10 or over), biological parents, the adopter's and adoptee's children (10 or over), and spouses.",
+"a": "The adopter's parents are not listed.",
+"w": [
+"Required.",
+"Required.",
+"Required.",
+"Correct: not required.",
+"A to C are required.",
+"Wrong, because choice D is correct."
+]
+},
+"AD-7": {
+"r": "RA 11642 Sec. 23: the adoptee's consent is needed at 10, and the spouses of the adopter and adoptee must consent.",
+"a": "Only the adoptee's spouse is required.",
+"w": [
+"The age is 10, not 7.",
+"Siblings are not listed.",
+"Correct: the adoptee's spouse must consent.",
+"Not listed.",
+"Only C is required.",
+"Wrong, because choice C is correct."
+]
+},
+"AD-8": {
+"r": "RA 11642 Sec. 21(a): at least 25 years old, good moral character, no moral-turpitude conviction, and emotional and psychological capacity.",
+"a": "Legal age alone is not the requirement.",
+"w": [
+"Correct: the adopter must be at least 25.",
+"Required.",
+"Required.",
+"Required.",
+"Under RA 8552 this was the answer; under RA 11642 it is A."
+]
+},
+"AD-9": {
+"r": "An alien adopter needs the Filipino adopter's qualifications plus residence, diplomatic relations and home-country recognition.",
+"a": "All four listed are required.",
+"w": [
+"Required.",
+"Required.",
+"Required.",
+"Required.",
+"Correct: none is excepted."
+]
+},
+"AD-10": {
+"r": "FC Art. 190(1).",
+"a": "Verbatim. True."
+},
+"AD-11": {
+"r": "FC Art. 190(3).",
+"a": "Verbatim. True."
+},
+"AD-12": {
+"r": "RA 11642: domestic adoption is administrative; the NACC issues the order, appealable to the Court of Appeals.",
+"a": "Under current law, false (an older key said true)."
+},
+"AD-13": {
+"r": "The law in force when the petition was filed governs (Republic v. Miller; Republic v. CA & Bobiles); RA 11642 Sec. 56 allows, but does not require, refiling.",
+"a": "The 22-year-old's petition under RA 8552 is respected.",
+"w": [
+"The 25-year rule does not apply retroactively.",
+"Correct: the law at filing governs.",
+"There is no automatic conversion.",
+"Refiling is optional."
+]
+},
+"AD-14": {
+"r": "Spouses must adopt jointly except for the other's legitimate child, one's own illegitimate child, or legal separation (In re Adoption of Lim).",
+"a": "None of the exceptions applies.",
+"w": [
+"Consent does not replace joint adoption.",
+"Kinship does not excuse joint adoption.",
+"Correct: joint adoption was required.",
+"Esteban's role does not matter."
+]
+},
+"AD-15": {
+"r": "In re Adoption of Lim: joint adoption is mandatory; the adoptees' majority does not matter; the alien spouse must qualify on his own.",
+"a": "The petition was properly dismissed.",
+"w": [
+"Adults may be adopted in some cases.",
+"Consent does not replace joint adoption.",
+"Correct: Lim.",
+"Parental authority is only one effect."
+]
+},
+"AD-16": {
+"r": "Each joint adopter must qualify (Republic v. Toledano); a former Filipino's residency is waived for a relative within the fourth degree, and the alien spouse's only when adopting with a Filipino spouse.",
+"a": "Lina qualifies, but her husband does not.",
+"w": [
+"Only Lina qualifies.",
+"Correct: the husband lacks residency.",
+"Consent does not cure lack of qualification.",
+"Aliens may adopt if qualified."
+]
+},
+"AD-17": {
+"r": "Consent is needed from the adoptee and the adopter's legitimate children aged 10 or over, and from the biological parent; a legally separated spouse need not consent.",
+"a": "The 14-year-old, the adoptee and the biological mother.",
+"w": [
+"Others must also consent.",
+"Correct.",
+"Lea need not consent, and the 8-year-old is too young.",
+"Lea need not consent, and others must."
+]
+},
+"AD-18": {
+"r": "RA 11642 Sec. 22(g) and RA 8552 Sec. 8(f): no proceedings within six months from the parents' death.",
+"a": "One month is too early. False."
+},
+"AD-19": {
+"r": "RA 11642 Sec. 41 extends filiation to the adopter's parents, legitimate siblings and legitimate descendants.",
+"a": "It is no longer limited to adopter and adoptee. False."
+},
+"AD-20": {
+"r": "Since RA 8552, the adopter cannot rescind; he may only disinherit (Sec. 47; Lahom v. Sibulo).",
+"a": "False."
+},
+"AD-21": {
+"r": "RA 11642 Sec. 47: abandonment, repeated maltreatment despite counseling, and attempt on the adoptee's life.",
+"a": "Remarriage is not a ground.",
+"w": [
+"A ground.",
+"Correct: not a ground.",
+"A ground.",
+"A ground."
+]
+},
+"AD-22": {
+"r": "Lahom v. Sibulo: RA 8552 removed the adopter's right to rescind; the action had also prescribed.",
+"a": "Denied; she may disinherit instead.",
+"w": [
+"The reason is wrong.",
+"No vested right to rescind survived.",
+"Correct: Lahom v. Sibulo.",
+"Disinheritance, not rescission, is the remedy."
+]
+},
+"AD-23": {
+"r": "Tamargo v. CA: retroactivity of the decree benefits the child but does not make adopters without custody liable.",
+"a": "The natural parents, who had custody, are liable.",
+"w": [
+"The State is not liable.",
+"Retroactivity does not impose liability.",
+"Correct: Tamargo.",
+"The custodial parents are liable."
+]
+},
+"AD-24": {
+"r": "Cang v. CA: a parent's consent may be dispensed with for abandonment, insanity or hopeless intemperance.",
+"a": "Choice D states the rule.",
+"w": [
+"Divorce is not a ground.",
+"Wealth is irrelevant.",
+"Living abroad is not abandonment.",
+"Correct: Cang v. CA."
+]
+},
+"AD-25": {
+"r": "In re Adoption of Stephanie Nathy Astorga Garcia: an adopted illegitimate child may use her mother's surname as middle name.",
+"a": "Yes.",
+"w": [
+"Correct: Garcia case.",
+"No law bars the middle name.",
+"No consent is required.",
+"Marriage is not required."
+]
+},
+"AD-26": {
+"r": "RA 11222 Sec. 4: the simulation was made before the law, for the child's best interest, the child was treated as their own, and the petition is filed within the ten-year window.",
+"a": "Kinship is not required.",
+"w": [
+"A condition.",
+"A condition.",
+"A condition.",
+"Correct: kinship is not required.",
+"A condition of the ten-year filing window."
+]
+},
+"AD-27": {
+"r": "RA 11642 Sec. 54(b).",
+"a": "Correct penalty. True."
+}
+}

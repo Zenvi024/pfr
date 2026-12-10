@@ -220,5 +220,426 @@
 "Three years applies if he lives abroad.",
 "There is no four-year period."
 ]
+},
+"PF-31": {
+"r": "FC Art. 170: one year (same city or municipality), two years (elsewhere in the Philippines), three years (abroad).",
+"a": "\"Same country\" could mean one or two years, so no choice is certain.",
+"w": [
+"Only if he lives in the same city or municipality.",
+"Only if he lives elsewhere in the Philippines.",
+"Three years applies to residence abroad.",
+"There is no four-year period.",
+"Correct: none of the above."
+]
+},
+"PF-32": {
+"r": "FC Art. 167: the child is legitimate although the mother declared against it or was sentenced as an adulteress.",
+"a": "Verbatim. True."
+},
+"PF-33": {
+"r": "FC Art. 168(1): a child born before 180 days after the subsequent marriage, and within 300 days of the former's end, is conceived during the former marriage.",
+"a": "The child belongs to A and B.",
+"w": [
+"Correct: Art. 168(1).",
+"The child was conceived during a valid marriage.",
+"The child was never illegitimate, so no legitimation.",
+"The child is presumed A's.",
+"Art. 168(1) points to the first marriage."
+]
+},
+"PF-34": {
+"r": "FC Art. 168(1): born within 300 days after the first marriage ended and before 180 days into the second.",
+"a": "287 days after A's death and 167 days after the wedding, so D is A and B's legitimate child.",
+"w": [
+"Correct: Art. 168(1).",
+"D was conceived during a valid marriage.",
+"D was never illegitimate.",
+"D is presumed A's.",
+"Wrong, because choice A is correct."
+]
+},
+"PF-35": {
+"r": "FC Art. 168(1) requires birth within 300 days of the first marriage's end; otherwise Art. 164 applies to the marriage in which the child is born.",
+"a": "D was born 319 days after A's death, during B and C's marriage.",
+"w": [
+"A cannot be the father beyond 300 days.",
+"A cannot be the father.",
+"Correct: born during the B–C marriage.",
+"D was born during a valid marriage.",
+"Wrong, because choice C is correct."
+]
+},
+"PF-36": {
+"r": "FC Art. 168(2): a child born after 180 days following the subsequent marriage is conceived during it, even within 300 days of the former's end.",
+"a": "Seven months is about 210 days, so the child belongs to the second marriage. True."
+},
+"PF-37": {
+"r": "FC Art. 166 lists the exclusive grounds; the wife's infidelity is not one (Art. 167).",
+"a": "Suspected infidelity is no ground.",
+"w": [
+"Correct: not an Art. 166 ground.",
+"A ground under Art. 166(1)(c) if it absolutely prevented intercourse.",
+"A ground under Art. 166(1)(b).",
+"A ground under Art. 166(1)(a)."
+]
+},
+"PF-38": {
+"r": "FC Art. 171(1), (3): the heirs may impugn if the husband died before his period ran or the child was born after his death.",
+"a": "A's other heirs may sue.",
+"w": [
+"Correct: Art. 171.",
+"The State has no standing.",
+"Only the husband or his heirs may sue.",
+"His heirs may sue after his death."
+]
+},
+"PF-39": {
+"r": "Only the husband, or his heirs under Art. 171, may impugn legitimacy (Liyao).",
+"a": "The child cannot impugn her own filiation. False."
+},
+"PF-40": {
+"r": "Legitimacy cannot be attacked collaterally; only the husband or his heirs may impugn, within Art. 170 periods (Liyao; De Jesus v. Estate of Dizon).",
+"a": "Monica cannot impugn her legitimacy in a partition case.",
+"w": [
+"Patrick's signature does not overcome the presumption.",
+"Correct: per the bar answer.",
+"Patrick's death is not the reason.",
+"She is not claiming filiation; she is impugning legitimacy."
+]
+},
+"PF-41": {
+"r": "FC Art. 166(1)(a) covers physical incapacity to have intercourse, not sterility; biological proof falls under Art. 166(2).",
+"a": "Sterility is not that ground. False."
+},
+"PF-42": {
+"r": "FC Art. 166(1)(c): serious illness that absolutely prevented intercourse (Andal v. Macaraig).",
+"a": "\"Absolutely\" is missing. False."
+},
+"PF-43": {
+"r": "Only physical impossibility of access counts, not moral impossibility (Macadangdang).",
+"a": "Living in the same town makes access possible. False."
+},
+"PF-44": {
+"r": "Jao v. CA: blood tests are conclusive of non-paternity, not of paternity.",
+"a": "Incompatible types conclusively exclude the father.",
+"w": [
+"They exclude, not corroborate.",
+"Correct: Jao v. CA.",
+"Blood tests cannot prove paternity.",
+"They are admissible."
+]
+},
+"PF-45": {
+"r": "Lim v. IAC: the Art. 170 periods apply to impugning legitimacy, not to a claim that the person is not the decedent's child at all.",
+"a": "The periods do not protect V.",
+"w": [
+"The presumption assumes she is the child.",
+"Correct: Lim v. IAC.",
+"The periods do not apply.",
+"This is not an action to impugn legitimacy."
+]
+},
+"PF-46": {
+"r": "FC Art. 167 disregards a mother's declaration against legitimacy, not a denial of maternity (Chua Keng Giap v. IAC).",
+"a": "A denial of maternity may carry weight. False."
+},
+"PF-47": {
+"r": "FC Art. 169.",
+"a": "Verbatim. True."
+},
+"PF-48": {
+"r": "FC Art. 170: concealed births run from discovery or knowledge, whichever is earlier. Art. 171(2): heirs may continue a filed action.",
+"s": [
+"False: \"whichever is earlier.\"",
+"True: Art. 171(2)."
+]
+},
+"PF-49": {
+"r": "FC Art. 171 lists three cases for the heirs; if the husband let his period lapse, the status is fixed.",
+"a": "Choice D is not an Art. 171 case.",
+"w": [
+"Art. 171(3).",
+"Art. 171(1).",
+"Art. 171(2).",
+"Correct: the status became fixed."
+]
+},
+"PF-50": {
+"r": "FC Arts. 170–171 (Liyao v. Tanhoti-Liyao): only the husband, or his heirs in proper cases, may impugn.",
+"a": "The husband or his heirs.",
+"w": [
+"The child cannot choose his filiation.",
+"The biological father has no standing.",
+"Correct: Arts. 170–171.",
+"The mother cannot impugn."
+]
+},
+"PF-51": {
+"r": "Successful impugning shows the child is not the husband's; the child becomes the mother's illegitimate child.",
+"a": "Not an illegitimate child of the spouses. False."
+},
+"PF-52": {
+"r": "FC Art. 175, first paragraph.",
+"a": "Verbatim. True."
+},
+"PF-53": {
+"r": "FC Art. 175: actions based on the second paragraph of Art. 172 (possession of status or other means) must be brought during the parent's lifetime.",
+"a": "Possession of status cannot be used after death.",
+"w": [
+"Allowed after death under Art. 172(1).",
+"Allowed after death under Art. 172(2).",
+"Allowed after death under Art. 172(2).",
+"Correct: limited to the parent's lifetime.",
+"Wrong, because choice D is correct."
+]
+},
+"PF-54": {
+"r": "FC Art. 175 limits Art. 172, second-paragraph proofs, including \"any other means,\" to the parent's lifetime.",
+"a": "The codal answer is D.",
+"w": [
+"Allowed after death.",
+"Allowed after death.",
+"Allowed after death.",
+"Correct per the codal text.",
+"Defensible on Uribe's reading (Aquino; Yap), but not the codal answer."
+]
+},
+"PF-55": {
+"r": "FC Art. 175: an action based on open and continuous possession must be brought during the parent's lifetime.",
+"a": "\"After the death\" makes it false."
+},
+"PF-56": {
+"r": "FC Art. 173: the action to claim legitimate filiation may be brought during the child's lifetime; the parent's death bars none of the proofs.",
+"a": "The stem concerns a legitimate child.",
+"w": [
+"Allowed.",
+"Allowed.",
+"Allowed.",
+"Allowed for a legitimate child.",
+"Correct: none is barred."
+]
+},
+"PF-57": {
+"r": "FC Art. 175 allows the same evidence. Art. 92(3) requires legitimate descendants by a former marriage.",
+"s": [
+"True: Art. 175.",
+"False: the child must be a legitimate descendant by a former marriage."
+]
+},
+"PF-58": {
+"r": "FC Art. 173.",
+"a": "Verbatim. True."
+},
+"PF-59": {
+"r": "The settlement lapses if the marriage does not occur (Art. 81), but an acknowledgment in a public document proves filiation (Arts. 172(2), 175).",
+"a": "The acknowledgment of Mary stands.",
+"w": [
+"An unrelated clause does not void the instrument.",
+"Correct: valid admission of filiation.",
+"The acknowledgment survives.",
+"No property issue is raised."
+]
+},
+"PF-60": {
+"r": "FC Art. 175: an action based on open and continuous possession must be filed during the father's lifetime; NCC Art. 285's minority exception does not apply.",
+"a": "The son, already of age, sued after the father's death. False."
+},
+"PF-61": {
+"r": "Civil status cannot be compromised (NCC Art. 2035(1); De Jesus v. Estate of Dizon).",
+"a": "Per the UPLC answer, the court may not approve it. False."
+},
+"PF-62": {
+"r": "Children born during a marriage are legitimate until the husband successfully impugns; a person cannot have two natural filiations.",
+"a": "The two children remain Conrado's legitimate children.",
+"w": [
+"Biology does not override status until impugned.",
+"The form of acknowledgment is not the issue.",
+"Correct: per the UPLC answer.",
+"The acknowledgment cannot override existing legitimacy."
+]
+},
+"PF-63": {
+"r": "A birth certificate not signed by the alleged father is incompetent evidence of paternity (Reyes v. CA; Baluyut v. Baluyut).",
+"a": "An unsigned certificate is not enough. False."
+},
+"PF-64": {
+"r": "FC Art. 172: possession of status is secondary evidence, used only in the absence of primary proof.",
+"a": "Listing it as an equal alternative is wrong. False."
+},
+"PF-65": {
+"r": "FC Art. 172, first paragraph: birth record, final judgment, or a signed admission in a public document or private handwritten instrument.",
+"a": "A signed handwritten admission is primary evidence.",
+"w": [
+"A baptismal certificate does not prove filiation (Mendoza v. IAC).",
+"Correct: Art. 172(2).",
+"Secondary evidence.",
+"Secondary evidence."
+]
+},
+"PF-66": {
+"r": "Lim v. CA: a marriage contract is not a public document of recognition.",
+"a": "False."
+},
+"PF-67": {
+"r": "Mendoza v. CA: the father must treat the child as his own, directly, spontaneously, openly and continuously.",
+"a": "Choice C states the test.",
+"w": [
+"Relevant but not decisive.",
+"That is primary proof, not possession of status.",
+"Correct: Mendoza v. CA.",
+"Relevant but not decisive."
+]
+},
+"PF-68": {
+"r": "FC Art. 173: the child may sue during their lifetime; five years applies to heirs.",
+"a": "Wrong period. False."
+},
+"PF-69": {
+"r": "RPC Art. 345: acknowledge the offspring unless the law prevents it, and in every case support it; a married offender cannot be compelled to recognize (People v. Rizo).",
+"a": "Support only.",
+"w": [
+"Support is always ordered.",
+"The child is not legitimate.",
+"Correct: support without acknowledgment.",
+"A married man cannot be compelled to acknowledge."
+]
+},
+"PF-70": {
+"r": "Dempsey v. RTC: recognition not specifically heard and tried cannot be ordered as civil liability.",
+"a": "False."
+},
+"PF-71": {
+"r": "FC Art. 77 voids a verbal settlement, so ACP applies and the Art. 84 cap does not. Art. 177 tests impediment at conception.",
+"s": [
+"False: the regime is ACP.",
+"False: the test is at conception."
+]
+},
+"PF-72": {
+"r": "FC Art. 177: they may be legitimated if no impediment existed at conception (or only age below 18), by a later valid marriage (Art. 178).",
+"a": "\"May be\" is correct. True."
+},
+"PF-73": {
+"r": "FC Art. 180.",
+"a": "Verbatim. True."
+},
+"PF-74": {
+"r": "FC Art. 182: within five years from accrual of the cause of action.",
+"a": "One year is wrong. False."
+},
+"PF-75": {
+"r": "FC Art. 178, second sentence.",
+"a": "Verbatim. True."
+},
+"PF-76": {
+"r": "FC Art. 181.",
+"a": "Verbatim. True."
+},
+"PF-77": {
+"r": "FC Art. 214: the surviving grandparent exercises substitute authority first. Art. 177: no impediment at conception, or only age below 18.",
+"s": [
+"False: the grandparent comes before the oldest sibling.",
+"False: the test is impediment, not incapacity."
+]
+},
+"PF-78": {
+"r": "FC Art. 177: children conceived when the parents had an impediment cannot be legitimated.",
+"a": "None can be legitimated.",
+"w": [
+"An existing marriage is an impediment.",
+"An existing marriage is an impediment.",
+"Arts. 37–38 relationships are impediments.",
+"None qualifies.",
+"Correct: none of the above."
+]
+},
+"PF-79": {
+"r": "FC Art. 177: the impediment is tested at conception.",
+"a": "X was married when BB was conceived.",
+"w": [
+"The later marriage does not cure the earlier impediment.",
+"Innocence is not the test.",
+"Legitimable children do get legitimated.",
+"Correct: impediment at conception."
+]
+},
+"PF-80": {
+"r": "FC Art. 178: the annulment of a voidable marriage does not affect legitimation.",
+"a": "The child remains legitimated.",
+"w": [
+"Correct: Art. 178.",
+"The legitimation survives annulment.",
+"\"Natural child\" is not a Family Code status.",
+"The child is legitimated, not legitimate from birth."
+]
+},
+"PF-81": {
+"r": "FC Art. 178: legitimation needs a subsequent valid marriage.",
+"a": "A void marriage legitimates no one. False."
+},
+"PF-82": {
+"r": "FC Arts. 177 and 181: the child need not be alive; legitimation benefits their descendants.",
+"a": "True."
+},
+"PF-83": {
+"r": "FC Art. 177: an impediment at conception bars legitimation.",
+"a": "Sinclair was married when Sabina was conceived. False."
+},
+"PF-84": {
+"r": "FC Art. 177 as amended by RA 9858: children of parents disqualified only by age below 18 may be legitimated.",
+"a": "False."
+},
+"PF-85": {
+"r": "FC Art. 177 looks only to impediments at conception.",
+"a": "A and B were free to marry when C was conceived, per Uribe's analysis.",
+"w": [
+"Birth during another marriage is not the test under this analysis.",
+"Acknowledgment is not the requisite.",
+"Uribe reads the test as conception only.",
+"Correct: per Uribe."
+]
+},
+"PF-86": {
+"r": "FC Art. 177 says \"may be\" legitimated; a later valid marriage is still needed (Art. 178).",
+"a": "\"Will be\" is wrong. False."
+},
+"PF-87": {
+"r": "FC Art. 178.",
+"a": "Verbatim. True."
+},
+"PF-88": {
+"r": "FC Art. 177: the impediment is tested at conception.",
+"a": "X was married when C was conceived.",
+"w": [
+"Correct: impediment at conception.",
+"The later marriage does not cure it.",
+"Acknowledgment is not the reason.",
+"There is no legitimation to retroact."
+]
+},
+"PF-89": {
+"r": "FC Arts. 179–181: legitimated children have legitimate children's rights, effects retroact to birth, and dead children's legitimation benefits their descendants.",
+"a": "Choice C states Arts. 180 and 181.",
+"w": [
+"It retroacts to birth.",
+"They have full legitimate rights.",
+"Correct: Arts. 180 and 181.",
+"It benefits the descendants."
+]
+},
+"PF-90": {
+"r": "FC Art. 182: only those prejudiced, within five years.",
+"a": "Both the parties and the period are wrong. False."
+},
+"PF-91": {
+"r": "FC Art. 168 does not apply (348 days after death, 75 days after the wedding); under Art. 169 the child born during the later marriage is treated by Art. 164.",
+"a": "D is the legitimate child of B and C.",
+"w": [
+"A cannot be the father beyond 300 days.",
+"A cannot be the father.",
+"Correct: born during the B–C marriage.",
+"D was born during a valid marriage.",
+"Wrong, because choice C is correct."
+]
 }
 }

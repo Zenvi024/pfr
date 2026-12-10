@@ -23,10 +23,10 @@ for(const [w,scheme] of [[400,'light'],[1280,'dark']]){
   let found=false;
   for(let i=0;i<25&&!found;i++){
     if(!(await p.isVisible('#qfeedback')))await p.keyboard.press('1');
-    if(await p.$('#qfeedback .cref')){found=true;break}
+    if(await p.$('#qfeedback .cref >> visible=true')){found=true;break}
     await p.keyboard.press('Enter');if(await p.isVisible('#results'))break;
   }
-  if(found){await p.click('#qfeedback .cref');ok(await p.isVisible('#cpop .cp-txt p'),`${w}: explanation article opens pop-up: ${(await p.textContent('#cpop .cp-lab')).slice(0,40)}`);
+  if(found){await p.click('#qfeedback .cref >> visible=true');ok(await p.isVisible('#cpop .cp-txt p'),`${w}: explanation article opens pop-up: ${(await p.textContent('#cpop .cp-lab')).slice(0,40)}`);
     const pb=await p.evaluate(()=>{const r=document.getElementById('cpop').getBoundingClientRect();return [r.left,r.right]});ok(pb[0]>=0&&pb[1]<=w+1,`${w}: pop-up inside viewport ${pb}`);
     await p.keyboard.press('Escape');ok(!(await p.isVisible('#cpop')),`${w}: Esc closes pop-up`);}
   else ok(false,`${w}: found a cited article in explanations`);

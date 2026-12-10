@@ -1,0 +1,60 @@
+{
+"EM-1": {
+"r": "FC Art. 15: parties aged 21 to 25 must ask parental advice; consent under Art. 14 is for ages 18 to 21.",
+"a": "Advice, not consent. False."
+},
+"EM-2": {
+"r": "FC Art. 234 as amended by RA 6809: emancipation takes place only by attaining majority at 18.",
+"a": "The other two modes were abolished. False."
+},
+"EM-3": {
+"r": "FC Art. 236, first paragraph, as amended by RA 6809.",
+"a": "Verbatim. True."
+},
+"EM-4": {
+"r": "FC Art. 236, second paragraph: parental consent to marry until 21.",
+"a": "Eighteen is wrong. False."
+},
+"EM-5": {
+"r": "FC Art. 243: the preliminary conference is held without counsel.",
+"a": "False."
+},
+"EM-6": {
+"r": "FC Art. 247: summary judgments are immediately final and executory; the remedy is certiorari (Republic v. Bermudez-Lorino).",
+"a": "True."
+},
+"EM-7": {
+"r": "FC Art. 240: damages must be claimed in a separate action, except costs.",
+"a": "False."
+},
+"EM-8": {
+"r": "FC Arts. 244–245: the court may proceed ex parte while protecting the absent spouse's interests.",
+"a": "Proceed ex parte.",
+"w": [
+"Correct.",
+"Dismissal is not the rule.",
+"Non-appearance is not judicial absence.",
+"There is no arrest."
+]
+},
+"EM-9": {
+"r": "FC Art. 253 covers Arts. 41, 51, 69, 73, 96, 124 and 217.",
+"a": "Art. 36 nullity is an ordinary action.",
+"w": [
+"Correct.",
+"Listed in Art. 253.",
+"Listed in Art. 253.",
+"Listed in Art. 253."
+]
+},
+"EM-10": {
+"r": "FC Art. 241: the family court or RTC where either spouse resides, with proof of notice to the other.",
+"a": "Choice D states Art. 241.",
+"w": [
+"Either spouse's residence is allowed.",
+"The CA has no original jurisdiction here.",
+"The property's location is not the test.",
+"Correct."
+]
+}
+}

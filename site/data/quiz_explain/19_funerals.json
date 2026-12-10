@@ -1,0 +1,52 @@
+{
+"FU-1": {
+"r": "NCC Art. 305: among ascendants, the paternal has the better right.",
+"a": "False."
+},
+"FU-2": {
+"r": "NCC Art. 305: the oldest is preferred among descendants of the same degree or siblings.",
+"a": "True."
+},
+"FU-3": {
+"r": "NCC Art. 307: the deceased's expressed wishes first, then religious beliefs.",
+"a": "The order is reversed. False."
+},
+"FU-4": {
+"r": "NCC Art. 310.",
+"a": "Verbatim. True."
+},
+"FU-5": {
+"r": "NCC Art. 309: material and moral damages.",
+"a": "\"Moral only\" is wrong. False."
+},
+"FU-6": {
+"r": "Eugenio v. Velez: \"spouse\" means a lawful spouse; the siblings have the right.",
+"a": "The siblings.",
+"w": [
+"Correct.",
+"Possession is not the test.",
+"A common-law partner is not a spouse.",
+"Authorities act only absent relatives."
+]
+},
+"FU-7": {
+"r": "Valino v. Adriano: NCC Art. 305 with FC Art. 199 gives the legal spouse first right, then descendants, ascendants and siblings.",
+"a": "The legal wife decides.",
+"w": [
+"Correct.",
+"Paying does not give the right.",
+"Closeness does not give the right.",
+"The spouse comes first."
+]
+},
+"FU-8": {
+"r": "NCC Art. 308: a private autopsy needs the consent of those entitled to the body.",
+"a": "The hospital is liable.",
+"w": [
+"Not without consent or official order.",
+"Scientific purpose is not enough.",
+"Civil liability also attaches.",
+"Correct."
+]
+}
+}
