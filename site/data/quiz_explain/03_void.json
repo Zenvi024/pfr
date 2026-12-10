@@ -1,0 +1,764 @@
+{
+"V-1": {
+"r": "FC Art. 35(1): a marriage of any party below 18 is void, even with the consent of parents or guardians. A void marriage cannot be ratified.",
+"a": "B was 17, so the marriage is void despite her parents' written consent.",
+"w": [
+"Parental consent cannot cure lack of capacity below 18.",
+"Voidability for lack of consent applies only to parties aged 18 to below 21.",
+"Correct: void because B was below 18.",
+"A void marriage cannot be ratified by cohabitation.",
+"Wrong, because choice C is correct."
+]
+},
+"V-2": {
+"r": "FC Art. 35(1): a marriage of a party below 18 is void even with parental consent. Good faith matters only as to the solemnising officer's authority (Art. 35[2]), not as to age.",
+"a": "Juliet was 16, so the marriage is void. It is also bigamous, since Ric's marriage to Gigi still subsists.",
+"w": [
+"Parental consent does not cure lack of capacity.",
+"Good faith does not save a marriage with a party below 18.",
+"Correct: void because Juliet was below 18 (and bigamous as well).",
+"A false birth certificate cannot supply the capacity she lacked."
+]
+},
+"V-3": {
+"r": "FC Art. 35(2): a marriage by a person without authority is void, unless either or both parties believed in good faith that the officer had authority.",
+"a": "Judge C had been dismissed a day earlier, but A and B did not know it. Their good faith makes the marriage valid.",
+"w": [
+"Correct: the parties' good-faith belief saves the marriage.",
+"The good-faith exception applies.",
+"Lack of authority is never a ground for annulment.",
+"The venue is irrelevant; good faith is what saves it."
+]
+},
+"V-4": {
+"r": "A marriage license is a formal requisite, and a marriage without one is void (Arts. 3[2], 35[3]). A registrar's certification that no license could be found after diligent search proves its absence (Republic v. CA and Castro).",
+"a": "The Manila registrar certified that the license does not exist. The marriage is void for lack of a license.",
+"w": [
+"The certificate is evidence of marriage, but the registrar's certification rebuts the existence of a license.",
+"Correct: void for lack of a license.",
+"The absence of a license is not a mere irregularity.",
+"In pari delicto does not bar a petition for nullity."
+]
+},
+"V-5": {
+"r": "FC Art. 35(4): bigamous or polygamous marriages are void, except those falling under Art. 41.",
+"a": "A subsequent marriage after a judicial declaration of presumptive death (Art. 41) is valid. The statement leaves out this exception, so it is false."
+},
+"V-6": {
+"r": "FC Art. 41: a marriage during the subsistence of a prior one is void, unless the prior spouse had been absent for four years (two in danger of death) and the present spouse has a well-founded belief that he is dead.",
+"a": "The statement copies only the first part of Art. 41 and leaves out the exception, so it is not absolutely true."
+},
+"V-7": {
+"r": "FC Art. 35(5): a marriage through mistake of one party as to the identity of the other is void. The mistake must be as to the person himself, not merely his name or qualities.",
+"s": [
+"Someone who only assumes another's name is still the very person the other party married. That is not a mistake as to identity.",
+"This is the text of Art. 35(5)."
+]
+},
+"V-8": {
+"r": "FC Art. 53: a former spouse who remarries without complying with Art. 52 (recording the judgment, partition, and delivery of presumptive legitimes) contracts a void marriage. Art. 54: children of that marriage are still legitimate.",
+"a": "A remarried without complying with Art. 52, so the A–C marriage is void. D is still legitimate under Art. 54.",
+"w": [
+"The A–C marriage is void under Art. 53.",
+"D is legitimate by express provision of Art. 54.",
+"Correct: void marriage, legitimate child.",
+"Non-compliance with Art. 52 makes the marriage void, not voidable.",
+"Wrong, because choice C is correct."
+]
+},
+"V-9": {
+"r": "Psychological incapacity (Art. 36) is a grave, enduring inability to comply with essential marital obligations that existed at the time of the marriage. It is not mere difficulty or conflict (Molina; Tan-Andal).",
+"a": "Irreconcilable differences and conflicting personalities are ordinary marital conflicts, not psychological incapacity. The statement is false."
+},
+"V-10": {
+"r": "Santos v. CA: psychological incapacity requires gravity, juridical antecedence and incurability. Tan-Andal v. Andal reads incurability in the legal, not medical, sense.",
+"s": [
+"This is the holding of Santos v. CA.",
+"Under Tan-Andal, incurability is legal: the incapacity is enduring as to the specific partner. It need not exist as to all persons."
+]
+},
+"V-11": {
+"r": "Art. 36 requires an incapacity to comply with essential marital obligations, existing at the time of the marriage, that is grave, juridically antecedent and incurable, proven by clear and convincing evidence.",
+"a": "Being psychologically incapacitated is not enough by itself. If the spouse can still perform the essential obligations, or the incapacity arose later, the petition fails. The statement is false."
+},
+"V-12": {
+"r": "Non-compliance with marital obligations is not psychological incapacity if it comes from mere refusal, neglect or difficulty (Molina; Tan-Andal).",
+"a": "Once non-compliance is admitted, the next defense is that it was due to refusal, not incapacity.",
+"w": [
+"Correct: refusal is not incapacity.",
+"An Art. 36 action never prescribes (Art. 39).",
+"Condonation is a defense in legal separation, not nullity.",
+"A void marriage cannot be ratified by cohabitation."
+]
+},
+"V-13": {
+"r": "Under A.M. No. 02-11-10-SC, expert opinion need not be alleged in an Art. 36 petition. Mild peculiarities and mood changes are not psychological incapacity (Molina; Tan-Andal).",
+"s": [
+"Sec. 2(d) of the Rule says expert opinion need not be alleged.",
+"Molina says these cannot be root causes of psychological incapacity, and Tan-Andal keeps that point."
+]
+},
+"V-14": {
+"r": "Art. 46(3): concealing a sexually transmissible disease existing at the time of the marriage is fraud. In an Art. 36 petition, only the physical manifestations of the incapacity need be alleged (Barcelona v. CA).",
+"s": [
+"It leaves out \"existing at the time of the marriage.\"",
+"The root cause need not be alleged; Tan-Andal also dropped the need to identify it clinically."
+]
+},
+"V-15": {
+"r": "Tan-Andal v. Andal: psychological incapacity is a legal, not medical, concept. It need not be a mental illness, and expert testimony is not required.",
+"a": "What must be shown is a grave, enduring incapacity existing at the time of the marriage. B being \"mentally healthy\" is not a defense.",
+"w": [
+"Tan-Andal abandoned the need to prove a mental illness by expert testimony.",
+"Refusal to work may be relevant to legal separation, but it does not answer the Art. 36 question.",
+"Correct: psychological incapacity is a legal concept.",
+"Refusal to support does not automatically amount to psychological incapacity."
+]
+},
+"V-16": {
+"r": "Tan-Andal v. Andal: psychological incapacity is neither a mental incapacity nor a personality disorder. It is a legal concept about enduring aspects of personality.",
+"a": "Calling it a mental disorder follows the older cases, which Tan-Andal abandoned. The statement is false."
+},
+"V-17": {
+"r": "Under Art. 36, the incapacity must exist at the time of the marriage and be grave and enduring, part of the spouse's personality structure (Tan-Andal).",
+"a": "Junsi's paranoia was triggered by stress during the pandemic, years after the wedding, and he kept supporting the family. It lacks juridical antecedence, so the petition should be denied.",
+"w": [
+"A diagnosis alone does not prove Art. 36 incapacity.",
+"Correct: it arose during the marriage and is not enduring.",
+"Sleeping apart was a symptom, not proof of incapacity at the time of marriage.",
+"Personal examination is not required."
+]
+},
+"V-18": {
+"r": "Santos v. CA: unsound mind, drug addiction, alcoholism and homosexuality may be indicia of psychological incapacity, depending on severity. Their concealment is a ground for annulment by fraud (Art. 46).",
+"a": "They may indicate psychological incapacity, but concealing them is properly fraud.",
+"w": [
+"They are not conclusive proof.",
+"Correct: indicia depending on severity; concealment is fraud.",
+"They are relevant to nullity and annulment, not only legal separation.",
+"Unsound mind is a ground for annulment (Art. 45[2]), not nullity under Art. 35."
+]
+},
+"V-19": {
+"r": "A church annulment is persuasive but not binding on civil courts (Molina). Art. 36 incapacity must exist at the time of the marriage, not arise later.",
+"a": "Ariz performed his duties early in the marriage, and his abuse started later out of envy. That shows refusal, not incapacity existing at the wedding. The petition should be denied.",
+"w": [
+"Church decisions are not binding on civil courts.",
+"His teenage violence does not show incapacity to perform marital obligations at the wedding.",
+"Correct: the church ruling is only persuasive, and the facts show refusal.",
+"A church annulment does not bar a civil action."
+]
+},
+"V-20": {
+"r": "FC Art. 39, as amended by R.A. 8533: the action or defense for nullity does not prescribe. The ten-year period for pre-Family Code Art. 36 cases was deleted.",
+"a": "A 1985 marriage may still be attacked under Art. 36 in 2026, so the statement is true."
+},
+"V-21": {
+"r": "FC Art. 39, as amended by R.A. 8533: the action or defense for declaring a marriage void does not prescribe.",
+"s": [
+"This is the first sentence of Art. 39.",
+"R.A. 8533 deleted the ten-year period, so there is no longer any prescription."
+]
+},
+"V-22": {
+"r": "FC Art. 37(2): marriages between brothers and sisters, of the full or half blood, are incestuous and void, whether the relationship is legitimate or illegitimate.",
+"a": "A and B are half-siblings, so the marriage is incestuous and void.",
+"w": [
+"Illegitimate relationship is expressly covered by Art. 37.",
+"Siblings fall specifically under Art. 37 (incestuous), not Art. 38.",
+"Correct: half-siblings are covered by Art. 37.",
+"Half-blood siblings are still covered; the marriage is void.",
+"Wrong, because choice C is correct."
+]
+},
+"V-23": {
+"r": "Art. 36 incapacity must be grave, juridically antecedent and incurable. Blood relatives two degrees apart (grandparent and grandchild, or siblings) are incestuous under both the Civil Code and the Family Code.",
+"s": [
+"Juridical antecedence alone is not enough; gravity and incurability are also required.",
+"Two-degree relatives are incestuous under both codes, so the 1988 date does not matter."
+]
+},
+"V-24": {
+"r": "Under the Family Code, marriages between collateral blood relatives up to the fourth degree are void for public policy (Art. 38[1]), not incestuous. Incest covers only the direct line and siblings (Art. 37).",
+"a": "A 1990 marriage falls under the Family Code, so calling it incestuous is wrong. The statement is false."
+},
+"V-25": {
+"r": "Civil Code Art. 371: a guilty wife in an annulment resumes her maiden name. Under the Civil Code, collateral relatives within the fourth degree were incestuous (Art. 81[3]).",
+"s": [
+"Only an innocent wife may keep her husband's surname; the guilty wife must resume her maiden name.",
+"A 1987 marriage is governed by the Civil Code, which classed this as incestuous."
+]
+},
+"V-26": {
+"r": "FC Art. 37 limits incestuous marriages to ascendants and descendants and to siblings. Other collateral relatives up to the fourth degree fall under Art. 38(1), public policy.",
+"a": "Uncle and nephew are third-degree collaterals, so their marriage is void for public policy, not incestuous. The statement is false."
+},
+"V-27": {
+"r": "First cousins are collateral blood relatives in the fourth civil degree. FC Art. 38(1) declares their marriage void for reasons of public policy.",
+"a": "The marriage is void by reason of public policy.",
+"w": [
+"They are within, not beyond, the fourth degree.",
+"Collateral relatives within the fourth degree are prohibited too.",
+"Incest covers only the direct line and siblings.",
+"Correct: Art. 38(1).",
+"The marriage is void, not voidable."
+]
+},
+"V-28": {
+"r": "First cousins are collateral blood relatives in the fourth civil degree. Their marriage is void for public policy under FC Art. 38(1).",
+"a": "None of the listed choices says that, so the answer is \"none of the above.\"",
+"w": [
+"They are within, not beyond, the fourth degree.",
+"Collateral relatives within the fourth degree are prohibited too.",
+"Incest covers only the direct line and siblings.",
+"The marriage is void, not voidable.",
+"Correct: none states that it is void for public policy."
+]
+},
+"V-29": {
+"r": "FC Art. 38 voids for public policy marriages between collateral relatives up to the fourth degree, step-parents and step-children, parents-in-law and children-in-law, and adopters and adopted children, among others.",
+"a": "Second cousins are sixth-degree collaterals, beyond Art. 38's limit. Their marriage is valid.",
+"w": [
+"Correct: sixth degree, so the marriage is valid.",
+"Void under Art. 38(2).",
+"Void under Art. 38(3).",
+"Third-degree collaterals; void under Art. 38(1).",
+"Void under Art. 38(4)."
+]
+},
+"V-30": {
+"r": "FC Art. 38 voids for public policy marriages between step-parents and step-children, parents-in-law and children-in-law, collateral relatives up to the fourth degree, and adopters and adopted children.",
+"a": "Every listed marriage is void under Art. 38, so none is an exception.",
+"w": [
+"Void under Art. 38(2).",
+"Void under Art. 38(3).",
+"Third-degree collaterals; void under Art. 38(1).",
+"Void under Art. 38(4).",
+"Correct: none is an exception."
+]
+},
+"V-31": {
+"r": "FC Art. 38(1): marriages between collateral blood relatives up to the fourth civil degree are void for public policy.",
+"a": "A and his brother's grandchild are fourth-degree collaterals (A to their father, then down three generations). The 1989 marriage is void for public policy.",
+"w": [
+"It is contrary to public policy under Art. 38(1).",
+"Collateral relatives within the fourth degree are prohibited too.",
+"Correct: fourth-degree collaterals.",
+"Incest covers only the direct line and siblings.",
+"Wrong, because choice C is correct."
+]
+},
+"V-32": {
+"r": "FC Art. 26 par. 1 does not save marriages prohibited by Art. 38, even if valid where celebrated. Filipinos remain bound by Philippine law on status and capacity (Civil Code Art. 15).",
+"a": "First cousins are fourth-degree collaterals, so the marriage is void for public policy despite its validity in Spain.",
+"w": [
+"Art. 38 marriages are an exception to Art. 26.",
+"The marriage is void, not voidable.",
+"Correct: an Art. 38(1) marriage is void here.",
+"First cousins are prohibited under Art. 38(1)."
+]
+},
+"V-33": {
+"r": "FC Art. 38 voids for public policy marriages between step-parents and step-children (par. 2) and between parents-in-law and children-in-law (par. 3). Marriages between siblings are incestuous under Art. 37.",
+"a": "Both B and C are public-policy marriages, so the best answer is D.",
+"w": [
+"Siblings are incestuous under Art. 37, not Art. 38.",
+"Void for public policy under Art. 38(2), but C is also correct.",
+"Void for public policy under Art. 38(3), but B is also correct. (The bar answer chose only this.)",
+"Correct: both B and C are void for public policy."
+]
+},
+"V-34": {
+"r": "Under the Civil Code, step-parent and step-child, adopter and adopted, and uncle and niece marriages were already void (Arts. 80, 81, 82). Parent-in-law and child-in-law marriages were first prohibited by FC Art. 38(3).",
+"a": "Only the parents-in-law and children-in-law marriage was not void under the Civil Code.",
+"w": [
+"Already void under Civil Code Arts. 80(7) and 82. (The samplex key chose this.)",
+"Correct: first prohibited by the Family Code.",
+"Already void (incestuous) under Civil Code Art. 81(3).",
+"Already void under Civil Code Art. 82.",
+"Wrong, because choice B was not void under the Civil Code."
+]
+},
+"V-35": {
+"r": "Step-siblings are not among the prohibited relationships in FC Arts. 37 and 38, though they were under Civil Code Art. 80(7).",
+"a": "Under the Family Code, a marriage between step-siblings is valid. The statement is true only for marriages before August 3, 1988, so it is false."
+},
+"V-36": {
+"r": "Step-sibling marriages were void under the Civil Code (Art. 80[7]) but are valid under the Family Code.",
+"a": "X and W are step-siblings. Since the facts do not say when they married, the validity depends on the governing law. The statement is true."
+},
+"V-37": {
+"r": "FC Arts. 37 and 38 do not prohibit marriages between step-siblings. Only step-parent and step-child marriages are void (Art. 38[2]).",
+"a": "Thelma and Julian are step-siblings and not related by blood, so they may marry. The statement is true."
+},
+"V-38": {
+"r": "FC Art. 38(7) voids a marriage between an adopted child and a legitimate child of the adopter.",
+"a": "The statement says \"a child of the adopter\" without \"legitimate.\" An illegitimate child of the adopter is not covered, so the statement is not absolutely true."
+},
+"V-39": {
+"r": "FC Art. 38(5) voids marriages between the surviving spouse of the adopter and the adopted child. Art. 38(8) voids marriages between adopted children of the same adopter.",
+"s": [
+"This is Art. 38(5).",
+"Only adopted children of the same adopter are covered, not those of different adopters."
+]
+},
+"V-40": {
+"r": "FC Art. 38(6): a marriage between the surviving spouse of the adopted child and the adopter is void for reasons of public policy.",
+"a": "Z is the surviving spouse of Y, the adopted child, and X is the adopter. The marriage is void.",
+"w": [
+"Y's death does not remove the impediment; Art. 38(6) speaks of the surviving spouse.",
+"Incest covers only blood relatives in the direct line and siblings.",
+"Correct: Art. 38(6).",
+"Art. 38 marriages are void, not voidable.",
+"Wrong, because choice C is correct."
+]
+},
+"V-41": {
+"r": "Only the relationships listed in FC Arts. 37 and 38 are impediments. A guardian and ward not related by blood may marry.",
+"a": "Only the guardian and ward marriage is valid.",
+"w": [
+"Void under Art. 38(2).",
+"Void under Art. 38(7).",
+"Void under Art. 38(4).",
+"Correct: no impediment between a guardian and an unrelated ward.",
+"Wrong, because choice D is valid."
+]
+},
+"V-42": {
+"r": "FC Art. 38(1) voids marriages between collateral blood relatives up to the fourth degree, legitimate or illegitimate. Adoption does not erase blood relationship.",
+"a": "Mikael's mother and Maricel's mother were sisters, so they are first cousins by blood. Their marriage is void.",
+"w": [
+"Art. 38(7) covers only legitimate children of the adopter, so it is not the reason.",
+"It is true that Art. 38(7) does not apply, but they are still first cousins by blood. (The suggested answer chose this.)",
+"Correct: first cousins by blood, void under Art. 38(1).",
+"The adopter's consent cannot validate a prohibited marriage."
+]
+},
+"V-43": {
+"r": "Civil Code Art. 80(6) voided a marriage where a party had been found guilty of killing the spouse of either; motive did not matter. FC Art. 38(9) requires that the killing be done with the intention to marry the other.",
+"a": "A 1988 marriage could fall on either side of August 3, 1988, so its status depends on which law governs.",
+"w": [
+"Correct: the result depends on the governing law.",
+"The marriage may be void under either code.",
+"Under the Civil Code a conviction was required.",
+"Both codes make it void, not voidable."
+]
+},
+"V-44": {
+"r": "A 1987 marriage is governed by the Civil Code. Art. 80(6) voided the marriage only if a party had been found guilty of killing the spouse.",
+"a": "Without a conviction, the 1987 marriage is not void on this ground, so \"regardless if he was convicted or not\" is false."
+},
+"V-45": {
+"r": "FC Art. 38(9) voids the marriage when one party, with the intention to marry the other, killed his or her own spouse or the other's spouse. Tolentino: neither a conspiracy nor a conviction is required.",
+"a": "A killed B intending to marry C. The marriage is void even though C was unaware and A was never convicted.",
+"w": [
+"The other party's good faith does not matter.",
+"The Family Code does not require a conviction.",
+"Correct: A's intention to marry C is enough.",
+"Art. 38 marriages are void, not voidable.",
+"Wrong, because choice C is correct."
+]
+},
+"V-46": {
+"r": "Under FC Art. 38(9), the killing must be done with the intention of marrying the particular person who becomes the other party.",
+"s": [
+"Without the intention to marry her, the element is missing, so the widow may validly marry him.",
+"This is the Art. 38(9) requirement as explained by Tolentino."
+]
+},
+"V-47": {
+"r": "A void marriage may be attacked collaterally and even after a party's death. A voidable marriage may be attacked only directly and only while both parties are alive.",
+"s": [
+"This states the first distinction correctly.",
+"It reverses the rule: it is the void marriage that may be attacked after death (Niñal v. Bayadog)."
+]
+},
+"V-48": {
+"r": "A.M. No. 02-11-10-SC says a nullity petition may be filed solely by the husband or wife, but there are exceptions.",
+"a": "The prior spouse in a bigamous marriage may also sue (Fujiki v. Marinay), and heirs may sue for pre-Family Code marriages or cases filed before March 15, 2003. The statement is not absolutely true."
+},
+"V-49": {
+"r": "Under A.M. No. 02-11-10-SC, a petition to declare a marriage void may be filed solely by the husband or the wife.",
+"a": "X is a stranger with no interest, so the petition will not prosper.",
+"w": [
+"Only the spouses (and, for bigamy, the prior spouse) may file a direct petition.",
+"Imprescriptibility does not give a stranger standing.",
+"Correct: only the husband or wife may file it.",
+"The Solicitor General does not file such petitions.",
+"Wrong, because choice C is correct."
+]
+},
+"V-50": {
+"r": "Although the Rule limits nullity petitions to the spouses, the spouse of a prior subsisting marriage may attack a bigamous subsequent marriage (Fujiki v. Marinay; Juliano-Llave v. Republic).",
+"a": "The first spouse may question the second marriage.",
+"w": [
+"Correct: the prior spouse's rights are directly injured.",
+"Creditors have no standing to file a direct petition.",
+"Children of the second marriage have no standing while both spouses live.",
+"The prior spouse is an exception."
+]
+},
+"V-51": {
+"r": "For marriages under the Family Code and petitions after March 15, 2003, only the husband or wife may file a direct petition for nullity. An heir may still raise the nullity collaterally in the estate settlement (Carlos v. Sandoval).",
+"a": "Z cannot file a direct petition, but he may assail the marriage in the settlement of X's estate.",
+"w": [
+"Only the spouses may file a direct petition under the Rule.",
+"Imprescriptibility does not give standing.",
+"Correct: no direct petition, but a collateral attack is possible.",
+"That is the rule for voidable marriages, not void ones.",
+"Wrong, because choice C is correct."
+]
+},
+"V-52": {
+"r": "A void marriage may be questioned by an heir whose rights are affected, even after a spouse's death (Niñal v. Bayadog). The \"spouses only\" Rule took effect March 15, 2003 and is prospective.",
+"a": "Sotero sued in 2002, before the Rule, and his legitime is affected. He has personality to sue.",
+"w": [
+"The Rule did not yet apply in 2002.",
+"A void marriage may be attacked even after a spouse's death.",
+"Correct: filed before the Rule, by an affected compulsory heir.",
+"The action is imprescriptible."
+]
+},
+"V-53": {
+"r": "FC Art. 34 requires at least five years of cohabitation free of legal impediment throughout (Niñal v. Bayadog).",
+"a": "Facundo was married to Petra until July 1, 1996, so the impediment-free period was only four years (1996 to 2000). With no license, the marriage is void.",
+"w": [
+"The impediment-free period was only four years.",
+"Correct: the Art. 34 exemption does not apply.",
+"Cohabitation while Facundo was still married does not count.",
+"The marriage is void, not voidable."
+]
+},
+"V-54": {
+"r": "Any interested party may collaterally attack a void marriage in a proceeding where its validity matters, even after a spouse's death (Niñal v. Bayadog; Carlos v. Sandoval).",
+"a": "Y, as X's brother, is an intestate heir whose share depends on the marriage's validity. He may intervene. The statement is true."
+},
+"V-55": {
+"r": "FC Art. 40: the nullity of a previous marriage may be invoked for remarriage only on the basis of a final judgment declaring it void. For other purposes, it may be proved in any proceeding where it matters.",
+"a": "A prior judgment is indispensable only for contracting a subsequent marriage.",
+"w": [
+"Nullity may be proved in the estate proceeding itself.",
+"Correct: Art. 40 applies to remarriage.",
+"Nullity may be proved in the filiation case itself.",
+"Nullity may be proved in the partition case itself.",
+"Wrong, because only B requires it."
+]
+},
+"V-56": {
+"r": "FC Art. 40: a party may remarry only after a final judgment declares the prior marriage void. A subsequent marriage without it is void (Domingo v. CA; Mercado v. Tan).",
+"a": "A married C without a judicial declaration that his marriage to B was void, so the A–C marriage is void.",
+"w": [
+"Correct: void under Art. 40.",
+"Non-compliance with Art. 40 makes it void, not voidable.",
+"This is Tolentino's view, which the Supreme Court rejected.",
+"Non-compliance has a civil consequence: the second marriage is void.",
+"Wrong, because choice A is correct."
+]
+},
+"V-57": {
+"r": "Church annulments have no civil effect. FC Art. 40 requires a final judicial declaration of nullity before remarriage, even for marriages before the Family Code (Atienza v. Brillantes).",
+"a": "Maria must first get a court to declare her marriage void before she can remarry.",
+"w": [
+"Church decrees have no civil effect.",
+"Art. 40 applies retroactively as a procedural rule.",
+"Correct: she needs a judicial declaration.",
+"Art. 36 also applies to marriages before the Family Code."
+]
+},
+"V-58": {
+"r": "FC Art. 40: the nullity of a prior marriage may be invoked for remarriage only on the basis of a final judgment declaring it void.",
+"a": "James's marriage to Ophelia was void, but he never got a judicial declaration. His marriage to Shirley is therefore void.",
+"w": [
+"He needed a judicial declaration first. (The first suggested answer chose this.)",
+"Correct: Art. 40 applies.",
+"A judicial declaration is required for remarriage.",
+"A void marriage cannot be validated by Mary's death."
+]
+},
+"V-59": {
+"r": "A marriage between first cousins is void even if valid abroad (Arts. 26, 38[1]). But a party must still obtain a judicial declaration of nullity (Art. 40) and comply with Art. 52 before remarrying (Art. 53).",
+"a": "B remarried without a judicial declaration that the first marriage was void, so the B–C marriage is void.",
+"w": [
+"Correct: void for non-compliance with Arts. 40 and 52–53.",
+"A judicial declaration is still required before remarriage.",
+"Non-compliance makes the marriage void, not voidable.",
+"The first marriage was void here because of Art. 38(1)."
+]
+},
+"V-60": {
+"r": "Pulido v. People: Art. 40 concerns the civil validity of a subsequent marriage. In a bigamy case, the accused may prove that the first marriage was void from the start.",
+"a": "X's marriage to his first cousin Y was void under Art. 38(1), so there was no valid first marriage. X is not liable for bigamy (though his marriage to Z is civilly void).",
+"w": [
+"Correct: the first marriage was void from the beginning.",
+"Good faith is not the reason; the first marriage was simply void.",
+"This was the pre-2021 view, abandoned by Pulido.",
+"The first marriage is void here despite its validity in Los Angeles."
+]
+},
+"V-61": {
+"r": "Pulido v. People: a void marriage is void from the beginning, not valid until declared void. The accused may raise its nullity as a defense to bigamy.",
+"a": "The statement says a void marriage is deemed valid until declared void. That is wrong after Pulido, so the statement is false."
+},
+"V-62": {
+"r": "Pulido v. People: in a bigamy case, the accused may raise the void nature of the first marriage, or of the second for reasons other than bigamy, without a prior judicial declaration.",
+"a": "If the first marriage lacked a license, or the second lacked a ceremony, an element of bigamy fails. JR has a valid defense.",
+"w": [
+"Art. 40 concerns remarriage, not the elements of bigamy.",
+"Correct: Pulido allows the defense.",
+"A second marriage void for bigamy is not conclusive; JR can show other grounds.",
+"The defense does not depend on when the first marriage was celebrated."
+]
+},
+"V-63": {
+"r": "Tenebro v. CA: the nullity of the second marriage is not per se a defense to bigamy, because the second marriage is always void for being bigamous.",
+"a": "The statement is true. \"Not per se\" leaves room for a second marriage void on some other ground (Pulido)."
+},
+"V-64": {
+"r": "An action to annul the second marriage may be a prejudicial question in a bigamy case when the accused's consent to it was vitiated by force or intimidation (Merced v. Diez; Zapanta v. Montesa).",
+"a": "Only annulment of the second marriage can be prejudicial.",
+"w": [
+"Legal separation does not affect the marriage bond.",
+"A voidable first marriage is valid until annulled.",
+"Correct: forced consent means the second marriage was not voluntarily contracted.",
+"Nullity of the second marriage for psychological incapacity is no defense (Tenebro).",
+"Wrong, because choice C may be prejudicial."
+]
+},
+"V-65": {
+"r": "Morigo v. People: if no marriage ceremony was performed at all, there is no first marriage to speak of, and no judicial declaration of nullity is needed. Pulido v. People extends this to every first marriage void from the beginning.",
+"a": "A valid prior marriage is an element of bigamy. With no ceremony, that element is missing, so the spouse is not liable for bigamy."
+},
+"V-66": {
+"r": "Pulido v. People (as Atty. Uribe reads it): bigamy requires that the second marriage have all the essential requisites, so that it would be valid but for the first marriage.",
+"a": "A second marriage without a license would be void anyway, so that element fails and there is no bigamy. (Debatable: Santiago v. People refused to let an accused who knowingly married without a license use that to escape conviction.)"
+},
+"V-67": {
+"r": "A marriage may be void even when every essential (Art. 2) and formal (Art. 3) requisite is present.",
+"a": "Examples are psychological incapacity (Art. 36), incest (Art. 37), public-policy impediments (Art. 38), remarriage without a judicial declaration (Art. 40), bigamy outside Art. 41 (Art. 35[4]), bad faith of both parties (Art. 44), and non-compliance with Art. 52 (Art. 53). The statement is false."
+},
+"V-68": {
+"r": "FC Art. 41 requires four consecutive years of absence, or two years if there was danger of death under Civil Code Art. 391. The period is mandatory.",
+"s": [
+"This is the second sentence of Art. 41.",
+"The present spouse's good-faith belief cannot shorten the period (Tolentino)."
+]
+},
+"V-69": {
+"r": "FC Art. 41, par. 2: to remarry, the present spouse must institute a summary proceeding for the declaration of presumptive death of the absentee (governed by Arts. 238–253).",
+"a": "Unlike the Civil Code, the Family Code requires a judicial declaration whatever the length of the absence.",
+"w": [
+"An affidavit is not enough; a court declaration is required.",
+"Correct: Art. 41, par. 2.",
+"No length of absence dispenses with the court proceeding.",
+"The law calls for a summary proceeding, not an ordinary action.",
+"Wrong, because choice B is correct."
+]
+},
+"V-70": {
+"r": "FC Art. 41 requires (1) four years of absence, or two with danger of death, (2) a well-founded belief that the absentee is dead, and (3) a summary proceeding. The belief must come from diligent and reasonable efforts to locate the absentee (Republic v. Cantor).",
+"a": "W only asked relatives, friends and neighbors and checked some hospitals. She never went to the police or the media. That passive search is not enough, so the petition should be denied.",
+"w": [
+"Four years of absence alone does not prove a well-founded belief.",
+"A sincere belief is not enough; it must come from a diligent search.",
+"Correct: her search was not diligent enough (Cantor; Nolasco; Fenol).",
+"The seven-year period of Civil Code Art. 390 does not apply to remarriage.",
+"Wrong, because choice C is correct."
+]
+},
+"V-71": {
+"r": "Under FC Art. 247, judgments in summary proceedings are immediately final and executory; the State's remedy is certiorari under Rule 65. A declaration of presumptive death under Art. 41 is available only for the purpose of remarriage.",
+"s": [
+"This is Art. 247 as applied in Republic v. Bermudez-Lorino and Republic v. Cantor.",
+"Without an intention to remarry, there is no Art. 41 petition (Tadeo-Matias v. Republic)."
+]
+},
+"V-72": {
+"r": "FC Art. 44: if both spouses of the subsequent marriage acted in bad faith, the marriage is void from the beginning, even with a judicial declaration of presumptive death.",
+"a": "The 1989 marriage is governed by the Family Code. Even if A obtained a declaration, the marriage is void if both A and C acted in bad faith.",
+"w": [
+"Bad faith of both parties voids the marriage despite the declaration.",
+"A judicial declaration is indispensable under Art. 41, par. 2.",
+"Bad faith of only one party does not void a marriage contracted with a declaration.",
+"Correct: Art. 44.",
+"Wrong, because choice D is correct."
+]
+},
+"V-73": {
+"r": "FC Art. 41: even when the absentee disappeared in danger of death, the present spouse must obtain a judicial declaration of presumptive death before remarrying.",
+"a": "The facts mention no court proceeding, so Eli remarried without a declaration. The marriage is bigamous and void (Art. 35[4]).",
+"w": [
+"The required absence was met, but Eli still needed a judicial declaration.",
+"Correct: no judicial declaration, so the marriage is bigamous.",
+"Reappearance terminates a valid Art. 41 marriage; it does not make a marriage voidable.",
+"The seven-year presumption does not replace the judicial declaration."
+]
+},
+"V-74": {
+"r": "A foreign divorce obtained by a Filipino against a Filipino spouse is not recognized (Civil Code Art. 15; Tenchavez v. Escaño). Art. 26(2) applies only to mixed marriages.",
+"a": "Lulu stayed married to Sonny. She remarried after about three years, knew of the divorce, and had no judicial declaration of presumptive death. Her marriage to Tirso is bigamous and void.",
+"w": [
+"A divorce between two Filipinos does not capacitate either to remarry.",
+"Absence alone does not authorize remarriage; Art. 41 was not complied with.",
+"Correct: Lulu was still validly married to Sonny.",
+"A void marriage is not validated by the first spouse's later death."
+]
+},
+"V-75": {
+"r": "Atty. Uribe: a subsequent marriage contracted after a final judicial declaration of presumptive death is valid until an affidavit of reappearance is recorded (Art. 42). It is void only if both spouses acted in bad faith (Art. 44).",
+"a": "A obtained a final declaration, so the A–C marriage is valid, unless C also knew B was alive. (Debatable: Tolentino would call it bigamous, and Santos v. Santos allows the declaration to be set aside for fraud.)",
+"w": [
+"Correct: Atty. Uribe's answer.",
+"A marriage under Art. 41 is not among the voidable marriages in Art. 45.",
+"Under Art. 44, both A and C must be in bad faith for the marriage to be void. (Tolentino's view.)",
+"B's reappearance, once recorded, terminates the marriage (Art. 42), and both parties' bad faith voids it."
+]
+},
+"V-76": {
+"r": "FC Art. 42: the subsequent marriage ends only when the sworn statement of reappearance is recorded. Art. 43(1): children conceived before that termination are legitimate.",
+"a": "No affidavit has been recorded, so the A–C marriage still exists. The child was conceived during it and is legitimate.",
+"w": [
+"Correct: the child was conceived before termination.",
+"Physical reappearance does not end the marriage.",
+"The marriage ends only on recording, not automatically on return.",
+"What matters is conception before termination, not birth before reappearance.",
+"Wrong, because choice A is correct."
+]
+},
+"V-77": {
+"r": "FC Art. 44: if both spouses of the subsequent marriage acted in bad faith, the marriage is void from the beginning.",
+"a": "This applies even if there was a judicial declaration of presumptive death and all requisites are present. The statement is true."
+},
+"V-78": {
+"r": "FC Art. 41: besides the required absence and a well-founded belief, the present spouse must obtain a judicial declaration of presumptive death before remarrying.",
+"a": "Lita married Jaime without any court proceeding. No length of absence makes up for that, so the marriage is void.",
+"w": [
+"Disappearance does not dissolve a marriage.",
+"Presumption of death for other purposes does not authorize remarriage.",
+"Correct: absence alone, however long, is not enough.",
+"The conclusion is right, but it states a consequence, not the ground of nullity."
+]
+},
+"V-79": {
+"r": "The certificate of legal capacity (Art. 21) relates to the issuance of the license; its absence is at most an irregularity. Under Art. 42, the subsequent marriage ends when the affidavit of reappearance is recorded.",
+"s": [
+"The marriage stays valid if a license was issued and the parties had capacity (cf. Garcia v. Recio).",
+"Mere reappearance does not terminate the marriage; the recording does (SSS v. Vda. de Bailon)."
+]
+},
+"V-80": {
+"r": "FC Art. 42: the subsequent marriage is terminated by recording the sworn statement of reappearance, which any interested person may file with notice to the spouses of the subsequent marriage.",
+"s": [
+"Mere reappearance, even if known, does not terminate the marriage (SSS v. Vda. de Bailon).",
+"This is Art. 42, par. 2."
+]
+},
+"V-81": {
+"r": "Under the Family Code, a marriage contracted under Art. 41 is valid until terminated under Art. 42. Art. 43(1) makes children conceived before termination legitimate.",
+"s": [
+"It was voidable under the Civil Code, but it is not among the Art. 45 grounds now.",
+"This is Art. 43(1)."
+]
+},
+"V-82": {
+"r": "FC Art. 42 ends the subsequent marriage only upon recording of the sworn statement of reappearance. Art. 43(1) makes children conceived before termination legitimate.",
+"a": "A child conceived after physical reappearance but before recording is legitimate, so the statement is false. (The compiled samplex keyed this True, which is incorrect.)"
+},
+"V-83": {
+"r": "FC Art. 43(2) forfeits the bad-faith spouse's share in the net profits in favor of the common children; if none, the guilty spouse's children by a previous marriage; and if none, the innocent spouse. Art. 43(3) revokes donations to a bad-faith donee by operation of law.",
+"s": [
+"It reverses the order: the common children come first, not the innocent spouse.",
+"This is Art. 43(3) word for word."
+]
+},
+"V-84": {
+"r": "FC Art. 44 voids the marriage only if both spouses acted in bad faith. When only one did, Art. 43 penalizes that spouse after termination.",
+"a": "Only C acted in bad faith, so the marriage was valid until B's affidavit was recorded. C loses the donation (Art. 43[3]) and the insurance designation may be revoked (Art. 43[4]).",
+"w": [
+"Art. 44 needs bad faith of both spouses.",
+"Correct: Art. 43(3) and (4).",
+"Donations to a bad-faith donee are revoked by operation of law.",
+"C is disqualified from both testate and intestate succession (Art. 43[5]).",
+"Wrong, because choice B is correct."
+]
+},
+"V-85": {
+"r": "FC Art. 44 revokes donations and testamentary dispositions by operation of law. Art. 46(1) counts as fraud only the non-disclosure of a conviction for a crime involving moral turpitude.",
+"s": [
+"They are revoked by operation of law; no act of either spouse is needed.",
+"It omits \"involving moral turpitude.\""
+]
+},
+"V-86": {
+"r": "FC Art. 44: if both spouses of the subsequent marriage acted in bad faith, the marriage is void from the beginning, and donations and testamentary dispositions between them are revoked by operation of law.",
+"a": "Both A and C knew B was alive in Cebu. The declaration of presumptive death does not save the marriage.",
+"w": [
+"Only a good-faith Art. 41 marriage stays valid until recording.",
+"Art. 41 marriages are not voidable.",
+"A declaration does not help when both parties were in bad faith.",
+"Correct: Art. 44.",
+"Wrong, because choice D is correct."
+]
+},
+"V-87": {
+"r": "FC Art. 50 applies the effects of Arts. 43(2)–(5) and 44 to marriages void under Art. 40 or annulled under Art. 45, and requires notice to all creditors in the liquidation.",
+"s": [
+"This is Art. 50, par. 1 (Diño v. Diño; Valdes v. RTC).",
+"This is Art. 50, par. 3."
+]
+},
+"V-88": {
+"r": "Diño v. Diño: Art. 50 and the rule that the decree issues only after liquidation apply only to marriages void under Art. 40 or annulled under Art. 45. A marriage void under Art. 36 is governed by co-ownership under Art. 147 or 148.",
+"a": "The marriage was void under Art. 36, so the decree should issue on finality of the judgment without waiting for liquidation. Grant the motion.",
+"w": [
+"Correct: Art. 50 does not apply to Art. 36 cases.",
+"Art. 50 covers only Art. 40 and Art. 45 cases.",
+"An Art. 36 marriage never produced an absolute community.",
+"There is property to liquidate, but under the co-ownership rules of Art. 147."
+]
+},
+"V-89": {
+"r": "FC Art. 51: the presumptive legitimes of the common children are computed as of the date of the final judgment of the trial court.",
+"a": "The answer is the date of the trial court's final judgment.",
+"w": [
+"The law fixes the date of final judgment, not celebration.",
+"The law fixes the date of final judgment, not filing.",
+"Correct: Art. 51.",
+"Art. 51 does not use the date of death.",
+"Wrong, because choice C is correct."
+]
+},
+"V-90": {
+"r": "FC Art. 52: unrecorded judgments and partitions do not affect third persons. Art. 53: a spouse who remarries without complying with Art. 52 contracts a void marriage.",
+"s": [
+"They are not void; they simply do not bind third persons.",
+"This is Art. 53 (and the void marriage of Art. 35[6])."
+]
+},
+"V-91": {
+"r": "FC Arts. 52–53 apply only when the former marriage ended by annulment or judicial declaration of nullity, not by death. A surviving spouse who remarries without liquidating is penalized by a mandatory separation of property (Arts. 103, 130).",
+"a": "The first marriage ended by death, so the subsequent marriage is valid. The heirs are wrong."
+},
+"V-92": {
+"r": "As a rule, children conceived and born outside a valid marriage are illegitimate (Art. 165). Art. 54 makes exceptions.",
+"a": "Children of an Art. 36 marriage conceived or born before the judgment becomes final, and children of an Art. 53 marriage, are legitimate though born of void marriages. The statement is false."
+},
+"V-93": {
+"r": "FC Art. 54: children conceived or born before the judgment of nullity under Art. 36 becomes final are legitimate.",
+"a": "A child conceived during an Art. 36 marriage but born after the decree is legitimate, so the statement is false."
+},
+"V-94": {
+"r": "FC Art. 54: children conceived or born before the judgment of annulment or of nullity under Art. 36 becomes final and executory are legitimate.",
+"a": "Any child conceived or born before promulgation is necessarily conceived or born before finality, so the statement is true."
+},
+"V-95": {
+"r": "Legitimacy depends on conception or birth during the marriage (Arts. 164, 168). Art. 54 also protects children of annulled, Art. 36 and Art. 53 marriages.",
+"a": "A child conceived during the marriage but born after the husband's death is legitimate. \"May be\" makes the statement true. (One samplex transcription keyed False, which is incorrect.)"
+},
+"V-96": {
+"r": "FC Art. 54 makes legitimate (1) children conceived or born before an Art. 36 judgment becomes final and (2) children of a subsequent marriage under Art. 53.",
+"s": [
+"Art. 54 says such children \"shall likewise be legitimate.\"",
+"This is Art. 54, first sentence."
+]
+}
+}
