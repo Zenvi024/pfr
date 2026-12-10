@@ -170,7 +170,7 @@ def polish(src, chapter):
         topic = H.unescape(topic).strip().strip('()').strip()
         topic = re.sub(r'^on\s+', '', topic)
         summ = 'Commentary (Tolentino)' + (f' {topic}' if topic.startswith('and ') else f': {topic}' if topic else '')
-        return f'<details class="comm"><summary>{H.escape(summ)}</summary><div class="commb">{inner}</div></details>'
+        return f'<details class="comm tolc"><summary>{H.escape(summ)}</summary><div class="commb">{inner}</div></details>'
     src = re.sub(r'<aside class="note tol( tn)?">(.*?)</aside>', tol, src, flags=re.S)
 
     # single Q&A boxes: folded "Try it" panels, answer hidden until asked
@@ -184,7 +184,15 @@ def polish(src, chapter):
         if src_m:
             tag = f' <span>· {(src_m.group(1) or src_m.group(2)) + " bar" if (src_m.group(1) or src_m.group(2)) else "recit"}</span>'
         rest = re.sub(r'^\s*<p class="a">\s*<strong>\s*(?:Answer|Suggested answer)\s*:?\s*</strong>\s*:?\s*', '<p class="a">', rest.strip())
-        return f'<details class="try"><summary>Try it{tag}</summary><div class="tq">{qh}</div><button type="button" class="reveal">Show answer</button><div class="ta">{rest}</div></details>'
+        # a short preview of the question, so stacked panels can be told apart while closed
+        pt = H.unescape(re.sub(r'<[^>]+>', '', qh)).strip()
+        lab = re.match(r'^[^.?!:]{0,70}:\s+', pt)
+        if lab and not re.search(r'\b(is|are|was|were|has|had|may|can|will|did)\b', lab.group(0)):
+            pt = pt[lab.end():]
+        if len(pt) > 95:
+            pt = pt[:95].rsplit(' ', 1)[0].rstrip(',;:') + '…'
+        prev = f'<span class="tprev">{H.escape(pt)}</span>' if pt else ''
+        return f'<details class="try"><summary><b class="tlab">Try it{tag}</b>{prev}</summary><div class="tq">{qh}</div><button type="button" class="reveal">Show answer</button><div class="ta">{rest}</div></details>'
     src = re.sub(r'<div class="ex">(.*?)</div>', tryit, src, flags=re.S)
 
     # old Civil Code text pasted into the Family Code chapters folds away (the ⇄ Compare dropdown has it in full)

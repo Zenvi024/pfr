@@ -78,3 +78,20 @@
 .rv .commb strong.tl-sub{display:block;margin:0 0 5px;font-size:.97em}
 .rv .commb>:last-child,.rv .commb .tl-sec>:last-child{margin-bottom:0}
 .rv p.intro{font-size:1.03em;line-height:1.68;margin:8px 0 14px;color:var(--ink)}
+/* Tolentino commentary: green, like the old Tolentino notes */
+.rv details.comm.tolc{background:var(--good-soft);border-left:3px solid var(--good);border-radius:0 8px 8px 0;padding:7px 14px 8px;color:var(--ink)}
+.rv details.comm.tolc>summary{color:var(--good);font-weight:600}
+.rv details.comm.tolc>summary::before{border-color:color-mix(in srgb,var(--good) 45%,transparent);color:var(--good)}
+.rv details.comm.tolc>summary:hover{color:var(--good)}
+.rv details.comm.tolc[open]{padding-bottom:12px}
+.rv details.comm.tolc .commb{color:var(--ink)}
+/* quiz traps as written: give the prose room */
+.rv .note.trap:not(.tp){padding:11px 15px;line-height:1.65}
+/* the sticky section bar takes the same width as the text below it (its ch was measured at the 15px body size, not the reviewer's 1rem) */
+.rstick{font-size:1rem}
+.rstick-in{font-size:calc(15px*var(--rs,1))}
+.rv details.try>summary .tlab{font-weight:600;white-space:nowrap;margin-right:8px}
+.rv details.try>summary .tlab span{font-weight:400;color:var(--muted)}
+.rv details.try>summary .tprev{font-weight:400;color:var(--muted)}
+.rv details.try[open]>summary .tprev{display:none}
+.rv details.try>summary .tprev,.rv details.try>summary .tprev *{pointer-events:none}

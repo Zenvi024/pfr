@@ -82,7 +82,8 @@ for o in data:
 rev_files = sorted(glob.glob(os.path.join(A.data, 'reviewer', '*.html')))
 rev_trp = {f: structure_traps(open(f).read()) for f in rev_files}
 # Tolentino and professor notes laid out for reading (tol.py); the summary sheets keep working from rev_trp
-rev_src = {f: structure_notes(rev_trp[f], cfg.get('profLabel', 'Professor')) for f in rev_files}
+# the reviewer shows quiz traps as written (prose); traps.py's bullet layout is kept only for the summary sheets
+rev_src = {f: structure_notes(open(f).read(), cfg.get('profLabel', 'Professor')) for f in rev_files}
 # written practice items (Q&A boxes, drills) leave the reviewer for the Quiz tab's "Written problems" (probs.py)
 probs = {}
 for f in rev_files:

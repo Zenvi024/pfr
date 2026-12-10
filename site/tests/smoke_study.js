@@ -1,4 +1,4 @@
-// Study tools: quiz-trap layout, reading settings, highlighter + notes, NCC vs FC comparison, summary sheets.
+// Study tools: quiz traps (prose), reading settings, highlighter + notes, NCC vs FC comparison, summary sheets.
 // NODE_PATH=$(npm root -g) CHROMIUM=/opt/pw-browsers/chromium node tests/smoke_study.js
 const {chromium}=require('playwright');const path=require('path');
 const URL='file://'+path.resolve(__dirname,'../build/site.html');
@@ -10,7 +10,7 @@ for(const [w,scheme] of [[400,'light'],[1280,'dark']]){
   await p.goto(URL);await p.click('#tabRev');
   // quiz traps
   const tr=await p.evaluate(()=>({n:document.querySelectorAll('#rcontent .note.trap.tp').length,all:document.querySelectorAll('#rcontent .note.trap').length,vd:document.querySelectorAll('#rcontent .tp .vd.no').length,li:document.querySelectorAll('#rcontent .tp-list>li').length}));
-  ok(tr.n===tr.all&&tr.n>=150,`${w}: every trap note restructured (${tr.n}/${tr.all})`);ok(tr.vd>100&&tr.li>300,`${w}: verdict badges ${tr.vd}, claim bullets ${tr.li}`);
+  ok(tr.n===0&&tr.all>=150,`${w}: quiz traps shown as written prose (${tr.all} boxes, ${tr.n} restructured)`);
   // Tolentino notes: header, lead, numbered lists, his-view tags; text kept
   const tn=await p.evaluate(()=>{const C=[...document.querySelectorAll('#rcontent details.comm')].filter(d=>/^Commentary \(Tolentino\)/.test(d.querySelector('summary').textContent));return {n:C.length,closed:C.filter(d=>!d.open).length,left:document.querySelectorAll('#rcontent aside.note.tol').length,ol:document.querySelectorAll('#rcontent .commb ol.tl-enum').length,view:document.querySelectorAll('#rcontent .commb .tl-view').length,
     ex:(()=>{const el=C.find(n=>n.textContent.includes('valid where celebrated is valid everywhere'));return el&&el.querySelectorAll('ol.tl-enum>li').length})(),
