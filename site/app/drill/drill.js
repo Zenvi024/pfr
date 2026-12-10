@@ -290,7 +290,7 @@ function renderGrid(){
 }
 
 /* ---- tab wiring ---- */
-const TABS = { quiz: ["quizTab", "tabQuiz"], rev: ["revTab", "tabRev"], drill: ["drillTab", "tabDrill"], vid: ["vidTab", "tabVid"] };
+const TABS = { quiz: ["quizTab", "tabQuiz"], rev: ["revTab", "tabRev"], drill: ["drillTab", "tabDrill"], mock: ["mockTab", "tabMock"], vid: ["vidTab", "tabVid"] };
 setTab = function(tab){
   if (!TABS[tab] || !$(TABS[tab][0]) || ($(TABS[tab][1]) && $(TABS[tab][1]).hidden)) tab = "quiz";
   for (const [k, [pane, btn]] of Object.entries(TABS)) {

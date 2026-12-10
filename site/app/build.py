@@ -120,6 +120,28 @@ for v in vids:
     v['cues'] = vtt_cues(os.path.join(os.path.dirname(os.path.abspath(A.out)), v.pop('vtt')))
 t = t.replace('__VIDEOCSS__', open(os.path.join(vd, 'video.css')).read()).replace('__VIDEOHTML__', open(os.path.join(vd, 'video.html')).read())
 t = t.replace('__VIDEOJS__', open(os.path.join(vd, 'video.js')).read().replace('__VIDEOS__', J(vids)))
+# Mock exam: the situationers in data/mock/*.json plus the Bar/QuAMTO quiz items recast as essay problems
+# (facts as the problem; the keyed choice as the short answer, then the explanation with choice-by-choice talk removed).
+CHOICE_TALK = re.compile(r'\((?:[a-e])\)|\b[Cc]hoices?\b|\boption [A-E]\b|\bsuggested answer marked\b|\bsource (?:version )?keyed\b')
+mock = []
+for f in sorted(glob.glob(os.path.join(A.data, 'mock', '*.json'))):
+    for x in json.load(open(f)):
+        d = 'NCC' if x['topic'] in NCC_TOPICS else 'FC'
+        k = 'new' if x['src'].startswith('New') else 'sit'
+        mock.append({'i': x['id'], 't': x['topic'], 'k': k, 'src': x['src'], 'q': mark_text(x['q'], d, codal), 'a': [mark_text(p, d, codal) for p in x['a']]})
+for o in data:
+    if not re.search(r'QuAMTO|Bar', o['s']) or o['y'] != 'mcq': continue
+    plain_q = re.sub('\ue000[^\ue001]*\ue001([^\ue002]*)\ue002', r'\1', o['q'])
+    if len(plain_q) < 140 or re.search(r'except|which of the following|all of the following|following (?:is|are)|_{3,}', plain_q, re.I): continue
+    ans = o['c'][o['a']]
+    if re.search(r'none of the|all of the|\bboth\b|\bneither\b', re.sub('\ue000[^\ue001]*\ue001([^\ue002]*)\ue002', r'\1', ans), re.I): continue
+    body = [o['x']['r'], o['x']['a']] if o.get('x') and o['x'].get('r') and o['x'].get('a') else [o['e']]
+    body = [' '.join(s for s in re.split(r'(?<=[.!?])\s+(?=[A-Z(])', p) if not CHOICE_TALK.search(s)) for p in body]
+    src = re.sub(r'\s*\[[^\]]*\]', '', o['s'].split(';')[0]).strip().replace(' - ', ', ').replace(' – ', ', ')
+    mock.append({'i': 'B' + o['i'], 't': o['t'], 'k': 'bar', 'src': src, 'q': o['q'], 'a': [ans.rstrip('.') + '.'] + [p for p in body if p.strip()]})
+md = os.path.join(here, 'mock')
+t = t.replace('__MOCKCSS__', open(os.path.join(md, 'mock.css')).read()).replace('__MOCKHTML__', open(os.path.join(md, 'mock.html')).read())
+t = t.replace('__MOCKJS__', open(os.path.join(md, 'mock.js')).read().replace('__MOCK__', J(mock)))
 t = t.replace('__VIZCSS__', open(os.path.join(here, 'viz.css')).read()).replace('__VIZJS__', open(os.path.join(here, 'viz.js')).read())
 t = t.replace('__STUDYCSS__', open(os.path.join(here, 'study.css')).read()).replace('__STUDYHTML__', open(os.path.join(here, 'study.html')).read())
 t = t.replace('__STUDYJS__', open(os.path.join(here, 'study.js')).read()).replace('__SHEETS__', sheets).replace('__PROBS__', probs_html)
@@ -131,4 +153,4 @@ assert '__' not in ''.join(s for s in ['__CONFIG__', '__DATA__', '__REVIEWER__']
 os.makedirs(os.path.dirname(os.path.abspath(A.out)), exist_ok=True)
 open(A.out, 'w').write(t)
 nlinks = rev.count('class="cref"') + sum(json.dumps(o, ensure_ascii=False).count('\ue000') for o in data)
-print(f'wrote {A.out}: {len(t):,} bytes · {len(codal)} provisions, {nlinks} article links · {len(data)} questions · {len(cl)} cloze · {len(al)} alter · {len(gr)} grids · {len(vids)} videos')
+print(f'wrote {A.out}: {len(t):,} bytes · {len(codal)} provisions, {nlinks} article links · {len(data)} questions · {len(mock)} mock problems · {len(cl)} cloze · {len(al)} alter · {len(gr)} grids · {len(vids)} videos')

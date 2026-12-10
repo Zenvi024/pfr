@@ -114,7 +114,7 @@ input[type=search]{font:inherit;padding:8px 10px;border-radius:7px;border:1px so
 footer{color:var(--muted);font-size:.8rem}
 
 .top{max-width:780px;margin:0 auto;padding-inline:16px;padding-block:28px 0;display:flex;flex-direction:column;gap:18px}
-body.rev .top,body.vid .top{max-width:1180px}
+body.rev .top,body.vid .top,body.mock .top{max-width:1180px}
 @media(min-width:760px){.top{display:grid;grid-template-columns:auto minmax(260px,1fr);column-gap:28px;row-gap:16px;align-items:end}.top>*{grid-column:1/-1}.top>header{grid-column:1;grid-row:1}.top>.gsrow{grid-column:2;grid-row:1;padding-bottom:4px}}
 .wrap{padding-block:22px 64px}
 .tabs{display:flex;gap:4px;border-bottom:1px solid var(--line)}
@@ -338,6 +338,7 @@ __VIZCSS__
 
 __DRILLCSS__
 __VIDEOCSS__
+__MOCKCSS__
 __STUDYCSS__
 @media (prefers-reduced-motion: reduce){*{transition:none!important}}
 </style>
@@ -357,6 +358,7 @@ __STUDYCSS__
     <button role="tab" id="tabQuiz" aria-selected="true" data-tab="quiz">Quiz bank</button>
     <button role="tab" id="tabRev" aria-selected="false" data-tab="rev">Reviewer</button>
     <button role="tab" id="tabDrill" aria-selected="false" data-tab="drill">Drill <span class="dueBadge" hidden></span></button>
+    <button role="tab" id="tabMock" aria-selected="false" data-tab="mock">Mock exam</button>
     <button role="tab" id="tabVid" aria-selected="false" data-tab="vid">Videos</button>
   </nav>
 </div>
@@ -458,6 +460,7 @@ __STUDYCSS__
   <footer>__FOOTER__</footer>
 </div>
 __DRILLHTML__
+__MOCKHTML__
 __VIDEOHTML__
 <div class="rwrap" id="revTab" hidden>
   <aside class="rside" id="rside">
@@ -1054,4 +1057,5 @@ setTab(store.get("pfr_tab","quiz"));
 __STUDYJS__
 __DRILLJS__
 __VIDEOJS__
+__MOCKJS__
 </script>

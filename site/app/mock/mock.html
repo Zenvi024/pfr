@@ -1,0 +1,84 @@
+<div class="wrap mwrap" id="mockTab" hidden>
+  <!-- SETUP -->
+  <section id="mSetup" class="panel" aria-labelledby="mSetupH">
+    <div>
+      <h2 id="mSetupH">Mock exam</h2>
+      <p class="mlede">One problem at a time, against the clock. Write your answer in essay form; when time runs out (or when you're done), the model answer appears next to yours.</p>
+    </div>
+    <div>
+      <div class="lbl">Problems from</div>
+      <div class="row" id="mKinds"></div>
+    </div>
+    <div>
+      <div class="lbl">Topics <button class="mlink" id="mAllT">All</button> · <button class="mlink" id="mNoT">None</button></div>
+      <div class="topics" id="mTopics"></div>
+    </div>
+    <div class="grid2">
+      <div>
+        <div class="lbl">Time per problem</div>
+        <div class="row" id="mMins"></div>
+      </div>
+      <div>
+        <div class="lbl">Problems per sitting</div>
+        <div class="row" id="mNum"></div>
+      </div>
+    </div>
+    <label class="chip" for="mFresh"><input type="checkbox" id="mFresh"><span>Skip problems I've already answered <em id="mDoneCt"></em></span></label>
+    <div class="startbar">
+      <div class="count"><span id="mPoolCt">0</span> problems in this selection</div>
+      <div class="row">
+        <button class="ghost" id="mHistBtn">My past answers</button>
+        <button class="primary" id="mStart">Start</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ONE PROBLEM -->
+  <section id="mRun" class="panel" hidden aria-labelledby="mQno">
+    <div class="mhead">
+      <span class="qnum" id="mQno"></span>
+      <div class="mclock" id="mClock" role="timer" aria-live="off">
+        <svg viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="15.5" class="mtrack"/><circle cx="18" cy="18" r="15.5" class="mring" id="mRing"/></svg>
+        <span id="mTime">5:00</span>
+      </div>
+      <span class="mbtns">
+        <button class="ghost" id="mPause" aria-pressed="false">Pause</button>
+        <button class="ghost" id="mQuit" title="Back to the set-up screen">End sitting</button>
+      </span>
+    </div>
+    <div class="prog"><i id="mProg" style="width:0"></i></div>
+    <div class="tags" id="mTags"></div>
+    <div class="mprob" id="mProb"></div>
+    <div class="mgrid" id="mGrid">
+      <div class="mmine">
+        <div class="mcaption"><span>Your answer</span><span class="tiny" id="mWords">0 words</span></div>
+        <textarea id="mText" spellcheck="true" aria-label="Your answer" placeholder="Answer first (Yes / No / It depends), then the rule, then apply it to the facts, then conclude."></textarea>
+        <div class="mpaused" id="mPausedMsg" hidden>Paused. The problem and your answer are hidden until you resume.</div>
+      </div>
+      <div class="mmodel" id="mModel" hidden>
+        <div class="mcaption"><span>Model answer</span><span class="tiny" id="mSrc"></span></div>
+        <div class="mans" id="mAns"></div>
+      </div>
+    </div>
+    <div class="mbar" id="mBarWrite">
+      <span class="tiny" id="mHint">Ctrl/⌘ + Enter shows the answer early.</span>
+      <button class="primary" id="mReveal">I'm done: show the answer</button>
+    </div>
+    <div class="mbar" id="mBarGrade" hidden>
+      <span class="mgq">How did you do?</span>
+      <span class="row" id="mGrades">
+        <button class="ghost" data-g="2">Got the answer and the rule</button>
+        <button class="ghost" data-g="1">Partly</button>
+        <button class="ghost" data-g="0">Missed it</button>
+      </span>
+      <button class="primary" id="mNext">Next problem</button>
+    </div>
+  </section>
+
+  <!-- SUMMARY / HISTORY -->
+  <section id="mDone" class="panel" hidden aria-labelledby="mDoneH">
+    <h2 id="mDoneH">Sitting finished</h2>
+    <div id="mSum"></div>
+    <div class="startbar"><span></span><div class="row"><button class="ghost" id="mBack">Set up another sitting</button></div></div>
+  </section>
+</div>

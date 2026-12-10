@@ -1,0 +1,764 @@
+[
+ {
+  "id": "M-1",
+  "topic": "laws",
+  "src": "Recit",
+  "q": "A law is silent on when it takes effect. It appears in the issue of the Official Gazette dated October 4, 2026, but that issue is released to the public only on October 20, 2026. When does the law take effect?",
+  "a": [
+   "The law takes effect on November 4, 2026, fifteen days after October 20, 2026, the date the Gazette issue was actually released.",
+   "Under Art. 2 of the Civil Code, as amended by E.O. 200, a law takes effect after fifteen days following the completion of its publication in the Official Gazette or in a newspaper of general circulation, unless it provides otherwise. Publication is complete only when the public can actually read the law, so the reckoning point is the date of release, not the date printed on the issue (Tañada v. Tuvera).",
+   "Here the law was silent, so the fifteen-day rule applies. Counting from the October 20 release, and excluding the first day, the law takes effect on November 4, 2026. If the facts gave only the date on the issue, I would answer that the law takes effect fifteen days after the issue is actually circulated, which may be later than the printed date."
+  ]
+ },
+ {
+  "id": "M-2",
+  "topic": "laws",
+  "src": "Recit",
+  "q": "Congress passes a law that benefits an accused in a pending case. Another law, passed after a man died, gives his illegitimate children successional rights that the law in force at his death did not give them. Does a law always apply retroactively when it is favourable to someone?",
+  "a": [
+   "No. A favourable law does not automatically apply retroactively when retroactivity would impair vested rights.",
+   "Laws have no retroactive effect unless the contrary is provided (Art. 4). Penal laws favourable to the accused are an exception (RPC 22), but even a law that expressly provides for retroactivity cannot impair vested or acquired rights. In Uson v. Del Rosario, the Civil Code's new successional rights for illegitimate children could not apply to an estate whose rights had already vested in the widow when the husband died in 1945, before the Code took effect. The same principle applies to executive acts: in Trillanes IV v. Medialdea (2024), revoking an amnesty already granted operated like an ex post facto measure against rights that had vested.",
+   "So the accused may invoke the favourable penal law, but the illegitimate children cannot invoke the new law against the heirs whose rights vested at the decedent's death."
+  ]
+ },
+ {
+  "id": "M-3",
+  "topic": "laws",
+  "src": "Uribe midterm (suggested answer)",
+  "q": "A married B. During that marriage, A married C. A complaint for bigamy is filed against A. At that time, a civil action for the annulment of one of A's marriages is pending. A moves to suspend the criminal case on the ground of a prejudicial question. Should the motion be granted?",
+  "a": [
+   "It depends on which marriage is being annulled and on what ground. The motion should be granted only if the civil case attacks the second marriage on a ground that would negate A's voluntary consent to it.",
+   "A prejudicial question exists when the civil case involves an issue similar or intimately related to the issue in the criminal case, and the resolution of that issue determines whether the criminal action may proceed (Rule 111, Sec. 7; Art. 36). In bigamy, a prejudicial question exists if the accused sues to annul the second marriage because his own consent to it was obtained through force or intimidation: if that is proven, he did not voluntarily contract it, and an element of the crime is missing (Merced v. Diez). It does not exist when the second spouse is the one who sues and the accused does not claim his consent was vitiated (Donato v. Luna).",
+   "If the pending action is for the annulment of the first marriage, there is no prejudicial question. A voidable marriage is valid until annulled, so the first marriage was subsisting when A contracted the second, and the crime was already consummated. A later annulment does not erase it.",
+   "Thus, the motion is granted only if A himself sued to annul the second marriage on the ground that his consent to it was vitiated; otherwise it should be denied."
+  ]
+ },
+ {
+  "id": "M-4",
+  "topic": "persons",
+  "src": "Recit (modified 2003 Bar)",
+  "q": "A, a pregnant bus passenger, is injured because of the driver's reckless driving and later suffers a miscarriage. She sues the bus company for indemnity for the death of her unborn child. Will the action prosper?",
+  "a": [
+   "The claim for indemnity for the death of the foetus will not prosper, but A may recover damages in her own right, including moral damages.",
+   "The conceived child is considered born for all purposes favourable to it, provided it is born later with the conditions in Art. 41 (Art. 40). Under Art. 41, a foetus is considered born if it is alive when completely delivered from the mother's womb. A foetus that dies in the womb never acquires civil personality. In Geluz v. CA, the Court held that no indemnity for the death of the foetus may be recovered on its behalf, since it never had personality, and its parents cannot claim as its heirs.",
+   "Here the foetus died before delivery, so no action for its death exists. A, however, may recover for her own injuries, and moral damages for her physical suffering and for the illegal arrest of her normal course of motherhood (Geluz). The action prospers only to that extent."
+  ]
+ },
+ {
+  "id": "M-5",
+  "topic": "persons",
+  "src": "Recit",
+  "q": "A and B are passengers of a hijacked aeroplane forced to land in Libya instead of NAIA. B, who is eight months pregnant, later gives birth on the plane, but the child dies five minutes after birth. Did the child acquire juridical personality?",
+  "a": [
+   "Yes. The child acquired juridical personality.",
+   "For civil purposes, a foetus is considered born if it is alive at the time it is completely delivered from the mother's womb. The 24-hour survival requirement applies only if the foetus had an intra-uterine life of less than seven months (Art. 41).",
+   "The child had an intra-uterine life of eight months, so it only had to be born alive. It was completely delivered alive and lived five minutes. That is enough: it acquired personality at birth, and it lost personality at death (Art. 42), five minutes later. Whatever rights vested in it during those five minutes passed to its own heirs."
+  ]
+ },
+ {
+  "id": "M-6",
+  "topic": "persons",
+  "src": "Uribe midterm (suggested answer)",
+  "q": "A, 56 years old, and his son B, who was married to C, both died in a vehicular accident. There is no proof of who died first. Who is presumed to have survived?",
+  "a": [
+   "It depends on the purpose for which survivorship must be determined.",
+   "If the question arises in a succession case between A and B, Art. 43 applies: absent proof, both are presumed to have died at the same time, and there is no transmission of rights from one to the other.",
+   "For any other purpose, the presumptions in Rule 131, Sec. 3(jj) of the Rules of Court apply. Both A (56) and B (a married adult, so at least 18) are above 15 and below 60. If both are of the same sex, the older is presumed to have survived; if the sexes differ, the male is presumed to have survived.",
+   "B, a son, is male. If A is B's father, both are male, so A, the older, is presumed to have survived. If A is B's mother, the sexes differ, so B is presumed to have survived. For succession between them, however, they are presumed to have died at the same time."
+  ]
+ },
+ {
+  "id": "M-7",
+  "topic": "human",
+  "src": "Recit",
+  "q": "A promised to marry B, but married C instead. B sues A for damages for breach of promise to marry. Will the action prosper?",
+  "a": [
+   "Not on the mere breach of the promise, but it may prosper if B proves that A's conduct went beyond a mere breach and was contrary to good customs.",
+   "A mere breach of promise to marry is not an actionable wrong; Congress deliberately omitted provisions making it so (Hermosisima v. CA). However, under Art. 21, any person who wilfully causes loss or injury to another in a manner contrary to morals, good customs or public policy must compensate the latter. In Wassmer v. Velez, the groom walked out two days before a wedding for which the licence had been obtained, invitations had been sent, and the dress and the reception had been paid for. The Court held this palpably contrary to good customs and awarded actual and moral damages.",
+   "Thus, if B shows only that A did not marry her, the action fails. If B shows that A wilfully and needlessly humiliated her, or caused her to incur expenses for a wedding that he abandoned at the last moment, she may recover actual and moral damages under Art. 21."
+  ]
+ },
+ {
+  "id": "M-8",
+  "topic": "req",
+  "src": "Recit",
+  "q": "A, a 17-year-old widower and member of a popular boy band, and B, his 18-year-old girlfriend, both Filipinos, secretly marry in Hong Kong, where the marriage is valid. B later files a petition in the Philippines to declare the marriage void. Will it prosper?",
+  "a": [
+   "Yes. The marriage is void, so the petition will prosper.",
+   "Under Art. 26, par. 1, a marriage solemnized abroad that is valid where celebrated is also valid in the Philippines, except those prohibited under Arts. 35(1), (4), (5) and (6), 36, 37 and 38. Art. 35(1) declares void a marriage contracted by any party below eighteen years of age, even with parental consent. Moreover, a Filipino's legal capacity is governed by Philippine law wherever he is (Art. 15).",
+   "A was 17 when he married. The marriage falls under the first exception in Art. 26 and is void here even though it is valid in Hong Kong. His being a widower does not change this, since capacity depends on age. B's petition will prosper."
+  ]
+ },
+ {
+  "id": "M-9",
+  "topic": "req",
+  "src": "Uribe midterm (suggested answer)",
+  "q": "Anton and Beth, both Filipinos, married in Baguio in 1999 and then worked as nurses in California. In 2011 Beth obtained a divorce there. In 2012 Anton became a US citizen. In January 2013 Beth married Charlie. Beth died in 2022. Her heirs claim the marriage to Charlie is void because Beth, the Filipino spouse, was the one who obtained the divorce. Is the claim tenable?",
+  "a": [
+   "The claim is tenable, but not for the reason the heirs give.",
+   "The heirs' reason is wrong. In Republic v. Manalo, the Court held that Art. 26, par. 2 applies even if it was the Filipino spouse who obtained the divorce abroad; what matters is that a divorce validly obtained abroad capacitates the alien spouse to remarry.",
+   "The claim is nonetheless correct because Art. 26, par. 2 requires a marriage between a Filipino and a foreigner at the time the divorce is obtained. Under Republic v. Orbecido III, the reckoning point is the citizenship of the parties when the divorce is obtained abroad. In 2011, both Anton and Beth were still Filipinos, and Anton became an American only in 2012. Philippine law, which binds both of them (Art. 15), did not recognise that divorce, so the first marriage subsisted.",
+   "Beth therefore had no capacity to remarry in 2013. Her marriage to Charlie is bigamous and void under Art. 35(4)."
+  ]
+ },
+ {
+  "id": "M-10",
+  "topic": "req",
+  "src": "Uribe midterm (suggested answer)",
+  "q": "Stephen, 17, a foreigner, and Alex, 22, a Filipino, both residing in Manila, apply for a marriage licence on February 1, 2019. Stephen submits no certificate of legal capacity. The licence is issued without parental consent or advice. On June 8, 2019, an RTC judge of Manila marries them on a Boracay beachfront without any written request from the parties. Is the marriage valid? Are there irregularities?",
+  "a": [
+   "The marriage may be valid, depending on Stephen's national law and on whether the licence was still effective. There are several irregularities, none of which affects validity.",
+   "Stephen's capacity is governed by his national law, not by Art. 35(1), which binds Filipinos (Art. 15 applied by analogy; Art. 21 requires a certificate of legal capacity from his diplomatic or consular officials). If his national law allows a 17-year-old to marry, his age is no impediment. Alex, at 22, did not need parental consent but needed parental advice (Art. 15, FC). The lack of advice suspends the issuance of the licence for three months; it does not void the marriage.",
+   "The irregularities are: (1) the licence was issued without Stephen's certificate of legal capacity and without proof that advice was sought, both irregularities in the formal requisite of a licence (Art. 4, par. 3); (2) the judge solemnized the marriage outside his territorial jurisdiction, which is an irregularity, not a lack of authority (Navarro v. Domagtoy); and (3) the venue was not the judge's chambers or open court, and there was no written request from the parties (Art. 8).",
+   "One more fact must be checked. A licence is valid for 120 days from issue (Art. 20). If it was issued after the ten-day posting, around February 11, it was still effective on June 8. If it had expired, the marriage would be void for lack of a licence (Art. 35(3)). Subject to these two points, the marriage is valid, and the officials and parties are liable for the irregularities."
+  ]
+ },
+ {
+  "id": "M-11",
+  "topic": "req",
+  "src": "Recit",
+  "q": "X and Y are married in Trelli's Restaurant in Quezon City by a judge of Pangasinan. What is the status of the marriage?",
+  "a": [
+   "The marriage is valid, but irregularities attend it.",
+   "A judge's authority to solemnize marriages is limited to his court's territorial jurisdiction (Art. 7(1)). But a judge who solemnizes a marriage outside it acts irregularly; the marriage remains valid, and only the judge may be held administratively liable (Navarro v. Domagtoy; Art. 4, par. 3). In addition, Art. 8 requires that marriages be solemnized publicly in the judge's chambers or in open court, except in articulo mortis, in remote places, or where both parties request in a sworn statement a different venue.",
+   "Here, the judge of Pangasinan married X and Y in Quezon City, outside his jurisdiction, and in a restaurant, with no indication of a written request. Both are irregularities. The marriage is valid; the judge is administratively liable."
+  ]
+ },
+ {
+  "id": "M-12",
+  "topic": "req",
+  "src": "Recit",
+  "q": "A and B are passengers of a hijacked aeroplane forced to land in Libya. A suffers a heart attack. B, 18, asks the assistant pilot to marry them, and he does while the plane is in flight. A dies before the plane lands. No licence was obtained, B had no parental consent, and no marriage certificate was signed. A's parents sue to annul or declare void the marriage. Will the action prosper?",
+  "a": [
+   "The action will most likely not prosper.",
+   "On the licence: a marriage in articulo mortis between passengers solemnized by the airplane chief while in flight needs no licence (Arts. 27 and 31). A was at the point of death from a heart attack and in fact died before landing, so the exemption applies.",
+   "On authority: Art. 31 names the airplane chief, so the assistant pilot ordinarily has no authority. But Art. 35(2) saves a marriage solemnized by one without authority if either party believed in good faith that he had it. B, confronted with an emergency in which the chief pilot was held by hijackers, could have believed in good faith that the pilot in command could solemnize the marriage. The class also accepted the argument that the assistant pilot was the airplane chief during the emergency.",
+   "On parental consent: lack of consent for a party aged 18 to 21 makes the marriage only voidable (Art. 45(1)), and the action belongs to B's parents, not A's. In any case, a voidable marriage cannot be attacked after the death of a spouse; the marriage was dissolved by A's death. On the certificate: a marriage certificate is not an essential or formal requisite. The marriage may be proved by the testimony of the officer, B, or other witnesses.",
+   "The marriage is therefore valid or, at worst, valid until annulled by a party who no longer can annul it. The action fails."
+  ]
+ },
+ {
+  "id": "M-13",
+  "topic": "req",
+  "src": "Uribe midterm (suggested answer)",
+  "q": "X, 23, and Y, 19, both residents of Quezon City, apply for a marriage licence in Manila on January 5, 2016. An RTC judge of Makati marries them in Marikina on May 12, 2016. X later sues to annul the marriage because the judge solemnized it outside his court's jurisdiction. Will the action prosper?",
+  "a": [
+   "No. The ground alleged is not a ground for annulment, and it does not even make the marriage void.",
+   "The grounds for annulment are exclusively those in Art. 45. A judge's solemnizing a marriage outside his territorial jurisdiction is not among them. It is an irregularity in the formal requisite of authority. It does not affect validity, and the judge may be held administratively liable (Art. 4; Navarro v. Domagtoy).",
+   "The other facts also show only irregularities: the licence was obtained in Manila rather than where either party resides (Art. 9). The 127 days between application and marriage do not void the licence, because the 120 days run from issuance, which comes after the ten-day posting (Art. 20). Y, 19, needed parental consent (Art. 14). If it was absent, the marriage is voidable under Art. 45(1), but only at the instance of Y or her parents, not X. The action will not prosper."
+  ]
+ },
+ {
+  "id": "M-14",
+  "topic": "req",
+  "src": "Recit",
+  "q": "A 19-year-old applicant fails to submit parental consent. After the ten-day posting, the local civil registrar refuses to issue the marriage licence. Was the refusal proper?",
+  "a": [
+   "No. The registrar must issue the licence once the period of publication lapses, unless a court orders otherwise.",
+   "Art. 18 provides that if the registrar learns of any impediment to the marriage, he shall note it down in the application, but he shall nonetheless issue the licence after the completion of the period of publication, unless ordered otherwise by a competent court at his own instance or that of any interested party. His duty to issue is ministerial. As for parental consent, Art. 14 requires it for parties aged 18 to 21, but lack of it makes a marriage only voidable.",
+   "The registrar should have noted the lack of consent and issued the licence. If he wished to prevent the marriage, his remedy was to ask a court to enjoin its issuance. Note, however, that the licence of a party who needs parental advice and fails to obtain it is not issued until three months after publication (Art. 15). That rule concerns advice for parties aged 21 to 25, not consent."
+  ]
+ },
+ {
+  "id": "M-15",
+  "topic": "req",
+  "src": "Uribe midterm (suggested answer)",
+  "q": "X and Y married in 1975. Months later, X began living with Z as husband and wife. Y died in 1987. In 1988, after six years of cohabitation, X and Z married without a licence on the strength of an affidavit that they had lived together for at least five years. What is the status of the marriage of X and Z?",
+  "a": [
+   "The marriage is void for lack of a marriage licence.",
+   "A marriage of a man and a woman who have lived together as husband and wife for at least five years and have no legal impediment to marry each other is exempt from the licence requirement (Art. 34, FC; Art. 76, NCC). In Niñal v. Bayadog, the Court held that the five-year cohabitation must be a period of legal union had it not been for the absence of the marriage, so the parties must have had no impediment throughout the five years. The period must also immediately precede the marriage.",
+   "X was married to Y until Y died in 1987. At most, X and Z cohabited for about one year without impediment before their 1988 marriage. Their six years together do not count, because X was still married for most of them. The exemption does not apply, and the marriage, contracted without a licence, is void. Had Y died more than five years before the marriage, and had X and Z continued to live together, the marriage would have been valid."
+  ]
+ },
+ {
+  "id": "M-16",
+  "topic": "absence",
+  "src": "Recit",
+  "q": "B's husband A, a soldier of the AFP, has been missing for 15 years. To claim his burial and pension benefits from the AFP, B files a petition to declare A presumptively dead under Art. 41 of the Family Code. (a) Will the petition prosper? (b) Would your answer change if B wanted to remarry? (c) If the RTC grants the petition, may the Republic appeal?",
+  "a": [
+   "(a) No. (b) Yes, if B shows a well-founded belief that A is dead. (c) No, because the remedy is certiorari.",
+   "(a) A judicial declaration of presumptive death under Art. 41 is available only for the purpose of contracting a subsequent marriage. For other purposes, such as claiming benefits, the presumptions of death under Arts. 390 and 391 of the Civil Code arise by operation of law, without a court declaration. A person in the armed forces who took part in war and has been missing for four years is presumed dead (Art. 391(2)). A petition to declare A presumptively dead for benefits will not prosper. B may simply claim the benefits from the AFP on the strength of the presumption.",
+   "(b) For remarriage, Art. 41 requires that the absent spouse have been missing for four consecutive years (or two years in danger of death) and that the present spouse have a well-founded belief that the absent spouse is dead. Jurisprudence requires a diligent and active search, such as inquiries with relatives, hospitals, the AFP and his unit, not a passive or incidental one (Republic v. Cantor). If B proves this, the petition will prosper.",
+   "(c) A petition under Art. 41 is a summary proceeding, and the judgment is immediately final and executory (Art. 247). An ordinary appeal is not available. The remedy is a petition for certiorari under Rule 65 to the Court of Appeals on the ground of grave abuse of discretion (Republic v. Cantor)."
+  ]
+ },
+ {
+  "id": "M-17",
+  "topic": "void",
+  "src": "Recit",
+  "q": "A and B are married with three children. Against A's wishes, B takes a four-year contract in Singapore, and they talk constantly. Three years later, A obtains a judicial declaration of B's presumptive death and marries C, a high-school friend. B returns on January 1, 2025. On September 15, 2025, C gives birth. B asks your advice on A and C's marriage and the child. What will you advise?",
+  "a": [
+   "I would advise B that A's second marriage is void, that she may have it declared so, and that the child is illegitimate but presumed to be A's.",
+   "A subsequent marriage under Art. 41 is valid only if the present spouse acted in good faith, with a well-founded belief that the absent spouse was dead. A, who was in constant contact with B, knew she was alive. The declaration was obtained through fraud, and A was in bad faith. A marriage that does not meet Art. 41 is void as bigamous (Art. 35(4)). If both A and C were in bad faith, it is also void under Art. 44.",
+   "B may (1) file an action to annul the judgment declaring her presumptively dead on the ground of extrinsic fraud, under Rule 47 (Santos v. Santos); and (2) seek a declaration of nullity of the second marriage. The affidavit of reappearance under Art. 42 is not the right remedy because it presupposes a valid subsequent marriage contracted in good faith. B may also file a criminal complaint for bigamy against A.",
+   "As to the child, born of a void marriage that is not under Art. 36 or 53, the child is illegitimate (Art. 165). The effects of Art. 43, such as forfeiture of A's share of the net profits and his disqualification to inherit from the innocent spouse, may be invoked in B's favour as the innocent spouse."
+  ]
+ },
+ {
+  "id": "M-18",
+  "topic": "void",
+  "src": "Recit",
+  "q": "A and B married and had three children. A died. B married C. B then died. In the settlement of B's estate, A's heirs argue that B and C's marriage is void because the presumptive legitimes of the children of the first marriage were never delivered. Is the claim tenable?",
+  "a": [
+   "No. The claim is not tenable.",
+   "Arts. 52 and 53 require the partition and distribution of the properties and the delivery of the children's presumptive legitimes, recorded in the civil registry and the registries of property, before a person whose marriage has been annulled or declared void may remarry. Otherwise, the subsequent marriage is void. These provisions apply only when the earlier marriage ended by a judgment of annulment or of absolute nullity.",
+   "B's first marriage ended with A's death, not by judgment. Arts. 52 and 53 do not apply. Instead, Art. 103 applies: the surviving spouse must liquidate the community property within one year of the death; if she remarries without liquidating, a mandatory regime of complete separation of property governs the subsequent marriage. The second marriage remains valid."
+  ]
+ },
+ {
+  "id": "M-19",
+  "topic": "void",
+  "src": "Recit",
+  "q": "Your client's spouse files a petition to declare their marriage void on the ground of your client's psychological incapacity. (a) How will you defend your client? (b) An expert witness testifies that your client is psychologically incapacitated. (c) The petitioner presents as witnesses the couple's children and their household helper.",
+  "a": [
+   "I would attack the petitioner's evidence on the three elements of psychological incapacity: gravity, juridical antecedence and incurability.",
+   "(a) Psychological incapacity is a legal concept, not a medical illness. It must be shown that the spouse's personality structure makes it impossible for him or her to understand and comply with the essential marital obligations, and that this existed at the time of the marriage (Tan-Andal v. Andal). I would show that my client has understood and performed the essential obligations, and that any failures are due to refusal, neglect, immaturity or ordinary marital conflict, which are not psychological incapacity. Mere difficulty, refusal or neglect is not enough (Republic v. Molina).",
+   "(b) Expert testimony is not required, and it is not conclusive. Courts have disregarded expert reports based solely on interviews with the petitioner and the petitioner's relatives, without examining the respondent, because they are one-sided and hearsay as to the respondent's personality. I would cross-examine on the sources of the expert's findings.",
+   "(c) The petitioner may prove incapacity through ordinary witnesses who knew the respondent before the marriage (Tan-Andal). Children born during the marriage and a helper hired after the wedding cannot testify to the respondent's personality before the marriage, so their testimony cannot prove juridical antecedence. Proof of incapacity must be clear and convincing, which their testimony alone will not satisfy."
+  ]
+ },
+ {
+  "id": "M-20",
+  "topic": "void",
+  "src": "Uribe midterm (suggested answer)",
+  "q": "Nida and Deogracias, college sweethearts, have a son, Mikael. When Mikael is three, both parents die in a car accident while planning their wedding. Nina, Nida's unmarried sister, later adopts Mikael. Working in the US, Nina has an illegitimate daughter, Maricel, by a married man. Years later, Mikael and Maricel meet and want to marry. May they validly marry?",
+  "a": [
+   "No. They may not marry each other.",
+   "Marriages between collateral blood relatives, whether legitimate or illegitimate, up to the fourth civil degree are void for reasons of public policy (Art. 38(1)).",
+   "Mikael is the son of Nida, and Maricel is the daughter of Nida's sister Nina. By blood, they are first cousins, related in the fourth civil degree. The adoption does not sever Mikael's blood relationship with his mother's family, and Maricel's illegitimacy does not matter because Art. 38(1) covers relatives whether legitimate or illegitimate. Their marriage would be void."
+  ]
+ },
+ {
+  "id": "M-21",
+  "topic": "void",
+  "src": "Recit",
+  "q": "A man marries his stepsister in 1988. What is the status of the marriage?",
+  "a": [
+   "It depends on whether the marriage was celebrated before or after August 3, 1988, when the Family Code took effect.",
+   "If celebrated before August 3, 1988, the Civil Code applies, and marriages between stepbrothers and stepsisters are void (Art. 80(7), NCC). If celebrated on or after August 3, 1988, the Family Code applies. Art. 38 voids marriages between step-parents and stepchildren, but not between step-siblings. Since void marriages must be expressly declared, the marriage is valid.",
+   "The validity of a marriage is governed by the law in force at the time of its celebration."
+  ]
+ },
+ {
+  "id": "M-22",
+  "topic": "void",
+  "src": "Recit",
+  "q": "Z caused the death of X. In 1988, Z married Y, X's widow. Y died the following day. X and Y's children seek to have Z's marriage to Y declared void. Will the action prosper?",
+  "a": [
+   "It depends on when the marriage was celebrated and on what is proven about the killing.",
+   "First, note the wording: causing someone's death is not the same as killing him. Death may be caused through reckless imprudence or in self-defence. Under the Civil Code, which applies if the marriage was celebrated before August 3, 1988, the marriage is void only if one or both parties have been found guilty of killing the spouse of either of them (Art. 80(6), NCC), which requires a conviction.",
+   "Under the Family Code, which applies if the marriage was celebrated on or after August 3, 1988, the marriage is void if one party, with the intention to marry the other, killed that other person's spouse or his or her own spouse (Art. 38(9)). No conviction is required, but the intent to marry must be proven by preponderance of evidence in the nullity case.",
+   "Thus, the action prospers under the Civil Code only if Z was convicted of killing X. Under the Family Code, it prospers only if the children prove that Z killed X intending to marry Y."
+  ]
+ },
+ {
+  "id": "M-23",
+  "topic": "void",
+  "src": "Recit",
+  "q": "A and B, spouses, discover while in Spain that they are first cousins, and they separate. B returns to the Philippines and marries C without a judicial declaration of the nullity of the first marriage. (a) What is the status of B and C's marriage? (b) May B be convicted of bigamy?",
+  "a": [
+   "(a) Void. (b) No, under the current doctrine.",
+   "(a) For purposes of remarriage, the absolute nullity of a previous marriage may be invoked only on the basis of a final judgment declaring it void (Art. 40). B married C without that judgment, so the second marriage is void (Arts. 40, 52 and 53).",
+   "(b) In Pulido v. People (2021), the Court abandoned the rule that a void first marriage must be judicially declared void before it can be a defence in bigamy. A first marriage void ab initio is not a valid marriage that can support a bigamy conviction; Art. 40 applies only to remarriage. B and A were first cousins, so their marriage was void under Art. 38(1). B may raise its nullity as a defence even without a prior judicial declaration."
+  ]
+ },
+ {
+  "id": "M-24",
+  "topic": "void",
+  "src": "Recit",
+  "q": "A files a petition to declare void her supposed marriage to B, alleging she has never met B and never married anyone. A marriage certificate bearing her name exists, apparently because someone used her identity. Is a petition for declaration of nullity the right remedy?",
+  "a": [
+   "No. The proper remedy is a petition to cancel or correct the entry in the civil register under Rule 108.",
+   "A declaration of nullity presupposes a marriage, even a void one, that the petitioner actually contracted. When the petitioner claims she never married at all because her identity was used, there is no marriage to declare void. In Republic v. Olaybar, the Court allowed the cancellation of the wife-portion entries of a marriage certificate in an adversarial Rule 108 proceeding, since the petition sought to correct a false record, not to nullify a marriage.",
+   "A should file a petition under Rule 108 to cancel the entries, impleading the civil registrar and all interested parties, including B."
+  ]
+ },
+ {
+  "id": "M-25",
+  "topic": "voidable",
+  "src": "Recit",
+  "q": "A and B married on January 1, 2020. Three months later, A admitted to B that he has a sexually transmissible disease. They continued living together, and B gave birth two years after the wedding. On February 14, 2025, B sues to annul the marriage. Will the action prosper?",
+  "a": [
+   "No. On either ground, the action fails.",
+   "Fraud: concealment of a sexually transmissible disease, regardless of its nature, existing at the time of the marriage, is fraud (Art. 46(3)). The action must be filed within five years after the discovery of the fraud (Art. 47(3)). B discovered it on April 1, 2020, so the February 14, 2025 filing was timely. But Art. 45(3) bars the action when the defrauded party, with full knowledge of the facts constituting the fraud, freely cohabited with the other as husband and wife. B continued living with A after learning of the disease and even bore his child. The marriage was ratified.",
+   "Affliction with a serious and apparently incurable STD (Art. 45(6)): this ground cannot be ratified, but the action must be filed within five years after the marriage (Art. 47(5)), or by January 1, 2025. B filed on February 14, 2025, too late.",
+   "The action will not prosper on either ground."
+  ]
+ },
+ {
+  "id": "M-26",
+  "topic": "voidable",
+  "src": "Recit",
+  "q": "B was 20 when she married A without parental consent. (a) Who may sue to annul the marriage, and until when? (b) Two years after the wedding, while B is still 20, she sues. A argues that she ratified the marriage by cohabiting with him. Is A right?",
+  "a": [
+   "(a) B's parents, before she turns 21, or B herself, within five years after turning 21. (b) No.",
+   "(a) Under Art. 45(1), a marriage contracted by a party aged 18 to 21 without parental consent is voidable. The action may be filed by the parent or guardian having legal charge of the party, at any time before the party reaches 21, or by the party herself within five years after reaching 21 (Art. 47(1)). A, the spouse who was of age, cannot sue on this ground. The marriage is ratified if B, after reaching 21, freely cohabits with A as husband and wife.",
+   "(b) Ratification by free cohabitation counts only from the time B reaches 21. Cohabitation while she was still under 21 does not ratify the marriage. B may sue while still under 21, since she is within the period to sue. A's defence fails."
+  ]
+ },
+ {
+  "id": "M-27",
+  "topic": "voidable",
+  "src": "Recit",
+  "q": "A client asks whether she should file for annulment or legal separation. What would you advise her?",
+  "a": [
+   "It depends on what she wants: to be free to remarry, or to keep the legal protections of a subsisting marriage.",
+   "Annulment severs the marriage bond and allows both parties to remarry, but she must have a ground under Art. 45, filed within the period in Art. 47, and not barred by ratification. Legal separation allows the spouses to live apart and dissolves the property regime, but the bond remains, and neither may remarry (Art. 63).",
+   "If she wishes to remarry, annulment is the only choice. If she wishes to keep the marriage for religious reasons, to prevent her husband from remarrying, or to remain his compulsory heir, legal separation is preferable. As the innocent spouse, she keeps her right to inherit from him, while he is disqualified from inheriting from her by intestate succession (Art. 63(4)). She may also revoke her donations to him and his designation as her insurance beneficiary (Art. 64). She may also be awarded support (Art. 198), and custody of the minor children (Art. 63(3))."
+  ]
+ },
+ {
+  "id": "M-28",
+  "topic": "ls",
+  "src": "Recit",
+  "q": "A and B are spouses. A leaves for a four-year contract in Dubai, converts to Islam, and a few months later marries C there. B files for legal separation. Will it prosper?",
+  "a": [
+   "Yes. The petition will prosper.",
+   "Contracting a subsequent bigamous marriage, whether in the Philippines or abroad, is a ground for legal separation (Art. 55(7)). A's conversion does not make the second marriage lawful. The Code of Muslim Personal Laws does not apply to a marriage that was not celebrated under Muslim law, and conversion does not dissolve a prior civil marriage. The law also does not distinguish whether the second marriage is valid where it was celebrated.",
+   "A's marriage to C during his subsisting marriage to B is bigamous. B's petition will prosper, as long as it is filed within five years from the time of the second marriage (Art. 57)."
+  ]
+ },
+ {
+  "id": "M-29",
+  "topic": "ls",
+  "src": "Recit",
+  "q": "B, a wife, spent New Year's in Baguio with her boyfriend on January 1, 2020, and again on January 1, 2021, as an annual retreat. Her husband knew of both trips. In February 2025, he files for legal separation. (a) Will it prosper? (b) B admits the affair in her answer, and the court grants the petition. Is the judgment proper?",
+  "a": [
+   "(a) Yes, based on the January 1, 2021 act. (b) Only if the judgment is not based solely on her admission.",
+   "(a) Sexual infidelity is a ground for legal separation (Art. 55(8)), and the action must be filed within five years from the occurrence of the cause (Art. 57). Each act of infidelity is a separate cause. The January 1, 2020 act prescribed on January 1, 2025, but the January 1, 2021 act had not prescribed by February 2025. Mere knowledge without protest is not condonation, which requires forgiveness, express or implied, such as resuming marital relations with full knowledge (Bugayong v. Ginez). However, if the husband's inaction amounted to consent, for instance by agreeing to the trips, the petition is barred (Art. 56(2)).",
+   "(b) No decree of legal separation may be based on a stipulation of facts or a confession of judgment (Art. 60). The prosecutor must investigate whether there is collusion and must ensure that the evidence is not fabricated or suppressed. The court may consider B's admission together with independent evidence, but it may not grant the petition on the admission alone."
+  ]
+ },
+ {
+  "id": "M-30",
+  "topic": "ls",
+  "src": "Recit",
+  "q": "A files a petition for legal separation. The court schedules a hearing one month after the filing. Was this proper?",
+  "a": [
+   "It depends on what the hearing is for.",
+   "An action for legal separation shall in no case be tried before six months have elapsed since the filing of the petition (Art. 58). This cooling-off period aims to give the spouses a chance to reconcile. But during the pendency of the action, the court may hear and decide incidents such as support pendente lite, the custody of the children and the administration of the common property (Arts. 49 and 61). Moreover, when the ground involves violence against the wife or children, the court must proceed with the main case and other incidents as soon as possible (R.A. 9262, Sec. 19).",
+   "The hearing was proper if it concerned provisional matters, or if the petition alleges violence covered by R.A. 9262. It was improper if it was a trial on the merits of the petition."
+  ]
+ },
+ {
+  "id": "M-31",
+  "topic": "ls",
+  "src": "Uribe midterm (suggested answer)",
+  "q": "A and B married in 2009. A became a drug addict during the marriage, and B discovered it only in their fourth year of marriage. B files for legal separation on that ground in 2018. Will it prosper?",
+  "a": [
+   "Following the suggested answer, no, because the action has prescribed.",
+   "Drug addiction or habitual alcoholism is a ground for legal separation (Art. 55(5)), but the action must be filed within five years from the time of the occurrence of the cause (Art. 57), not from its discovery.",
+   "A became an addict no later than the fourth year of the marriage, in 2012 or 2013. B filed in 2018, more than five years later. The action has prescribed. One may argue that addiction is a continuing condition, so the cause still exists when the petition is filed. Raise this only as an alternative argument, because the suggested answer counts from the onset."
+  ]
+ },
+ {
+  "id": "M-32",
+  "topic": "ls",
+  "src": "Recit",
+  "q": "A is charged with bigamy. A petition for legal separation is pending between A and his first wife. A asks the criminal court to suspend the case on the ground of a prejudicial question. Should it?",
+  "a": [
+   "No. There is no prejudicial question.",
+   "A prejudicial question arises only if the resolution of the civil case determines the guilt or innocence of the accused. A decree of legal separation does not sever the marriage bond (Art. 63). Whatever the outcome of the legal separation case, A's first marriage was subsisting when he contracted the second, so the bigamy case may proceed."
+  ]
+ },
+ {
+  "id": "M-33",
+  "topic": "ls",
+  "src": "Recit",
+  "q": "(a) A child is born to spouses after the decree of legal separation. What is the child's status? (b) After the decree, may the wife resume using her maiden name? (c) After the decree, the guilty husband dies. May the innocent wife inherit from him? What if it was the wife who died?",
+  "a": [
+   "(a) Legitimate. (b) No. (c) Yes, she inherits from him; he would not have inherited from her.",
+   "(a) Legal separation does not sever the marriage bond (Art. 63). A child conceived or born during a valid marriage is legitimate (Art. 164), so the child is legitimate, subject to the husband's right to impugn under Art. 166.",
+   "(b) The wife must continue using her name and surname as a married woman, since the marriage subsists (Art. 372, NCC).",
+   "(c) The offending spouse is disqualified from inheriting from the innocent spouse by intestate succession, and provisions in the innocent spouse's will in his favour are revoked by operation of law (Art. 63(4)). The innocent spouse keeps her rights. If the guilty husband dies first, the wife inherits from him. If the innocent wife dies first, the guilty husband cannot inherit from her by intestacy."
+  ]
+ },
+ {
+  "id": "M-34",
+  "topic": "rights",
+  "src": "Recit",
+  "q": "A wife has an affair with the family driver and leaves the conjugal home with him. She then sues her husband for support, alleging that he never looked for her. Will the action prosper?",
+  "a": [
+   "No. She is not entitled to support.",
+   "The spouse who leaves the conjugal home or refuses to live there without just cause is not entitled to support (Arts. 100(1) and 127(1)). A husband has no obligation to look for a wife who left to live with her paramour. Her own wrongdoing is the cause of the separation, and adultery is also a ground for legal separation that would cut off support upon a decree (Art. 198).",
+   "Her action for support will be dismissed."
+  ]
+ },
+ {
+  "id": "M-35",
+  "topic": "ms",
+  "src": "Recit",
+  "q": "(a) May spouses execute two marriage settlements? (b) Before their December 1989 wedding, A executed a marriage settlement with B, then 19, without her parents' participation. Is the settlement valid?",
+  "a": [
+   "(a) Yes, if they cover different properties and are both executed before the marriage. (b) It depends on whether it was executed before or after R.A. 6809 took effect.",
+   "(a) Marriage settlements must be executed before the marriage (Art. 76), in writing, and signed by the parties (Art. 77). Nothing prohibits two settlements if they deal with different properties and do not conflict. Uribe answered yes on this basis in recitation. Any modification must also be made before the marriage, subject to Arts. 66, 67, 128, 135 and 136.",
+   "(b) A person who may validly contract marriage but needs parental consent must make the parents or guardians parties to the settlement, or it is void (Art. 78). Before R.A. 6809, approved on December 13, 1989, the age of majority was 21, so a 19-year-old needed parental consent and her parents had to be parties. R.A. 6809 lowered the age of majority to 18, so after it took effect, a 19-year-old no longer needed parental consent, and her parents need not be parties. Determine the date of execution relative to the law's effectivity."
+  ]
+ },
+ {
+  "id": "M-36",
+  "topic": "ms",
+  "src": "Recit",
+  "q": "In 1988, A, a few days before marrying B, donated a house and lot to B in a public instrument. There is no marriage settlement. Is the donation valid?",
+  "a": [
+   "It depends on the property regime that governs, which in turn depends on whether they married before or after August 3, 1988.",
+   "A donation by reason of marriage made before the celebration of the marriage, in consideration of it, in favour of one or both of the future spouses, is a donation propter nuptias (Art. 82). If the future spouses agree on a regime other than absolute community, they cannot donate to each other in their marriage settlements more than one-fifth of their present property, and any excess is void (Art. 84; Art. 130, NCC). A donation of immovable property must also be in a public instrument (Art. 749, NCC).",
+   "If they married on or after August 3, 1988, without a settlement, absolute community governs, so the one-fifth limit does not apply. The donation is valid, subject to the rules on inofficious donations. If they married before August 3, 1988, conjugal partnership of gains governs, so the donation is valid only up to one-fifth of A's present property, and any excess is void."
+  ]
+ },
+ {
+  "id": "M-37",
+  "topic": "ms",
+  "src": "Recit",
+  "q": "A donated a house and lot to his fiancée, B, in a letter, in view of their coming marriage. A died before the wedding. Does the property form part of B's estate when she later dies? What if the donation had been of a painting?",
+  "a": [
+   "No, as to the house and lot. As to the painting, it depends on its value and the form of the donation.",
+   "Donations by reason of marriage are governed by the rules on ordinary donations, except as modified by the Family Code (Art. 83). A donation of immovable property must be made in a public instrument specifying the property donated and the charges the donee must satisfy, and the acceptance must also be in a public instrument (Art. 749, NCC). A letter is not a public instrument, so the donation of the house and lot is void and never transferred ownership. It does not form part of B's estate. Moreover, the marriage never took place, which is a ground to revoke the donation (Art. 86(1)).",
+   "A donation of movable property may be made orally or in writing. An oral donation requires simultaneous delivery. If the value exceeds five thousand pesos, both the donation and the acceptance must be in writing; otherwise, the donation is void (Art. 748, NCC). The donation of the painting is valid if (1) it was delivered when it was orally donated and is worth P5,000 or less, or (2) both the donation and the acceptance are in writing."
+  ]
+ },
+ {
+  "id": "M-38",
+  "topic": "ms",
+  "src": "Recit",
+  "q": "A and B, who have lived together for years and have a son, X, are about to marry. In their excitement, they donate to X an heirloom worth P500,000. The wedding does not push through. A's parents ask you whether the donation can be undone. What do you advise?",
+  "a": [
+   "The donation is not a donation propter nuptias, so the failure of the wedding is not a ground to revoke it. Its validity depends on its form under the ordinary rules on donations.",
+   "Donations propter nuptias are those made before the marriage, in consideration of it, and in favour of one or both of the future spouses (Art. 82). X is not a future spouse, so the donation to him is an ordinary donation. Art. 86(1), which allows revocation when the marriage is not celebrated, does not apply.",
+   "The heirloom is a movable worth more than P5,000, so both the donation and X's acceptance must be in writing, or the donation is void (Art. 748, NCC). If it was not in writing, there is nothing to revoke. If it was in writing, the donation is valid. A and B may revoke it only on the grounds for ordinary donations, such as ingratitude or reduction for inofficiousness. If X is a minor, his acceptance must be made through his parents or legal representative (Art. 741, NCC)."
+  ]
+ },
+ {
+  "id": "M-39",
+  "topic": "ms",
+  "src": "Recit",
+  "q": "A and B lived together as husband and wife without being married. When they broke up, A gave B a Ferrari. Is the donation valid?",
+  "a": [
+   "No. The donation is void.",
+   "Every donation or grant of gratuitous advantage, direct or indirect, between spouses during the marriage is void, except moderate gifts on the occasion of any family rejoicing. The prohibition also applies to persons living together as husband and wife without a valid marriage (Art. 87; Matabuena v. Cervantes).",
+   "A and B were living together as husband and wife when the donation was made. A Ferrari is hardly a moderate gift, and a break-up is not an occasion of family rejoicing. The donation is void."
+  ]
+ },
+ {
+  "id": "M-40",
+  "topic": "acp",
+  "src": "Recit",
+  "q": "In their marriage settlement, the spouses agree that their conjugal partnership will begin six months after the wedding. Three months after the wedding, one spouse inherits land. To whom does the land belong?",
+  "a": [
+   "The land belongs exclusively to the inheriting spouse.",
+   "The property regime commences at the precise moment the marriage is celebrated, and any stipulation for its commencement at any other time is void (Arts. 88 and 107). Only the stipulation on the time of commencement is void; the rest of the settlement remains, so the conjugal partnership governs from the wedding.",
+   "Property acquired during the marriage by gratuitous title, such as inheritance, is the exclusive property of the acquiring spouse under conjugal partnership (Art. 109(2)). Even if one argues that absolute community governs because the whole stipulation is void, the result is the same: property acquired during the marriage by gratuitous title is excluded from the community (Art. 92(1)). The land belongs to the inheriting spouse."
+  ]
+ },
+ {
+  "id": "M-41",
+  "topic": "acp",
+  "src": "Recit",
+  "q": "A and B married with a marriage settlement. Before the wedding, A had a child by C, and A owned a house and lot. To whom does the house and lot belong?",
+  "a": [
+   "It depends on the marriage settlement and, if it is silent, on the regime and the status of A's child.",
+   "If the settlement declares the house and lot A's exclusive property, it is exclusive. If the settlement adopts conjugal partnership or separation of property, property owned before the marriage remains exclusive (Arts. 109(1) and 145).",
+   "If the settlement adopts absolute community or is silent on this property, property owned at the time of the marriage generally forms part of the community (Art. 91). But Art. 92(3) excludes property acquired before the marriage by a spouse who has legitimate descendants by a former marriage, including its fruits and income. If A's child by C is legitimate (because A and C had been married), the house and lot is A's exclusive property. If the child is illegitimate, the exception does not apply, and the house and lot belongs to the community."
+  ]
+ },
+ {
+  "id": "M-42",
+  "topic": "acp",
+  "src": "Recit",
+  "q": "Before marrying, A and B verbally agreed on complete separation of property. Before the marriage, A inherited a five-door apartment from his grandfather, which is leased out. A dies two days after their 38th wedding anniversary. Do the apartment and its rentals form part of A's estate?",
+  "a": [
+   "It depends on whether they married before or after August 3, 1988. Assuming the events happen today, 38 years ago is 1988, so both are possible.",
+   "The verbal agreement is void, because a marriage settlement must be in writing (Art. 77). Absent a valid settlement, the default regime applies.",
+   "If they married on or after August 3, 1988, absolute community governs. Property owned at the time of the marriage, including property inherited before it, forms part of the community (Art. 91). The exclusion in Art. 92(1) covers only property acquired by gratuitous title during the marriage. Both the apartment and the rentals are community property, so only half of each forms part of A's estate.",
+   "If they married before August 3, 1988, conjugal partnership governs. The apartment, brought into the marriage, remains A's exclusive property (Art. 109(1)), but its net fruits are conjugal (Art. 117(3)). The entire apartment and half of the net rentals form part of A's estate."
+  ]
+ },
+ {
+  "id": "M-43",
+  "topic": "acp",
+  "src": "Recit",
+  "q": "In 1988, A and B married at 5:00 p.m. X died at 10:00 a.m. on the same day, leaving a will that gave a parcel of land to A. To whom does the land belong?",
+  "a": [
+   "It depends on the regime, which depends on whether they married before or after August 3, 1988.",
+   "Successional rights are transmitted from the moment of death (Art. 777, NCC). A acquired the land at 10:00 a.m., before the 5:00 p.m. wedding, so it is property owned at the time of the marriage, not property acquired during it.",
+   "If absolute community governs (married on or after August 3, 1988, with no settlement), property owned at the time of the marriage forms part of the community (Art. 91). The exclusion for property acquired by gratuitous title applies only during the marriage (Art. 92(1)), so the land is community property, unless A has legitimate descendants by a former marriage (Art. 92(3)).",
+   "If conjugal partnership governs (married before August 3, 1988), the land, brought into the marriage, is A's exclusive property (Art. 109(1))."
+  ]
+ },
+ {
+  "id": "M-44",
+  "topic": "acp",
+  "src": "Recit",
+  "q": "A and B married under the Family Code with no marriage settlement. A inherits pieces of jewellery. Are they community property?",
+  "a": [
+   "It depends on when A inherited them.",
+   "Property for the personal and exclusive use of either spouse is excluded from the community, but jewellery is not covered by that exclusion and remains community property (Art. 92(2)). Separately, property acquired during the marriage by gratuitous title, and its fruits and income, is excluded, unless the donor or testator provides otherwise (Art. 92(1)).",
+   "If A inherited the jewellery during the marriage, Art. 92(1) applies, and it is A's exclusive property. The jewellery rule in Art. 92(2) does not override it, because that rule concerns items excluded for personal use, not gratuitous acquisitions. If A inherited it before the marriage, it forms part of the community (Art. 91)."
+  ]
+ },
+ {
+  "id": "M-45",
+  "topic": "cpg",
+  "src": "Recit",
+  "q": "A bought a house and lot on ten-year instalments. Five years into the instalments, A married B under conjugal partnership. During the marriage, the remaining instalments were paid from the spouses' salaries. A later dies. What forms part of A's estate? Would your answer differ under absolute community?",
+  "a": [
+   "Under conjugal partnership, it depends on when full ownership vested. Under absolute community, half of the property forms part of A's estate.",
+   "Property bought on instalments paid partly from exclusive funds and partly from conjugal funds belongs to the buyer if full ownership was vested before the marriage, and to the conjugal partnership if ownership was vested during the marriage. In either case, any amount advanced by the partnership or by either spouse must be reimbursed upon liquidation (Art. 118).",
+   "If full ownership vested in A before the marriage, such as through a deed of absolute sale with title in his name, the house and lot is his exclusive property and wholly part of his estate. However, his estate must reimburse the partnership for the instalments paid from conjugal funds. If ownership vested only upon full payment during the marriage, as in a contract to sell, the property is conjugal. Only half belongs to A's estate, and the partnership must reimburse A's estate for the instalments he paid from his own funds before the marriage.",
+   "Under absolute community, property owned before the marriage and property acquired during it both form part of the community (Art. 91), absent an exception under Art. 92. Half of the house and lot belongs to A's estate."
+  ]
+ },
+ {
+  "id": "M-46",
+  "topic": "cpg",
+  "src": "Recit",
+  "q": "The wife's land is worth P100,000. The conjugal partnership spends P50,000 to build on it, and the property's value rises to P180,000. Is the improved property conjugal or the wife's?",
+  "a": [
+   "It remains the wife's exclusive property, subject to reimbursing the partnership P50,000 upon liquidation.",
+   "Art. 120 compares (1) the cost of the improvement plus any resulting increase in value with (2) the value of the property at the time of the improvement. If (1) is greater, the entire property becomes conjugal, subject to reimbursing the owner-spouse the property's value at that time. Otherwise, the owner-spouse retains ownership, subject to reimbursing the cost of the improvement. In either case, ownership vests upon reimbursement at liquidation.",
+   "The cost is P50,000. The resulting increase in value is P180,000 minus P100,000 minus P50,000, or P30,000. Together they total P80,000, which is less than the P100,000 value of the land when improved. The wife keeps the property and must reimburse the P50,000 at liquidation. (This method of computing the increase follows the UP BOC suggested answer to the Josie and Rey problem.)"
+  ]
+ },
+ {
+  "id": "M-47",
+  "topic": "cpg",
+  "src": "Recit",
+  "q": "Before marrying B, A inherited a building from his grandfather. They married in 1988 without a settlement. During the marriage, they spent P5 million on major improvements to the building. Which property answers for the cost?",
+  "a": [
+   "It depends on the regime.",
+   "Under absolute community (married on or after August 3, 1988), the building, owned by A at the time of the marriage, is community property (Art. 91), unless A has legitimate descendants by a former marriage (Art. 92(3)). Expenses, including major or minor repairs, on community property are charged to the community (Art. 94(4)). If the building is excluded as A's separate property, the community answers only for expenses of mere preservation of separate property used by the family (Art. 94(5)). Major improvements are not mere preservation, so the community advances them only as a debt that A must reimburse.",
+   "Under conjugal partnership (married before August 3, 1988), the building is A's exclusive property (Art. 109(1)). Improvements made on it at the expense of the partnership are governed by Art. 120. If the P5 million and the resulting increase in value exceed the building's value at the time, the whole property becomes conjugal, and A is reimbursed its value. Otherwise, A keeps it and reimburses the P5 million. Note that the partnership also answers for taxes and expenses of mere preservation of separate property, whether or not the family uses it (Art. 121(5))."
+  ]
+ },
+ {
+  "id": "M-48",
+  "topic": "cpg",
+  "src": "Recit",
+  "q": "A, a moneylender, lent B P1 million payable in two years with 24% interest a year. One year later, A married B. What becomes community or conjugal property?",
+  "a": [
+   "Under absolute community, the principal and all the interest are community property. Under conjugal partnership, only the second year's interest is conjugal.",
+   "Under absolute community, property owned at the time of the marriage, including a credit, forms part of the community (Art. 91). None of the exclusions in Art. 92 applies, so the P1 million receivable and the interest are community property. (B is also the debtor. Whether the debt is extinguished by confusion is a separate question; the answer here classifies the principal and the interest.)",
+   "Under conjugal partnership, the credit brought into the marriage remains A's exclusive property (Art. 109(1)), but the fruits due or received during the marriage from exclusive property are conjugal (Art. 117(3)). The P240,000 interest for the first year accrued before the marriage and remains A's. The P240,000 interest for the second year accrued during the marriage and is conjugal. Thus, P1,240,000 is A's exclusive property, and P240,000 is conjugal."
+  ]
+ },
+ {
+  "id": "M-49",
+  "topic": "cpg",
+  "src": "Recit",
+  "q": "Spouses A and B have three children. B abandons A to live with her boyfriend. To pay the children's tuition, A sells a parcel of land registered in his name that he acquired before the marriage, without B's consent. What is the status of the sale?",
+  "a": [
+   "It depends on the regime.",
+   "Under absolute community, the land, owned at the time of the marriage, is community property (Art. 91). The administration and enjoyment of the community belong to both spouses jointly. A disposition by one spouse without the written consent of the other or court authority is void (Art. 96). B's abandonment does not authorise A to sell. It allows him to petition the court for sole administration, receivership, or judicial separation of property (Art. 101). Without court authority, the sale is void, even if the purpose was the children's tuition.",
+   "Under conjugal partnership, the land is A's exclusive property (Art. 109(1)). He may dispose of it without B's consent (Art. 111), so the sale is valid."
+  ]
+ },
+ {
+  "id": "M-50",
+  "topic": "unions",
+  "src": "Recit",
+  "q": "A and B married. Three months later, they bought a house and lot. After five years, they had saved P5 million from their salaries. The marriage is then declared void. Who owns the house and lot and the savings?",
+  "a": [
+   "It depends on whether A and B were capacitated to marry each other.",
+   "If they were capacitated to marry each other, as in a marriage void for lack of a licence or for psychological incapacity, Art. 147 applies. Wages and salaries are owned by them in equal shares, and property acquired through their work or industry is governed by co-ownership. Property acquired while living together is presumed obtained by their joint efforts and owned in equal shares. A party who did not participate in the acquisition is deemed to have contributed through care and maintenance of the family and household. The house and lot and the P5 million are co-owned equally.",
+   "If they were not capacitated, as in a bigamous marriage, Art. 148 applies. Only property acquired by both through their actual joint contribution of money, property or industry is co-owned, in proportion to their contributions. Contributions are presumed equal absent proof. Each keeps his or her own salary. If one party was validly married to someone else, that party's share accrues to the absolute community or conjugal partnership of the valid marriage."
+  ]
+ },
+ {
+  "id": "M-51",
+  "topic": "family",
+  "src": "Recit",
+  "q": "A, the child of X, sues X and Y. The complaint does not allege that earnest efforts toward a compromise were made. If you were the judge, would you dismiss the case?",
+  "a": [
+   "Not necessarily. It depends on Y's relation to A and on the nature of the suit.",
+   "No suit between members of the same family shall prosper unless the complaint alleges that earnest efforts toward a compromise were made but failed (Art. 151). Family relations include those between spouses, parents and children, other ascendants and descendants, and brothers and sisters (Art. 150). If a stranger is a co-party, the requirement does not apply (Magbaleta v. Gonong). The requirement also does not apply to cases that may not be the subject of compromise, such as future support (Art. 151, par. 2; Art. 2035, NCC).",
+   "If Y is A's parent and the suit is not about future support, I would order the complaint amended to allege earnest efforts, and dismiss it if A fails to comply. If Y is a stranger, or if the suit is for support, I would not dismiss it."
+  ]
+ },
+ {
+  "id": "M-52",
+  "topic": "famhome",
+  "src": "Recit",
+  "q": "A, son of X and Y, married B, and they had a child, C. When C was five, A and B went to work in the province and left C with X and Y, who constituted their house as a family home. X and Y die in an accident. Until when is the house a family home?",
+  "a": [
+   "It depends on whether C is a beneficiary of the family home.",
+   "The family home continues despite the death of one or both spouses for ten years, or as long as there is a minor beneficiary, and the heirs cannot partition it during that time unless the court finds compelling reasons (Art. 159). Beneficiaries include descendants living in the family home who depend on the head of the family for legal support (Art. 154).",
+   "C, a grandchild, lives in the family home. If C depended on X and Y for support, C is a beneficiary. The family home continues for ten years after their death, or for as long as C is a minor, whichever is longer. If C continued to depend on A and B, C is not a beneficiary, and the family home continues only for ten years."
+  ]
+ },
+ {
+  "id": "M-53",
+  "topic": "famhome",
+  "src": "Recit",
+  "q": "Spouses A and B built their house on land owned by B's parents, who allowed them to build there. Is the house a family home?",
+  "a": [
+   "No. The house is not a family home.",
+   "The family home is the dwelling house where the family resides and the land on which it is situated (Art. 152). It must be part of the properties of the absolute community or conjugal partnership, or the exclusive property of either spouse with the latter's consent (Art. 156). It may not be constituted on property owned by others, except property subject to a conditional sale on instalments where ownership is reserved by the vendor only to secure payment (Art. 156).",
+   "The land belongs to B's parents, not to A and B, so the house built on it cannot be a family home."
+  ]
+ },
+ {
+  "id": "M-54",
+  "topic": "famhome",
+  "src": "Recit",
+  "q": "Spouses A and B fail to pay O, who built their family home. O wins a collection suit, and the sheriff levies on the home. A and B claim the family home is exempt. Are they correct?",
+  "a": [
+   "No. The family home is not exempt from this debt.",
+   "The family home is exempt from execution, forced sale or attachment, except for (1) non-payment of taxes; (2) debts incurred before its constitution; (3) debts secured by mortgages on the premises; and (4) debts due to laborers, mechanics, architects, builders, materialmen and others who rendered service or furnished material for its construction (Art. 155).",
+   "O built the house, so the debt falls under the fourth exception. The levy is valid."
+  ]
+ },
+ {
+  "id": "M-55",
+  "topic": "patern",
+  "src": "Recit",
+  "q": "(a) May a child who is not related by blood to either spouse be their legitimate child? (b) Two white spouses have a black child. May the husband impugn the child's legitimacy?",
+  "a": [
+   "(a) A child unrelated by blood to the husband may be legitimate, but the wife must bear the child; a child unrelated to both becomes theirs only by adoption. (b) Not if the child was conceived by artificial insemination with his written consent, or if genetics explains the difference.",
+   "(a) Children conceived as a result of artificial insemination of the wife with the sperm of the husband or that of a donor, or both, are legitimate children of the spouses, provided both spouses authorised or ratified the insemination in a written instrument executed and signed by them before the birth of the child (Art. 164, par. 2). The wife must bear the child; surrogacy arrangements are not recognised. A child conceived with donor sperm, unrelated by blood to the husband, may be legitimate. Without blood ties to either spouse, legitimacy can only arise through adoption.",
+   "(b) Legitimacy may be impugned on the ground that, for biological or other scientific reasons, the child could not have been the husband's, except in the case of artificial insemination under Art. 164, par. 2 (Art. 166(2)). A child of a different race may result from artificial insemination with donor sperm to which both spouses consented in writing, or from recessive genes. The impugnation prospers only if the husband proves the child could not be his and neither explanation applies."
+  ]
+ },
+ {
+  "id": "M-56",
+  "topic": "filiat",
+  "src": "Recit",
+  "q": "Mr. Borja is named as the father in a child's certificate of live birth, but he did not sign it. (a) Does the certificate prove that the child is his? (b) May an unsigned private handwritten instrument be used to prove filiation?",
+  "a": [
+   "(a) Not by itself. (b) Yes, as evidence together with other proof, though not as a voluntary recognition.",
+   "(a) If Mr. Borja was married to the mother when the child was conceived or born, the child is presumed his legitimate child (Art. 164), whatever the birth certificate shows. If he was not, the child is illegitimate, and filiation may be established by the record of birth in the civil register (Arts. 172 and 175). But a birth certificate is proof of the father's recognition only if he signed it or took part in preparing it. An unsigned certificate naming him is not proof of filiation against him.",
+   "(b) A private handwritten instrument signed by the parent concerned proves filiation by itself (Art. 172(2)). An unsigned one is not a voluntary recognition, but it may be used as evidence of open and continuous possession of status, or as other means allowed by the Rules of Court, together with other evidence (Art. 172, par. 2). Courts have considered a father's diary, letters and statements of the grandparents as part of the evidence of filiation."
+  ]
+ },
+ {
+  "id": "M-57",
+  "topic": "names",
+  "src": "New (written for this bank)",
+  "q": "Rhea, an illegitimate child, has used her mother's surname since birth. Her father acknowledged her in a public document. Her father now insists that she use his surname, and Rhea, now 17, refuses. May he compel her?",
+  "a": [
+   "No. The use of the father's surname by an acknowledged illegitimate child is permissive, not mandatory.",
+   "Under Art. 176, as amended by R.A. 9255, illegitimate children use the surname of their mother, but they may use the surname of their father if he expressly recognises their filiation in the record of birth, in a public document or in a private handwritten instrument. In Grande v. Antonio, the Court held that the word 'may' makes the use of the father's surname permissive, and the father cannot compel the child to use it. The child's choice and best interest control.",
+   "Rhea may keep her mother's surname."
+  ]
+ },
+ {
+  "id": "M-58",
+  "topic": "adopt",
+  "src": "New (written for this bank)",
+  "q": "Spouses Ana, a Filipino, and Ben, an American, both residing in the Philippines, wish to adopt Ana's 10-year-old niece. Ben has lived in the Philippines for only one year. Under R.A. 11642, may they adopt the child domestically?",
+  "a": [
+   "Yes, if they meet the other qualifications. Ben's five-year residency requirement may be waived because he is married to a Filipino and seeks to adopt jointly with her a relative within the fourth degree of the Filipino spouse.",
+   "Under R.A. 11642, Sec. 21(e), a foreign national may adopt if he has been a permanent or habitual resident of the Philippines for at least five years before filing, has the same qualifications as a Filipino adopter, comes from a country with diplomatic relations with the Philippines, and his country will recognise the adoption and allow the child to enter as his adoptee. The residency requirement may be waived for (1) a former Filipino who seeks to adopt a relative within the fourth degree; (2) an alien who seeks to adopt the legitimate child of his Filipino spouse; and (3) an alien married to a Filipino who seeks to adopt jointly with the spouse a relative within the fourth degree of the Filipino spouse.",
+   "Ana's niece is related to her in the third degree. Ben, married to Ana, falls under the third exception. Spouses must adopt jointly, except in the cases the law specifies, and they may do so here. The other requirements for a foreign adopter, including recognition of the adoption by his country, still apply. Ana must be at least 25 and at least sixteen years older than the child."
+  ]
+ },
+ {
+  "id": "M-59",
+  "topic": "support",
+  "src": "New (written for this bank)",
+  "q": "Carlo, 24, has finished college but is reviewing for the bar. He asks his father to continue supporting him. Is his father obliged to?",
+  "a": [
+   "Yes, to a reasonable extent. Support includes the education of a person entitled to it, even beyond the age of majority.",
+   "Support comprises everything indispensable for sustenance, dwelling, clothing, medical attendance, education and transportation. The education of the person entitled to support includes schooling or training for some profession, trade or vocation, even beyond the age of majority (Art. 194). Parents and their legitimate children are obliged to support each other (Art. 195).",
+   "Bar review is training for a profession, so it falls within the education Art. 194 covers. The amount is proportionate to the father's resources and Carlo's needs (Art. 201), and may be reduced if Carlo can support himself or delays unreasonably."
+  ]
+ },
+ {
+  "id": "M-60",
+  "topic": "pa",
+  "src": "New (written for this bank)",
+  "q": "During a school field trip, Rozanno, a 17-year-old student, injures a classmate. The classmate sues the school, the teacher in charge and Rozanno's parents. Who is liable?",
+  "a": [
+   "The school, its administrators and the teacher are principally and solidarily liable, and the parents are subsidiarily liable, unless the defendants prove due diligence.",
+   "Schools, their administrators and teachers, or the individual, entity or institution engaged in child care, have special parental authority and responsibility over the minor child while under their supervision, instruction or custody (Art. 218). This includes authorised activities inside or outside the school premises, such as field trips. They are principally and solidarily liable for damages caused by the acts or omissions of the unemancipated minor; the parents are subsidiarily liable (Art. 219). They may avoid liability by proving they exercised the proper diligence required under the circumstances.",
+   "Rozanno, 17, is still a minor, so Arts. 218 and 219 apply. Had he been 18 or older, these articles would not apply, and only Rozanno would be liable, unless the school or his parents were themselves negligent."
+  ]
+ },
+ {
+  "id": "M-61",
+  "topic": "eman",
+  "src": "New (written for this bank)",
+  "q": "Dina, 19, wants to marry without asking her parents. She also wants to buy a car on credit in her own name. May she do both without her parents?",
+  "a": [
+   "She may buy the car on her own, but she needs parental consent to marry.",
+   "Emancipation takes place upon reaching the age of majority at eighteen, and the emancipated person is qualified for all acts of civil life, save the exceptions established by existing laws in special cases (Art. 234, as amended by R.A. 6809). One such exception is marriage: contracting parties aged 18 to 21 must obtain parental consent (Art. 236, as amended). Without it, the marriage is voidable under Art. 45(1).",
+   "Dina, 19, may enter into contracts, including a credit purchase of a car. But to marry, she needs her parents' written consent."
+  ]
+ },
+ {
+  "id": "M-62",
+  "topic": "funerals",
+  "src": "New (written for this bank)",
+  "q": "Luis dies without leaving instructions on his funeral. His widow wants him cremated, while his adult children want him buried in their hometown. Whose wishes prevail?",
+  "a": [
+   "The widow decides, after consulting the family, unless Luis's religious beliefs settle the form of the funeral.",
+   "The duty and the right to make arrangements for the funeral of a relative follow the order established for support under Art. 199 (Art. 305, NCC), so the surviving spouse comes first, followed by the descendants in the nearest degree. The funeral follows the expressed wishes of the deceased. Absent an expression, his religious beliefs or affiliation determine the funeral rites. In case of doubt, the person obliged to make the arrangements decides the form of the funeral after consulting the other members of the family (Art. 307, NCC).",
+   "Luis left no instructions. If his religion does not settle whether he should be cremated or buried, the widow decides, after consulting the children."
+  ]
+ },
+ {
+  "id": "M-63",
+  "topic": "civreg",
+  "src": "New (written for this bank)",
+  "q": "Jo's birth certificate states her sex as 'male' because of a clerical error; she has always been female. May she correct it administratively?",
+  "a": [
+   "Yes. Under R.A. 10172, a clerical or typographical error in the entry of sex may be corrected administratively by the local civil registrar.",
+   "R.A. 9048, as amended by R.A. 10172, allows the city or municipal civil registrar to correct clerical or typographical errors in the civil register, including errors in the day and month of birth and the sex of a person, where it is patently clear that there was a clerical or typographical error. The petitioner must submit a medical certification that she has not undergone sex reassignment surgery.",
+   "A correction that is not clerical, such as one based on a change of gender identity, requires a judicial proceeding under Rule 108 and is not allowed on that basis alone (Silverio v. Republic). In Republic v. Cagandahan, the Court allowed a change of entry for a person with congenital adrenal hyperplasia in a Rule 108 proceeding."
+  ]
+ },
+ {
+  "id": "M-64",
+  "topic": "void",
+  "src": "New (written for this bank)",
+  "q": "Mara petitions to declare her marriage to Paolo void under Art. 36. She presents no psychiatrist but testifies, with Paolo's sister, about his behaviour since college: chronic lying, total refusal to work, and leaving her and their child for months without a word. Can the petition be granted without expert testimony?",
+  "a": [
+   "Yes. Expert testimony is no longer required.",
+   "In Tan-Andal v. Andal (2021), the Court held that psychological incapacity is a legal, not a medical, concept. It need not be a mental illness or personality disorder, and it may be proven by ordinary witnesses who observed the spouse's behaviour before the marriage. It must be shown that the spouse's personality structure makes it impossible for him to understand and comply with his essential marital obligations, and the incapacity must be grave, existing at the time of the marriage, and incurable in the legal sense of being enduring and persistent with respect to the specific partner. The standard of proof is clear and convincing evidence.",
+   "Paolo's sister knew him before the marriage and can attest to the juridical antecedence of his behaviour. If the court finds the evidence clear and convincing that his behaviour reflects a personality structure making him unable to perform his obligations, rather than mere refusal, the petition may be granted."
+  ]
+ },
+ {
+  "id": "M-65",
+  "topic": "req",
+  "src": "New (written for this bank)",
+  "q": "Liza, a Filipino, married Kenji, a Japanese national. Kenji obtained a divorce in Japan. Liza then filed a petition for recognition of the foreign divorce, presenting only a photocopy of the divorce decree. Should the petition be granted?",
+  "a": [
+   "Not on that evidence. The divorce decree and the Japanese law on divorce must both be proven as facts.",
+   "Art. 26, par. 2 allows the Filipino spouse to remarry if a divorce is validly obtained abroad capacitating the alien spouse to remarry. Philippine courts do not take judicial notice of foreign laws and judgments; both must be alleged and proven like any other fact (Garcia v. Recio). The decree and the foreign law, as official records, must be proven by an official publication or by a copy attested by the officer having legal custody, with a certificate from the Philippine embassy or consulate, or by apostille (Rule 132, Secs. 24 and 25).",
+   "A photocopy is insufficient. Rather than dismissing outright, courts have remanded such cases to allow the presentation of competent proof of the decree and of Japanese law (Corpuz v. Sto. Tomas)."
+  ]
+ },
+ {
+  "id": "M-66",
+  "topic": "patern",
+  "src": "New (written for this bank)",
+  "q": "A child was born 150 days after the wedding of Rina and Tom. Tom, who had been abroad when the child was conceived, wants to impugn the child's legitimacy. Within what period must he file, and on what ground?",
+  "a": [
+   "He must file within one year from knowledge of the birth or its recording, if he lives in the same city or municipality where the birth took place or was recorded. The ground is physical impossibility of access.",
+   "A child conceived or born during the marriage is legitimate (Art. 164). Legitimacy may be impugned only on the grounds in Art. 166, including physical impossibility for the husband to have sexual intercourse with his wife within the first 120 days of the 300 days immediately preceding the birth because he was living separately in such a way that sexual intercourse was not possible (Art. 166(1)(b)). The action must be brought within one year from knowledge of the birth or its recording, two years if the husband resides elsewhere in the Philippines, and three years if he resides abroad (Art. 170).",
+   "If Tom was abroad during the entire period of possible conception, that is a ground. He must file within the applicable period. Only the husband, or his heirs in the cases under Art. 171, may impugn."
+  ]
+ },
+ {
+  "id": "M-67",
+  "topic": "filiat",
+  "src": "New (written for this bank)",
+  "q": "Ella, an illegitimate child, sues for recognition by her alleged father after his death, relying on open and continuous possession of the status of an illegitimate child. Will her action prosper?",
+  "a": [
+   "No. An action based on open and continuous possession of status must be filed during the lifetime of the alleged parent.",
+   "Illegitimate children may establish filiation in the same way and on the same evidence as legitimate children (Art. 175). When the action is based on the second paragraph of Art. 172, which includes open and continuous possession of status, it may be brought only during the lifetime of the alleged parent. When it is based on a record of birth or a signed admission under the first paragraph, it may be brought during the child's lifetime.",
+   "Ella's alleged father has died, so her action based on possession of status no longer prospers. She may still prove filiation if she has a record of birth signed by him, or an admission in a public document or a signed private handwritten instrument."
+  ]
+ },
+ {
+  "id": "M-68",
+  "topic": "filiat",
+  "src": "New (written for this bank)",
+  "q": "Ana and Ben, both free to marry each other, have a child. They later marry. What is the child's status? Would it differ if Ben had been married to someone else when the child was conceived?",
+  "a": [
+   "The child is legitimated. If Ben had a legal impediment at the time of conception, the child cannot be legitimated.",
+   "Only children conceived and born outside wedlock of parents who, at the time of conception, were not disqualified by any impediment to marry each other, or were so disqualified only because either or both were below eighteen, may be legitimated (Art. 177, as amended by R.A. 9858). Legitimation takes place by a subsequent valid marriage of the parents, and its effects retroact to the time of the child's birth (Arts. 178 and 180).",
+   "Ana and Ben were free to marry when the child was conceived, so their marriage legitimates the child. If Ben was then married to another, the impediment of a prior marriage bars legitimation. The child remains illegitimate, though he may be adopted."
+  ]
+ }
+]
