@@ -77,3 +77,4 @@
 .rv .commb p.tl-view{padding:7px 11px;border-radius:7px;border:1px dashed var(--line)}
 .rv .commb strong.tl-sub{display:block;margin:0 0 5px;font-size:.97em}
 .rv .commb>:last-child,.rv .commb .tl-sec>:last-child{margin-bottom:0}
+.rv p.intro{font-size:1.03em;line-height:1.68;margin:8px 0 14px;color:var(--ink)}
