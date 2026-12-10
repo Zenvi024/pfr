@@ -1,0 +1,545 @@
+{
+"X-1": {
+"r": "FC Art. 45 lists six grounds for annulment. Only fraud (45[3]) and force, intimidation or undue influence (45[4]) are defects of consent; the others are not.",
+"a": "Lack of parental consent, unsound mind, impotence and a serious, incurable STD make a marriage voidable even if consent was freely given, so the statement is true."
+},
+"X-2": {
+"r": "FC Art. 45(5) requires physical incapacity to consummate (impotence), not sterility. Art. 45(2) covers unsound mind at the time of the marriage, and Tolentino treats somnambulism like insanity.",
+"s": [
+"False: sterility is inability to procreate, not to copulate, so it is not a ground (Sarao v. Guevara).",
+"True under the key: a sleepwalker cannot understand the nature of the act, which is the test of unsound mind under Art. 45(2)."
+]
+},
+"X-3": {
+"r": "FC Art. 35(5) makes a marriage through mistake as to identity void. FC Art. 46(2) counts as fraud only concealment of pregnancy by a man other than the husband.",
+"s": [
+"False: mistake as to identity makes the marriage void (Art. 35[5]), not voidable.",
+"False: the statement omits \"by a man other than her husband\"; concealing a pregnancy by the husband himself is not fraud."
+]
+},
+"X-4": {
+"r": "NCC 15: laws on status and capacity bind Filipinos even abroad, so their marriage can be annulled only on Art. 45 grounds. Art. 45(5) covers impotence, not sterility.",
+"a": "Emmanuel and Margarita are Filipinos, so Kenyan law on annulment does not apply, and sterility is not an Art. 45 ground.",
+"w": [
+"Lex loci celebrationis governs form, not the grounds for annulling a marriage of Filipinos.",
+"Correct: sterility is not among the Art. 45 grounds, which govern Filipinos.",
+"Sterility (inability to procreate) is not physical incapacity to consummate.",
+"A Philippine court has jurisdiction over Filipinos residing here."
+]
+},
+"X-5": {
+"r": "FC Arts. 14 and 45(1): a party aged 18 to below 21 needs parental consent; without it the marriage is voidable.",
+"a": "Both parties were 19 and had no parental consent, so the marriage is voidable, valid until annulled.",
+"w": [
+"It is not valid in every respect: it may be annulled under Art. 45(1).",
+"Lack of parental consent makes a marriage voidable, not void.",
+"Correct: voidable under Art. 45(1).",
+"No crime is committed by marrying without parental consent."
+]
+},
+"X-6": {
+"r": "FC Art. 45(1): no parental consent for a party 18 to below 21 makes the marriage voidable. Step-siblings are not among the relationships in Arts. 37 and 38.",
+"a": "Solenn was 19 and Sonny 20, and they married against their parents' wishes, so the marriage is voidable; being step-siblings is no impediment.",
+"w": [
+"Art. 38 covers step-parents and step-children, not step-siblings.",
+"Correct: voidable for lack of parental consent; the step relationship is immaterial.",
+"A license and a church wedding do not supply the missing parental consent.",
+"Being raised together does not create an impediment."
+]
+},
+"X-7": {
+"r": "FC Art. 45(1): a marriage without parental consent of a party 18 to below 21 is voidable, valid until annulled, and ratified by free cohabitation after 21.",
+"a": "B's marriage is valid until annulled and becomes unassailable if B, after 21, freely cohabits with A or if the action prescribes, so the statement is true."
+},
+"X-8": {
+"r": "FC Art. 47(1): the parent or guardian who did not consent may sue at any time before the party reaches 21. The age of majority is 18.",
+"a": "Two years after majority the child is 20, still below 21, so the parents may still sue. The statement is true."
+},
+"X-9": {
+"r": "FC Art. 47(1): the parent or guardian may sue only before the party reaches 21; the party alone may sue within five years after 21.",
+"a": "Five years after majority the child is 23, past the parents' deadline, so the statement is false."
+},
+"X-10": {
+"r": "FC Art. 47 sets who may sue and when: (1) parents before the party reaches 21; (2) the sane spouse without knowledge, before either dies; (3) fraud, within five years after discovery; (4) force, within five years after it ceased.",
+"a": "Parents may not use five years from the wedding: a party married at 18 reaches 21 in about three years, so choice A is the exception.",
+"w": [
+"Correct: the parents' action ends when the child reaches 21, not five years after the wedding.",
+"Accurate under Art. 47(4).",
+"Accurate under Art. 47(2).",
+"Accurate under Art. 47(3).",
+"Wrong, because choice A is correct."
+]
+},
+"X-11": {
+"r": "FC Art. 47(1): the five years after reaching 21 belong to the party; the parents may sue only before the party reaches 21.",
+"a": "Choice B gives the party's period to the parents, so it is the exception.",
+"w": [
+"Accurate under Art. 47(3).",
+"Correct: the parents cannot sue after the child reaches 21.",
+"Accurate under Art. 47(4).",
+"Accurate under Art. 47(2).",
+"Wrong, because choice B is correct."
+]
+},
+"X-12": {
+"r": "FC Art. 47(1) and (3): lack of parental consent may be raised by the party within five years after 21 or by the parent before the party reaches 21; fraud is sued on within five years after discovery.",
+"s": [
+"False: not absolutely true, because the parent may also sue before the party reaches 21.",
+"False: the five years for fraud run from discovery, not from the wedding."
+]
+},
+"X-13": {
+"r": "RA 6809 sets majority at 18, so a 19-year-old may sue in his own name. FC Art. 47(1) gives the party until five years after reaching 21.",
+"a": "The 19-year-old married without parental consent, so the marriage is voidable, and his action six months later is timely and filed by a person of age. True."
+},
+"X-14": {
+"r": "FC Art. 47(1): for lack of parental consent, the parents may sue at any time before the party reaches 21.",
+"a": "Josie married at 18 without consent and is now 19, so her parents may bring the action; battering is not an Art. 45 ground.",
+"w": [
+"Dante, the party of age, has no cause of action under Art. 47.",
+"Correct: the parents may sue before Josie turns 21.",
+"Josie herself may sue only within five years after reaching 21.",
+"The State participates only to prevent collusion (Art. 48); it does not bring the action."
+]
+},
+"X-15": {
+"r": "FC Art. 47(1): the parents may sue only before the party reaches 21. FC Art. 45(1): free cohabitation after 21 ratifies the marriage.",
+"a": "Linda, 20 at the wedding, is about 26 after six years, so her parents' right has lapsed, and the couple's cohabitation after 21 ratified the marriage.",
+"w": [
+"Correct: only the couple may sue after 21, and their cohabitation ratified the marriage.",
+"The failure of earnest efforts is not the controlling reason; the parents' action has lapsed in any case.",
+"Voidability does not help parents whose time to sue has passed.",
+"The parents' lack of consent no longer gives them a cause of action after Linda reached 21."
+]
+},
+"X-16": {
+"r": "FC Art. 47(1): the parents may sue only before the party reaches 21; the party may sue within five years after reaching 21, unless she ratified by free cohabitation.",
+"a": "G was 19 at the wedding and is 22 three years later, so her parents can no longer sue; only G may.",
+"w": [
+"The parents' period is not five years from the marriage.",
+"Lack of parental consent makes the marriage voidable, not void.",
+"Correct: the parents' right lapsed when G turned 21; only G may sue.",
+"G's own action has not prescribed; she has until five years after reaching 21."
+]
+},
+"X-17": {
+"r": "FC Art. 47(1): the party whose parents did not consent must sue within five years after reaching 21.",
+"a": "A married just before turning 20; when the eldest child is seven, A is at least about 27, past the age-26 deadline.",
+"w": [
+"The marriage was voidable, but the action has prescribed.",
+"Filing after 21 is allowed; the problem is filing after 26.",
+"Correct: more than five years passed after A reached 21.",
+"The party himself may also sue, within five years after 21.",
+"Wrong, because choice C is correct."
+]
+},
+"X-18": {
+"r": "FC Art. 47(2): for unsound mind, the sane spouse without knowledge, or a relative, guardian or person with legal charge of the insane, may sue before either party dies; the insane spouse may sue during a lucid interval or after regaining sanity.",
+"s": [
+"True: verbatim Art. 47(2).",
+"False: no five-year period applies to the insane spouse."
+]
+},
+"X-19": {
+"r": "FC Art. 45: the ground must exist at the time of the marriage; unsound mind arising later is not a ground.",
+"a": "B was sane at the wedding and became insane only in 2022, so A cannot seek annulment on that ground.",
+"w": [
+"Supervening insanity is not a ground, so there is no five-year period to run.",
+"The action before the death of either party presupposes insanity at the time of the marriage.",
+"Correct: the insanity must exist when the marriage is celebrated.",
+"Insanity makes a marriage voidable, never void.",
+"Wrong, because choice C is correct."
+]
+},
+"X-20": {
+"r": "FC Art. 47(2): only the sane spouse who had no knowledge of the other's insanity may sue on that ground.",
+"s": [
+"True: verbatim Art. 47(2).",
+"False: a spouse who married knowing of the insanity has no action and is in estoppel."
+]
+},
+"X-21": {
+"r": "FC Art. 45(1)–(3): free cohabitation ratifies only when done after the defect ends (after 21; after coming to reason; with full knowledge of the fraud).",
+"a": "For lack of parental consent the parent may sue regardless of the child's cohabitation before 21, so cohabitation is not a defense there.",
+"w": [
+"Correct: the parent's action is not barred by the child's cohabitation before 21.",
+"Cohabitation by the insane spouse after coming to reason is a defense.",
+"Cohabitation with full knowledge of the fraud is a defense.",
+"Not all: B and C carry a cohabitation defense.",
+"Wrong, because choice A is correct."
+]
+},
+"X-22": {
+"r": "FC Art. 45: grounds (1) to (4) carry a ratification clause; grounds (5) impotence and (6) STD do not.",
+"a": "Physical incapacity to consummate cannot be ratified by free cohabitation, so it is the exception.",
+"w": [
+"Free cohabitation after 21 bars this ground.",
+"Free cohabitation by the insane spouse after coming to reason bars this ground.",
+"Correct: impotence has no ratification clause.",
+"Free cohabitation with full knowledge of the fraud bars this ground.",
+"Wrong, because choice C is correct."
+]
+},
+"X-23": {
+"r": "FC Art. 45(4): intimidation makes a marriage voidable, but it is ratified if the party freely cohabits after the intimidation ceased.",
+"a": "Judy freely cohabited with Baldo after the intimidation ended, so the marriage was ratified and cannot be annulled.",
+"w": [
+"An annulment action prescribes in five years (Art. 47[4]); only void marriages are imprescriptible.",
+"Correct: ratified by free cohabitation after the intimidation ceased.",
+"The five years run from cessation of the intimidation, not from the wedding.",
+"Judy's consent was vitiated, not absent, and the defect was ratified."
+]
+},
+"X-24": {
+"r": "FC Art. 45(1): lack of parental consent is barred if the party, after reaching 21, freely cohabits with the other as husband and wife.",
+"a": "A's action at 23 is timely, but A ratified the marriage by living with B after turning 21.",
+"w": [
+"Timeliness does not save an action on a ground already ratified.",
+"The party, not the parents, ratifies by free cohabitation after 21.",
+"Correct: A ratified the marriage after reaching 21.",
+"A himself may sue within five years after reaching 21.",
+"Wrong, because choice C is correct."
+]
+},
+"X-25": {
+"r": "FC Art. 46 lists the only kinds of fraud: (1) non-disclosure of a final conviction of a crime involving moral turpitude; (2) concealed pregnancy by another man; (3) concealed STD, regardless of its nature, existing at the wedding; (4) concealed drug addiction, alcoholism or homosexuality.",
+"a": "A serious STD existing at the wedding falls within Art. 46(3); A and B leave out the qualifiers the law requires.",
+"w": [
+"Incomplete: the crime must involve moral turpitude.",
+"Incomplete: the pregnancy must be by a man other than the husband.",
+"Correct: concealment of an existing STD of any nature is fraud.",
+"Not all: A and B are incomplete.",
+"Wrong, because choice C is correct."
+]
+},
+"X-26": {
+"r": "FC Art. 46(1): the non-disclosed conviction must be by final judgment and for a crime involving moral turpitude.",
+"a": "The statement omits moral turpitude, so it is not absolutely true. False."
+},
+"X-27": {
+"r": "FC Art. 46(1) requires only a final conviction of a crime involving moral turpitude; the Civil Code's two-year minimum penalty was dropped.",
+"a": "Moral turpitude depends on the nature of the crime, not the length of the penalty, so a 30-day sentence can qualify. True."
+},
+"X-28": {
+"r": "FC Art. 46(1): non-disclosure of a final conviction of a crime involving moral turpitude is fraud, a ground under Art. 45(3).",
+"a": "Theft involves moral turpitude and Manuel hid his conviction; Marianne left on learning of it, so she did not ratify.",
+"w": [
+"The law has no rule that marriage forgives past wrongs.",
+"Correct: non-disclosure of the theft conviction is fraud.",
+"The rule favoring marriage does not override an express ground.",
+"Serving the sentence does not erase the conviction."
+]
+},
+"X-29": {
+"r": "FC Art. 46(2): fraud is concealment by the wife that she was pregnant by a man other than her husband.",
+"a": "The statement omits \"by a man other than her husband\", so it is not absolutely true. False."
+},
+"X-30": {
+"r": "FC Art. 46(2) punishes concealment of the pregnancy. A man who had relations with the woman before the wedding knows she is unchaste and cannot claim fraud.",
+"a": "The wife disclosed the pregnancy and the man had relations with her, so there was no concealment. False."
+},
+"X-31": {
+"r": "FC Art. 46(1) needs only a final conviction for a crime of moral turpitude; Art. 46(2) needs concealment of the pregnancy.",
+"s": [
+"False: the Family Code dropped the two-year penalty requirement.",
+"True: if the husband knew of the pregnancy, nothing was concealed."
+]
+},
+"X-32": {
+"r": "FC Art. 46, last paragraph: no misrepresentation or deceit as to character, health, rank, fortune or chastity is fraud.",
+"a": "A prior life as a prostitute goes to character and chastity, so there is no ground for annulment, nullity or legal separation.",
+"w": [
+"Deceit as to chastity is not fraud under Art. 46.",
+"No ground for nullity exists in these facts.",
+"Acts before the marriage are not grounds for legal separation.",
+"Correct: he has no remedy."
+]
+},
+"X-33": {
+"r": "FC Art. 46 enumerates the only kinds of fraud; its last paragraph excludes deceit as to chastity.",
+"a": "Concealing pre-marital sexual relations goes to chastity, so it is the exception.",
+"w": [
+"Fraud under Art. 46(1).",
+"Fraud under Art. 46(3).",
+"Fraud under Art. 46(4).",
+"Correct: deceit as to chastity is not fraud."
+]
+},
+"X-34": {
+"r": "FC Art. 45(6) requires an STD existing at the wedding, serious and apparently incurable, sued on within five years. Art. 46 excludes deceit as to chastity.",
+"s": [
+"False: not absolutely true, because the STD must have existed at the time of the marriage and the action must be timely.",
+"False: pre-marital relationships go to chastity, which is not fraud."
+]
+},
+"X-35": {
+"r": "FC Art. 46 is exclusive; deceit as to character, health, rank, fortune or chastity is not fraud.",
+"a": "Only non-disclosure of a conviction for a crime involving moral turpitude is in the list.",
+"w": [
+"A lewd past and a prior child go to chastity and character.",
+"Wealth and family status go to fortune and rank.",
+"Correct: Art. 46(1).",
+"A secret resolve not to consummate is not in the list.",
+"Wrong, because choice C is correct."
+]
+},
+"X-36": {
+"r": "FC Art. 46(4): concealment of homosexuality existing at the wedding is fraud, making the marriage voidable under Art. 45(3).",
+"a": "Rene hid that he was gay, so Lily may sue for annulment within five years after discovery.",
+"w": [
+"Correct: concealed homosexuality is fraud.",
+"Homosexuality is not, by itself, psychological incapacity.",
+"Divorce obtained by Filipinos abroad is not recognized here.",
+"The law gives her an express remedy."
+]
+},
+"X-37": {
+"r": "FC Art. 46(4): concealed drug addiction existing at the wedding is fraud (five years from discovery). FC Art. 55(5): drug addiction is a ground for legal separation (five years from occurrence, Art. 57).",
+"a": "If the addiction existed and was hidden at the wedding Baby may seek annulment; in any case she may seek legal separation.",
+"w": [
+"Correct: both remedies are open, each within its own period.",
+"Drug addiction is a ground for both remedies.",
+"Concealed addiction existing at the wedding is fraud.",
+"Addiction is not, by itself, psychological incapacity."
+]
+},
+"X-38": {
+"r": "FC Art. 46(4): fraud vitiates the injured party's consent. Art. 47(3): sue within five years from discovery.",
+"a": "A's later rehabilitation does not cure B's vitiated consent; B left on discovery, so B may sue until 2028.",
+"w": [
+"Correct: the action lies within five years from discovery.",
+"The defect is in B's consent, which rehabilitation does not cure.",
+"Annulment actions prescribe.",
+"Addiction is not, by itself, psychological incapacity.",
+"Wrong, because choice A is correct."
+]
+},
+"X-39": {
+"r": "FC Art. 45: the ground must exist at the time of the marriage; Art. 46(4) covers only concealment of alcoholism existing then.",
+"a": "B's alcoholism began after the wedding, so there is no ground for annulment at all, for none of the reasons given.",
+"w": [
+"Alcoholism after the wedding is not a ground, so timeliness is irrelevant.",
+"The age-21 period applies only to lack of parental consent.",
+"The petition fails because there is no ground, not because of the period.",
+"The petition fails because there is no ground, not because of the period.",
+"Correct: none of the reasons given is right."
+]
+},
+"X-40": {
+"r": "FC Art. 46(3): concealment of an STD of any nature is fraud only if the disease existed at the time of the marriage.",
+"a": "The statement omits \"existing at the time of the marriage\", so it is not absolutely true. False."
+},
+"X-41": {
+"r": "FC Art. 46(3) requires the STD to exist at the wedding. Under Barcelona v. CA and A.M. No. 02-11-10-SC, the root cause of psychological incapacity need not be alleged.",
+"s": [
+"False: the qualifier \"existing at the time of the marriage\" is missing.",
+"False: the petition need only allege the facts showing the incapacity."
+]
+},
+"X-42": {
+"r": "FC Art. 46(3) requires the STD to exist at the wedding. FC Art. 4: absence of an essential or formal requisite makes the marriage void, except Art. 35(2).",
+"s": [
+"False: the qualifier \"existing at the time of the marriage\" is missing.",
+"True: the Art. 35(2) exception concerns a formal requisite, so absence of an essential requisite always voids the marriage."
+]
+},
+"X-43": {
+"r": "FC Art. 45(6): the STD must be serious and appear incurable. \"Regardless of its nature\" belongs to Art. 46(3), where the ground is concealment.",
+"a": "Without concealment, a minor or curable STD is not a ground, so the statement is false."
+},
+"X-44": {
+"r": "FC Art. 46(3): concealment of an STD of any nature existing at the wedding is fraud.",
+"a": "A serious, incurable STD is within \"regardless of its nature\", so concealing it is fraud (and Art. 45[6] is also available). True."
+},
+"X-45": {
+"r": "FC Art. 45(5) and (6) have no ratification clause; fraud under Art. 45(3) is ratified by free cohabitation with full knowledge.",
+"s": [
+"False: an Art. 45(6) ground cannot be ratified.",
+"True: the ground is fraud, which full-knowledge cohabitation ratifies."
+]
+},
+"X-46": {
+"r": "FC Art. 45: grounds must exist at the time of the marriage; an STD contracted later is neither a ground nor concealable fraud.",
+"a": "The husband contracted the STD after the wedding, so the action fails. False."
+},
+"X-47": {
+"r": "FC Art. 45(6): an STD existing at the wedding, serious and apparently incurable; FC Art. 47(5): within five years after the marriage; no ratification.",
+"a": "The wife must prove that the herpes existed at the wedding, is serious and appears incurable.",
+"w": [
+"Correct: these are the elements of Art. 45(6).",
+"A criminal conviction is irrelevant to Art. 45(6).",
+"The STD must exist at the time of the marriage.",
+"Cohabitation does not bar an Art. 45(6) action."
+]
+},
+"X-48": {
+"r": "FC Art. 45(6) has no ratification clause; the only limit is five years after the marriage (Art. 47[5]).",
+"a": "Two years of cohabitation do not bar an Art. 45(6) action (they would bar a fraud action under Art. 46[3]). False."
+},
+"X-49": {
+"r": "FC Art. 47(5): only the injured party may sue under Art. 45(6); a spouse who married knowing of the disease is not injured and is in estoppel.",
+"a": "Joseph knew of Yvette's HIV before the wedding, so he cannot sue.",
+"w": [
+"The disease qualifies, but Joseph is not an injured party.",
+"Timeliness does not help a party who has no action.",
+"Correct: Joseph knew of the disease and is not an injured party.",
+"An Art. 45(6) ground is not ratified by cohabitation."
+]
+},
+"X-50": {
+"r": "FC Art. 45(6) rests on the existence of a serious, incurable STD at the wedding, not on fraud; it cannot be ratified; sue within five years after the marriage.",
+"a": "James's ignorance of his disease is no defense, the birth of a child does not ratify, and Bethel sued about two years after the wedding.",
+"w": [
+"Good faith is irrelevant: the ground is the disease, not fraud.",
+"Art. 45(6) is not subject to ratification.",
+"Correct: the ground does not depend on fraud or bad faith.",
+"Legal separation is not the remedy for a pre-existing STD."
+]
+},
+"X-51": {
+"r": "FC Art. 45(6): a serious, apparently incurable STD existing at the wedding makes the marriage voidable.",
+"a": "Ador had AIDS before the wedding, so the marriage is voidable at Becky's instance if she did not know.",
+"w": [
+"A serious, incurable STD is an Art. 45 ground.",
+"The marriage has all requisites; public policy does not void it.",
+"Correct: voidable under Art. 45(6).",
+"A disease is not, by itself, psychological incapacity."
+]
+},
+"X-52": {
+"r": "FC Art. 47(5): an Art. 45(6) action must be filed within five years after the marriage, counted from the wedding.",
+"a": "The five years from January 1, 2019 ended in January 2024, so the February 14, 2024 filing is late.",
+"w": [
+"No ratification is true, but the action has prescribed.",
+"The period runs from the wedding, not from discovery.",
+"Correct: filed more than five years after the marriage.",
+"The birth of a child does not ratify an Art. 45(6) marriage.",
+"Wrong, because choice C is correct."
+]
+},
+"X-53": {
+"r": "FC Art. 45(4) with NCC 1335: a threat to enforce a just or legal claim through competent authority does not vitiate consent.",
+"a": "Marforth threatened an immorality complaint that was well founded, so Ricky's consent was not vitiated.",
+"w": [
+"That Ricky would not otherwise have married does not make a lawful threat intimidation.",
+"A threat to enforce a just claim does not vitiate consent.",
+"Correct: the threat was just and legal.",
+"Intimidation by a third person can vitiate consent; that is not the reason."
+]
+},
+"X-54": {
+"r": "FC Art. 45(4) with NCC 1335: a threat to prosecute a crime the person actually committed is just and legal and is not duress.",
+"a": "A really seduced B, so the father's threat to prosecute did not vitiate A's consent.",
+"w": [
+"A lawful threat to prosecute is not intimidation.",
+"Correct: the threat to prosecute a crime A committed is not duress.",
+"Intimidation by a third person can vitiate consent; that is not the issue here.",
+"Nothing shows the action prescribed.",
+"Wrong, because choice B is correct."
+]
+},
+"X-55": {
+"r": "FC Art. 45(5) has no ratification clause; estoppel bars only a spouse who knew of the impotence before marrying.",
+"a": "Marsha learned of the impotence after the wedding, and her cohabitation does not ratify, so she is not estopped. False."
+},
+"X-56": {
+"r": "FC Art. 45(5) covers incapacity to copulate, not sterility. Tolentino: it must exist at the wedding, continue to trial, appear incurable, and be unknown to the other party.",
+"s": [
+"False: sterility is not physical incapacity to consummate (Sarao v. Guevara).",
+"True: Tolentino's four concurring requisites."
+]
+},
+"X-57": {
+"r": "Jimenez v. Cañizares: impotence cannot be presumed from a refusal to be examined; the presumption favors potency and the marriage.",
+"a": "A decree based only on the wife's refusal to be examined is not valid. False."
+},
+"X-58": {
+"r": "FC Art. 47(5): an action for impotence must be filed within five years after the marriage; it is not subject to ratification.",
+"a": "The five years from March 1, 2019 ended in March 2024, so the June 2024 filing is late.",
+"w": [
+"The period runs from the wedding, not from discovery.",
+"No ratification is true, but the action has prescribed.",
+"Correct: more than five years after the marriage.",
+"Impotence cannot be ratified by cohabitation.",
+"Wrong, because choice C is correct."
+]
+},
+"X-59": {
+"r": "FC Art. 47: fraud, five years from discovery; insanity (sane spouse), any time before either dies; impotence and STD, five years after the marriage; force, five years from cessation.",
+"a": "Only the period for force or intimidation is stated correctly.",
+"w": [
+"Fraud runs from discovery, not from the wedding.",
+"The sane spouse may sue any time before either party dies.",
+"Impotence runs from the marriage, not from discovery.",
+"Correct: Art. 47(4).",
+"Wrong, because choice D is correct."
+]
+},
+"X-60": {
+"r": "A voidable marriage is valid until annulled and may be attacked only directly by the persons in Art. 47; only a void marriage may be attacked collaterally.",
+"s": [
+"False: a voidable marriage cannot be attacked collaterally.",
+"False: heirs are not among those who may sue under Art. 47."
+]
+},
+"X-61": {
+"r": "FC Art. 58: the six-month cooling-off period applies to legal separation only.",
+"a": "Annulment has no six-month rule; its safeguards are in Art. 48. False."
+},
+"X-62": {
+"r": "FC Art. 48: the prosecutor appears to prevent collusion, and no judgment may rest on a stipulation of facts or confession of judgment.",
+"s": [
+"False: no judgment may be based on a stipulation or confession, counsel or not.",
+"True: verbatim Art. 48(1)."
+]
+},
+"X-63": {
+"r": "FC Art. 49: the court provides for support and custody pendente lite only absent adequate provisions in the spouses' written agreement, and provides for visitation rights.",
+"s": [
+"False: the court steps in only if there is no adequate written agreement.",
+"True: verbatim Art. 49."
+]
+},
+"X-64": {
+"r": "FC Art. 50 applies Art. 43(2) to (5) to annulled marriages: liquidation with forfeiture, donations, insurance designation, and disqualification to inherit.",
+"a": "All three choices are effects of annulment, so none is the exception.",
+"w": [
+"An effect under Art. 43(2).",
+"An effect under Art. 43(3).",
+"An effect under Art. 43(4).",
+"No choice is an exception, so \"all of the above\" is wrong.",
+"Correct: every choice is an effect of the decree."
+]
+},
+"X-65": {
+"r": "FC Art. 51: presumptive legitimes are delivered in the partition, but they do not prejudice the children's successional rights and are treated as advances on the legitime.",
+"s": [
+"True: verbatim Art. 51, first paragraph.",
+"False: the delivery is an advance on the legitime, not full satisfaction."
+]
+},
+"X-66": {
+"r": "FC Art. 52: unrecorded judgments, partitions and deliveries of presumptive legitimes do not affect third persons. Nullity under Art. 53 falls on a subsequent marriage.",
+"a": "Non-recording does not make them void, so the statement is false."
+},
+"X-67": {
+"r": "FC Art. 53: a former spouse may remarry only after the Art. 52 recording of the judgment, partition and delivery of presumptive legitimes; otherwise the new marriage is void.",
+"a": "H must first have those recorded before marrying S.",
+"w": [
+"Recording under Art. 52 must come first.",
+"Correct: the Art. 52 recording is the requisite.",
+"The Family Code has no 300-day waiting period.",
+"There is no one-year waiting period."
+]
+},
+"X-68": {
+"r": "FC Art. 54: children conceived or born before the annulment becomes final, and children of a subsequent marriage under Art. 53, are legitimate.",
+"a": "H and W's children and H and S's children are all legitimate, even though the second marriage is void.",
+"w": [
+"Correct: Art. 54 makes both sets legitimate.",
+"Children of a marriage void under Art. 53 are legitimate by express provision.",
+"Annulment does not change the status of children already conceived or born.",
+"Art. 54 makes them all legitimate."
+]
+}
+}

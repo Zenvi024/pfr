@@ -1,0 +1,137 @@
+{
+"S-1": {
+"r": "FC Art. 103 (Art. 130 for CPG): a surviving spouse who remarries without liquidating is under mandatory complete separation of property. Art. 75 gives ACP absent a valid settlement.",
+"a": "Only choice C produces separation of property.",
+"w": [
+"No settlement means ACP for a 1999 marriage.",
+"A void settlement means ACP.",
+"Correct: Art. 103.",
+"A and B lead to ACP.",
+"Wrong, because choice C is correct."
+]
+},
+"S-2": {
+"r": "FC Art. 134: absent an express declaration in the settlement, separation during the marriage happens only by judicial order.",
+"a": "Separation needs a court order.",
+"w": [
+"Even voluntary separation needs court approval (Art. 136).",
+"A ground is only a cause the court considers.",
+"Correct: Art. 134.",
+"Abandonment is only a cause the court considers."
+]
+},
+"S-3": {
+"r": "FC Art. 134: no separation during the marriage without a judicial order; Art. 116 presumes later acquisitions conjugal.",
+"a": "The private agreement is void, and the CPG continues.",
+"w": [
+"It is void, not voidable.",
+"A private agreement cannot dissolve the CPG.",
+"Correct: void; the acquisitions are presumed conjugal.",
+"It is void even between the spouses."
+]
+},
+"S-4": {
+"r": "FC Art. 134: judicial separation may be voluntary or for sufficient cause; voluntary separation needs no cause (Art. 136).",
+"a": "A joint petition needs no cause. False."
+},
+"S-5": {
+"r": "Separation also arises by law (Arts. 103, 130), after legal separation (Arts. 63(2), 66(2)) and by judicial order (Arts. 134, 138).",
+"a": "A settlement is not the only source. False."
+},
+"S-6": {
+"r": "FC Art. 134.",
+"a": "Verbatim. True."
+},
+"S-7": {
+"r": "FC Art. 135(6): separated in fact for at least one year, with reconciliation highly improbable.",
+"a": "Six months is too short. False."
+},
+"S-8": {
+"r": "FC Art. 135, last paragraph: for grounds (1) to (3), the final judgment is enough basis for the decree.",
+"a": "Correct. True."
+},
+"S-9": {
+"r": "FC Art. 135 lists civil interdiction, absence, loss of parental authority, abandonment, abuse of administration and separation in fact.",
+"a": "Imprisonment of more than six years is a legal separation ground (Art. 55(4)).",
+"w": [
+"A cause under Art. 135(1).",
+"A cause under Art. 135(5).",
+"Correct: that is Art. 55(4).",
+"A cause under Art. 135(2)."
+]
+},
+"S-10": {
+"r": "FC Art. 136: a voluntary joint petition needs no cause, but all creditors must be listed and notified.",
+"a": "No cause is required. False."
+},
+"S-11": {
+"r": "FC Art. 137: the regime pays support during the proceedings. Art. 138: complete separation applies after dissolution.",
+"s": [
+"True: Art. 137.",
+"False: complete separation, not ACP, applies."
+]
+},
+"S-12": {
+"r": "FC Art. 140: separation does not prejudice creditors' previously acquired rights.",
+"a": "Verbatim. True."
+},
+"S-13": {
+"r": "FC Art. 141(6): revival by motion when spouses separated in fact for at least one year reconcile; Art. 67 governs the procedure.",
+"a": "Reconciliation after separation in fact allows revival.",
+"w": [
+"Correct: Art. 141(6).",
+"Remarriage is not a ground for revival.",
+"Creditors cannot ask for revival.",
+"A private agreement is not enough."
+]
+},
+"S-14": {
+"r": "FC Art. 141(7): after revival following voluntary separation, no voluntary separation may again be granted.",
+"a": "Only one voluntary round is allowed. False."
+},
+"S-15": {
+"r": "FC Art. 142: guardianship, absence, civil interdiction, and being a fugitive or in hiding.",
+"a": "Separation in fact is not among them.",
+"w": [
+"A ground under Art. 142(3).",
+"A ground under Art. 142(2).",
+"A ground under Art. 142(1).",
+"Correct: not an Art. 142 ground."
+]
+},
+"S-16": {
+"r": "FC Art. 144: in partial separation, property not agreed as separate pertains to the absolute community.",
+"a": "ACP, not CPG. False."
+},
+"S-17": {
+"r": "FC Art. 145: each spouse owns and manages their estate without consent. Art. 146: liability to creditors for family expenses is solidary.",
+"s": [
+"True: Art. 145.",
+"False: solidary, not joint."
+]
+},
+"S-18": {
+"r": "FC Art. 146: family expenses are borne in proportion to income, or else to the market value of separate properties.",
+"a": "Not equally. False."
+},
+"S-19": {
+"r": "Lacson v. San Jose-Lacson: dissolution during the marriage is allowed with prior judicial sanction; creditors must be notified (Garcia v. Manzano; FC Art. 136).",
+"a": "Court approval makes the dissolution valid.",
+"w": [
+"Spouses may agree, with court approval.",
+"Court approval is required.",
+"Correct: judicial sanction validates it.",
+"Voluntary judicial separation also dissolves it."
+]
+},
+"S-20": {
+"r": "De la Cruz v. De la Cruz: mere physical separation with diligent administration and support is not abandonment; Art. 135(6) needs at least one year.",
+"a": "H still manages and supports, so there is no abandonment.",
+"w": [
+"Correct: no abandonment.",
+"Leaving alone is not abandonment.",
+"Either spouse may petition.",
+"Separation in fact needs one year and improbable reconciliation."
+]
+}
+}

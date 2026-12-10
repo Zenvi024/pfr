@@ -1,0 +1,475 @@
+{
+"M-1": {
+"r": "FC Art. 77: settlements need only be in writing, signed and executed before the wedding. Art. 84: the one-fifth cap applies to regimes other than ACP.",
+"s": [
+"False: a public instrument is needed only for registration.",
+"False: under ACP the cap does not apply."
+]
+},
+"M-2": {
+"r": "FC Art. 77: execute before the celebration. Art. 84: the cap is one-fifth of present property; future property follows the rules on wills.",
+"s": [
+"False: before, not during, the celebration.",
+"False: the cap is on present, not future, property."
+]
+},
+"M-3": {
+"r": "FC Art. 74: settlements first, then the Family Code, then local custom. ACP is the default only for marriages on or after August 3, 1988 (Art. 75).",
+"s": [
+"False: the settlement governs primarily.",
+"False: the marriage date is not given, so ACP is not certain."
+]
+},
+"M-4": {
+"r": "FC Art. 74 puts settlements first. A marriage before August 3, 1988 without a settlement is under CPG (NCC Art. 119; FC Arts. 105, 256).",
+"s": [
+"False: the settlement governs primarily.",
+"True: X died in 1987, so the marriage predates the Family Code."
+]
+},
+"M-5": {
+"r": "FC Art. 80 applies absent a contrary stipulation. Art. 81: donations in the settlement are void if the marriage does not take place.",
+"s": [
+"False: the spouses may stipulate otherwise.",
+"True: Art. 81."
+]
+},
+"M-6": {
+"r": "FC Art. 80 yields to a contrary stipulation. Art. 81: settlement donations are void, not revocable, if the marriage does not take place.",
+"s": [
+"False: \"in the absence of a contrary stipulation\" is missing.",
+"False: they are void, not revocable."
+]
+},
+"M-7": {
+"r": "FC Art. 83 applies NCC Art. 749 (public document for immovables). Art. 85: the donee is not liable for the deficiency.",
+"s": [
+"True: an immovable requires a public document.",
+"False: the donee, not the donor, is free of the deficiency."
+]
+},
+"M-8": {
+"r": "FC Art. 83 with NCC Art. 748: a movable may be donated orally with delivery; writing is needed only above ₱5,000. Art. 85: the donee gets any excess.",
+"s": [
+"False: writing is not always needed.",
+"True: Art. 85, last sentence."
+]
+},
+"M-9": {
+"r": "FC Art. 84: future property follows the rules on wills. Arts. 91–92: ACP has exclusions.",
+"s": [
+"True: Art. 84, second paragraph.",
+"False: Art. 92 excludes some property."
+]
+},
+"M-10": {
+"r": "FC Art. 84: future, not present, property follows testamentary rules. Art. 108: partnership rules apply only where not in conflict with the chapter or settlements.",
+"s": [
+"False: present property follows the rules on donations.",
+"False: the qualifier is missing."
+]
+},
+"M-11": {
+"r": "FC Art. 83 with NCC Art. 748: a movable may be donated orally with simultaneous delivery; writing is needed only above ₱5,000.",
+"a": "Writing is not always required. False."
+},
+"M-12": {
+"r": "FC Art. 74: marriage settlements govern first, then the Family Code, then local custom.",
+"a": "The Family Code is secondary to the settlement. False."
+},
+"M-13": {
+"r": "FC Art. 75 makes ACP the default for Family Code marriages; pre-August 3, 1988 marriages default to CPG (NCC Art. 119).",
+"a": "The statement is not true of older marriages. False."
+},
+"M-14": {
+"r": "FC Art. 84: the cap is one-fifth of present property; future property follows testamentary rules.",
+"a": "\"Future property\" makes the statement false."
+},
+"M-15": {
+"r": "FC Art. 77: settlements shall be executed before the celebration.",
+"a": "\"May be made\" turns a mandatory requisite into an option. False."
+},
+"M-16": {
+"r": "FC Art. 81: settlement donations are void if the marriage does not take place.",
+"a": "There is nothing to revoke in a void act. False."
+},
+"M-17": {
+"r": "FC Art. 84, second paragraph: donations of future property follow testamentary succession and the formalities of wills.",
+"a": "Verbatim. True."
+},
+"M-18": {
+"r": "FC Art. 82: donations made before the celebration, in consideration of it, and in favor of one or both future spouses.",
+"a": "The law regulates the donee, not the donor; anyone may donate. False."
+},
+"M-19": {
+"r": "ACP is the default only for marriages on or after August 3, 1988 (Art. 75); earlier ones default to CPG.",
+"a": "The marriage date is unknown, so ACP is not certain. False."
+},
+"M-20": {
+"r": "FC Art. 77: a writing, signed and executed before the wedding; a public instrument matters only for registration.",
+"a": "A public instrument is not required for validity. False."
+},
+"M-21": {
+"r": "FC Art. 77 requires a writing, not a public instrument.",
+"a": "One wrong word makes the statement false."
+},
+"M-22": {
+"r": "FC Art. 77, first sentence.",
+"a": "Verbatim. True."
+},
+"M-23": {
+"r": "FC Art. 82: made before the celebration, in consideration of it, and in favor of one or both future spouses.",
+"a": "The statement omits the third requisite. False."
+},
+"M-24": {
+"r": "FC Art. 84: the cap is one-fifth of present property under any regime other than ACP.",
+"a": "\"Personal property\" is not \"present property.\" False."
+},
+"M-25": {
+"r": "FC Art. 86(1): a donation propter nuptias may be revoked if the marriage is not celebrated, except settlement donations, which are void under Art. 81.",
+"a": "\"May be revoked\" is correct. True."
+},
+"M-26": {
+"r": "FC Art. 74(1): marriage settlements executed before the marriage govern first.",
+"a": "Correct statement of Art. 74. True."
+},
+"M-27": {
+"r": "FC Art. 86 lists the revocation grounds; par. (1) excepts settlement donations, which Art. 81 makes void.",
+"a": "Settlement donations when the marriage is not celebrated are void, not revocable.",
+"w": [
+"A ground under Art. 86(2).",
+"A ground under Art. 86(5).",
+"Correct: void under Art. 81, not revocable.",
+"A ground under Art. 86(4).",
+"Wrong, because choice C is correct."
+]
+},
+"M-28": {
+"r": "FC Art. 86(4): revocation upon legal separation when the donee is the guilty spouse.",
+"a": "Choice D swaps the donee for the donor.",
+"w": [
+"A ground under Art. 86(2).",
+"A ground under Art. 86(5).",
+"Under Art. 86(1), a void-ab-initio judgment is a ground for revocation.",
+"Correct: the donee, not the donor, must be guilty.",
+"Wrong, because choice D is correct."
+]
+},
+"M-29": {
+"r": "FC Art. 86(2), (4) and (5): lack of parental consent, a guilty donee upon legal separation, and fulfilment of a resolutory condition.",
+"a": "Each choice alters one word, so none is a ground.",
+"w": [
+"Art. 86(2) requires consent, not advice.",
+"Art. 86(5) refers to a resolutory, not suspensive, condition.",
+"Art. 86(4) requires the donee to be guilty.",
+"Correct: none of the three is a ground.",
+"Wrong, because choice D is correct."
+]
+},
+"M-30": {
+"r": "FC Art. 83 with NCC Art. 748: a movable may be donated orally with simultaneous delivery; writing is needed only above ₱5,000.",
+"a": "No single form is required in every case.",
+"w": [
+"Writing is needed only above ₱5,000.",
+"A movable never needs a public instrument.",
+"An oral donation is valid only with simultaneous delivery.",
+"Not every form suffices in every case.",
+"Correct: no choice states the rule."
+]
+},
+"M-31": {
+"r": "A 1987 marriage falls under the Civil Code: CPG absent a settlement or if it is void (NCC Art. 119).",
+"a": "ACP would apply only if the settlement chose it.",
+"w": [
+"The default for 1987 is CPG.",
+"A void settlement leads to CPG.",
+"A settlement may choose any regime.",
+"None of A to C guarantees ACP.",
+"Correct: none of the above."
+]
+},
+"M-32": {
+"r": "FC Art. 103 (Art. 130 for CPG): a surviving spouse who remarries without liquidating is under mandatory complete separation of property.",
+"a": "Only D leads away from ACP.",
+"w": [
+"No settlement means ACP under Art. 75.",
+"A void settlement means ACP under Art. 75.",
+"A settlement choosing ACP means ACP.",
+"Correct: Art. 103 imposes separation of property.",
+"Wrong, because choice D is correct."
+]
+},
+"M-33": {
+"r": "FC Art. 77 voids a verbal settlement, so a 1989 marriage is under ACP, where the Art. 84 cap does not apply. Art. 177 looks to conception, not birth.",
+"s": [
+"False: the regime is ACP, so the one-fifth cap does not apply.",
+"False: the test is at conception."
+]
+},
+"M-34": {
+"r": "FC Art. 80: absent a contrary stipulation, Philippine laws govern Filipino spouses regardless of the place of celebration and residence.",
+"a": "Philippine law governs.",
+"w": [
+"Correct: Art. 80 follows nationality.",
+"Residence is expressly irrelevant.",
+"The situs of property does not govern.",
+"The place of celebration is expressly irrelevant."
+]
+},
+"M-35": {
+"r": "FC Arts. 105 and 256: Civil Code regimes continue, without prejudice to vested rights; the regime changes only through the judicial routes in Art. 76.",
+"a": "Existing regimes remain.",
+"w": [
+"Correct: they remain effective.",
+"Spouses cannot simply switch to ACP during the marriage.",
+"Their default was CPG, which is not converted.",
+"Retroactivity cannot impair vested rights."
+]
+},
+"M-36": {
+"r": "FC Art. 77: a marriage settlement must be in writing, signed and executed before the wedding.",
+"a": "The oral settlement is void, so ACP governs.",
+"w": [
+"Correct: the settlement must be in writing.",
+"Ante-nuptial settlements must be in writing.",
+"The defect is form, whatever the content.",
+"A void settlement is not saved as a verbal contract."
+]
+},
+"M-37": {
+"r": "FC Art. 80: Philippine law governs Filipino spouses regardless of residence.",
+"a": "Residence in Spain is irrelevant.",
+"w": [
+"The spouses did not stipulate a foreign law.",
+"Correct: nationality governs.",
+"Some regime always applies; here, ACP.",
+"Residence does not determine the law."
+]
+},
+"M-38": {
+"r": "FC Art. 82: before the celebration, in consideration of it, and in favor of one or both future spouses. Non-celebration is a revocation ground under Art. 86(1).",
+"a": "Choice B is not a requisite and misstates the effect.",
+"w": [
+"A requisite under Art. 82.",
+"Correct: not a requisite, and not automatic.",
+"A requisite under Art. 82.",
+"A requisite under Art. 82."
+]
+},
+"M-39": {
+"r": "FC Art. 82: a donation propter nuptias must favor one or both future spouses.",
+"a": "A gift to the bride's parents is an ordinary donation.",
+"w": [
+"Correct: it does not favor a future spouse.",
+"Having the marriage in mind is not enough.",
+"There is no \"indirect\" donation propter nuptias.",
+"Nothing shows it pays for past services."
+]
+},
+"M-40": {
+"r": "FC Art. 87: donations between spouses are void except moderate gifts on family rejoicing; this applies to common-law partners (Matabuena v. Cervantes).",
+"a": "Common-law partners may give only moderate gifts.",
+"w": [
+"Correct: Art. 87, last sentence.",
+"Moderate gifts are allowed.",
+"The prohibition covers common-law partners.",
+"There is no such exception."
+]
+},
+"M-41": {
+"r": "FC Art. 43(4), applied by Art. 50: the innocent spouse may revoke a bad-faith spouse's designation as insurance beneficiary, even if irrevocable.",
+"a": "The suggested answer treats the designation as revoked upon the annulment based on Y's fault.",
+"w": [
+"The designation is tied to the marriage's effects.",
+"Art. 43(4) overrides irrevocability.",
+"Correct: per the suggested answer.",
+"Wrong per the suggested answer."
+]
+},
+"M-42": {
+"r": "FC Art. 78: a minor's settlement is valid only if the persons in Art. 14 are parties. RA 6809 took effect only on December 18, 1989.",
+"a": "Karla was a minor, the parents were not parties, so the settlement is void and ACP applies (Art. 75).",
+"w": [
+"Art. 147 applies to unions without valid marriage.",
+"Correct: ACP by default.",
+"Separation of property was not agreed and is not imposed.",
+"The settlement is void under Art. 78."
+]
+},
+"M-43": {
+"r": "FC Art. 77: a signed writing suffices for form; registration needs a public document. Art. 84 voids only the excess over one-fifth. Marriage validity is not subject to stipulation.",
+"a": "The settlement is valid in form but unregistrable without notarization.",
+"w": [
+"A public instrument is not needed for validity.",
+"Only the excess over one-fifth is void.",
+"Correct: valid as to form, but not registrable.",
+"Marriage validity cannot be waived by agreement."
+]
+},
+"M-44": {
+"r": "FC Art. 1: marriage is a permanent union not subject to stipulation, except settlements fixing property relations.",
+"a": "A five-year term is void.",
+"w": [
+"Registration is not the defect.",
+"Marriage terms are not subject to stipulation.",
+"Correct: permanence cannot be stipulated away.",
+"A term on the marriage is contrary to law."
+]
+},
+"M-45": {
+"r": "FC Art. 78 applies to minors; RA 6809 made 18 the age of majority on December 18, 1989.",
+"a": "B's status depends on whether the settlement predates December 18, 1989.",
+"w": [
+"True only if executed before RA 6809.",
+"True only if executed on or after RA 6809.",
+"A non-compliant settlement is void, not voidable.",
+"Correct: the date decides."
+]
+},
+"M-46": {
+"r": "Marriages before August 3, 1988 follow the Civil Code; from that date, Art. 77 FC voids an oral settlement.",
+"a": "The exact 1988 date is missing, so the answer cannot be fixed.",
+"w": [
+"The Statute of Frauds is not the governing rule.",
+"True only if the marriage was on or after August 3, 1988.",
+"Correct: the date decides.",
+"Settlements must be made before the wedding."
+]
+},
+"M-47": {
+"r": "FC Art. 87: donations between spouses during the marriage are void, except moderate gifts on family rejoicing.",
+"a": "The gift is void unless moderate for the family's means on such an occasion.",
+"w": [
+"The source of the money does not matter.",
+"Such donations are prohibited.",
+"They are void, not voidable.",
+"Correct: void unless a moderate gift."
+]
+},
+"M-48": {
+"r": "FC Art. 87 by analogy and NCC Art. 739(1) void donations between those in adultery or concubinage. Fruits of property are community (ACP) or conjugal (CPG).",
+"a": "The donation is void, and the rentals were not H's alone.",
+"w": [
+"It is void, not voidable.",
+"Correct: void, and the rentals are not exclusively H's.",
+"The rentals belong to the regime.",
+"The prohibition covers paramours."
+]
+},
+"M-49": {
+"r": "FC Art. 84's cap applies only to regimes other than ACP; the donation remains limited by legitimes (NCC Art. 752).",
+"a": "There is no Art. 84 cap, but other limits remain.",
+"w": [
+"A 1995 marriage without a settlement is under ACP.",
+"There are still limits, such as legitimes.",
+"Correct: no Art. 84 cap, but other limits apply.",
+"Such donations are allowed."
+]
+},
+"M-50": {
+"r": "FC Art. 83 with NCC Art. 749: an immovable must be donated in a public document; non-celebration is a revocation ground (Art. 86(1)).",
+"a": "A letter is not a public document, and the marriage never happened.",
+"w": [
+"A letter cannot transfer an immovable.",
+"Acceptance does not cure the form.",
+"Correct: void for form, and the wedding never took place.",
+"Anyone not disqualified may be the donor."
+]
+},
+"M-51": {
+"r": "FC Art. 79: the guardian of a civil interdict must be a party. Art. 78: the persons in Art. 14 must be made parties.",
+"s": [
+"True: Art. 79.",
+"False: knowledge is not enough; they must be parties."
+]
+},
+"M-52": {
+"r": "FC Art. 77: registration in the local civil registry as well as the registries of property.",
+"a": "Both registrations are required. False."
+},
+"M-53": {
+"r": "FC Art. 76 allows changes during the marriage through Arts. 66, 67, 128, 135 and 136.",
+"a": "\"Without exception\" is wrong. False."
+},
+"M-54": {
+"r": "FC Art. 80(1): the rule does not apply where both spouses are aliens.",
+"a": "Correct exception. True."
+},
+"M-55": {
+"r": "FC Art. 85: donations of encumbered property are valid.",
+"a": "They are valid. False."
+},
+"M-56": {
+"r": "FC Art. 87: donations between spouses are void, except moderate gifts.",
+"a": "Void, not voidable. False."
+},
+"M-57": {
+"r": "FC Art. 87, last sentence (Matabuena v. Cervantes).",
+"a": "Correct. True."
+},
+"M-58": {
+"r": "FC Art. 86(2): revocable when the marriage takes place without the required parental consent.",
+"a": "Lack of advice is not a ground. False."
+},
+"M-59": {
+"r": "FC Art. 86(3): revocable when the marriage is annulled and the donee acted in bad faith.",
+"a": "Verbatim. True."
+},
+"M-60": {
+"r": "FC Art. 82 regulates the donee; anyone may donate. Art. 83 applies the rules on ordinary donations.",
+"s": [
+"False: the donor may be anyone.",
+"True: Art. 83."
+]
+},
+"M-61": {
+"r": "FC Art. 84: under a regime other than ACP, the cap is one-fifth of present property, and any excess is void.",
+"a": "The donation is valid up to one-fifth.",
+"w": [
+"The excess is void, not voidable.",
+"One-third exceeds one-fifth.",
+"Correct: void only as to the excess.",
+"Only the excess is void."
+]
+},
+"M-62": {
+"r": "FC Art. 84, second paragraph: donations of future property follow testamentary succession and the formalities of wills.",
+"a": "The donation follows the rules on wills.",
+"w": [
+"Future property is an exception to the rules on donations.",
+"Correct: Art. 84.",
+"Partnership rules do not apply.",
+"Co-ownership rules do not apply."
+]
+},
+"M-63": {
+"r": "FC Art. 44: if both spouses of a subsequent marriage acted in bad faith, donations propter nuptias between them are revoked by operation of law.",
+"a": "Only choice C operates automatically.",
+"w": [
+"Revocable by the donor under Art. 86(2).",
+"Revocable by the donor under Art. 86(6).",
+"Correct: Art. 44.",
+"Revocable by the donor under Art. 86(5)."
+]
+},
+"M-64": {
+"r": "Matabuena v. Cervantes: the Art. 87 prohibition extends to common-law relationships.",
+"a": "The donation made during cohabitation is void.",
+"w": [
+"Correct: void under Matabuena.",
+"The prohibition covers common-law partners.",
+"It is void, not voidable.",
+"The donation is void, not merely inofficious."
+]
+},
+"M-65": {
+"r": "FC Art. 80 applies Philippine law to Filipino spouses wherever they marry or live; Art. 75 makes ACP the default.",
+"a": "Their regime is ACP.",
+"w": [
+"Correct: ACP under Art. 75.",
+"Separation of property was not agreed.",
+"CPG is the default only before August 3, 1988.",
+"Residence does not determine the law."
+]
+}
+}

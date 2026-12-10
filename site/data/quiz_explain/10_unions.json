@@ -1,0 +1,277 @@
+{
+"U-1": {
+"r": "FC Art. 148: when the parties cannot marry each other, only property acquired by actual joint contribution is co-owned; the married party's share accrues to their valid regime.",
+"a": "Jobless Diana contributed nothing, and the funds were community property, so Celeste may recover the car.",
+"w": [
+"Correct: Art. 148, and the funds were community.",
+"Registration does not decide ownership.",
+"Art. 147 needs parties capacitated to marry each other.",
+"Diana has no share, since she contributed nothing."
+]
+},
+"U-2": {
+"r": "FC Art. 148 (Cariño v. Cariño): care of the home, children and household is not a contribution; that rule is only in Art. 147.",
+"a": "Diana's housework does not count.",
+"w": [
+"Housework does not count under Art. 148.",
+"There is no reimbursement rule for this.",
+"Correct: excluded under Art. 148.",
+"Even under Art. 147 the parties are not spouses; the reason is the article."
+]
+},
+"U-3": {
+"r": "Uribe's rule of thumb: Art. 148 where a third person's marriage is affected (bigamous or adulterous unions); Art. 147 for other void marriages.",
+"a": "Cousins harm no third person's marriage, so Art. 147 applies.",
+"w": [
+"A void marriage has no CPG.",
+"Correct: Art. 147.",
+"A void marriage has no ACP.",
+"No third person's marriage is affected."
+]
+},
+"U-4": {
+"r": "FC Art. 147: wages and salaries are owned in equal shares, regardless of actual contribution.",
+"a": "Even the gambler shares equally in wages.",
+"w": [
+"Proportion applies to other property, not wages.",
+"The children do not own the wages.",
+"Correct: equal shares.",
+"Wages are shared under Art. 147."
+]
+},
+"U-5": {
+"r": "FC Art. 147: property acquired during cohabitation is presumed from joint efforts and owned equally; care of the household counts (Paterno v. Paterno; Barrido v. Nonato).",
+"a": "Lucia bears the burden to overcome the presumption.",
+"w": [
+"The State has no claim.",
+"Correct: presumed equal shares.",
+"Santiago need not prove anything; the presumption favors him.",
+"The presumption covers all acquisitions during the union."
+]
+},
+"U-6": {
+"r": "A void marriage has no CPG; Art. 147 governs capacitated parties. Presumptive legitimes under Arts. 50–51 do not apply to Art. 147 co-ownership (Valdes v. RTC; Diño v. Diño).",
+"a": "Art. 147 co-ownership, and no delivery of presumptive legitime.",
+"w": [
+"Both were capacitated, so Art. 147 applies.",
+"The settlement never took effect.",
+"Correct: Art. 147, no presumptive legitime.",
+"A void marriage has no ACP."
+]
+},
+"U-7": {
+"r": "FC Art. 147, third paragraph: neither party may dispose of their share without the other's consent until the cohabitation ends; buyers in good faith are protected.",
+"a": "Dorothy's suit prospers unless the buyer was in good faith.",
+"w": [
+"A buyer in good faith is protected.",
+"Registration does not defeat co-ownership.",
+"They are co-owners under Art. 147.",
+"Correct: per the UPLC answer."
+]
+},
+"U-8": {
+"r": "FC Art. 147 applies only to a man and a woman capacitated to marry each other (Arts. 1, 2).",
+"a": "The Art. 147 presumptions do not apply to Bert and Joe.",
+"w": [
+"The reason is the parties' sex, not who worked.",
+"The housework rule is part of Art. 147, which does not apply.",
+"Duration does not matter.",
+"Correct: Art. 147 requires a man and a woman."
+]
+},
+"U-9": {
+"r": "FC Art. 147: property acquired during cohabitation is presumed from joint work and owned equally; care of the family counts.",
+"a": "B and G co-own the lot equally.",
+"w": [
+"G's care counts, but it does not make her sole owner.",
+"The child is not the owner.",
+"Payment by B does not overcome the presumption.",
+"Correct: equal co-ownership."
+]
+},
+"U-10": {
+"r": "In an adulterous union, the married partner's salary belongs to the regime with the lawful spouse; the paramour co-owns only by actual contribution (Art. 148).",
+"a": "There is no CPG between the paramours. False."
+},
+"U-11": {
+"r": "A marriage voided for psychological incapacity never had a CPG; Art. 147 co-ownership is liquidated (Valdes v. RTC).",
+"a": "Co-ownership liquidation applies.",
+"w": [
+"There was no valid CPG to liquidate.",
+"There was no ACP either.",
+"Correct: per the bar answer.",
+"Partnership rules do not apply."
+]
+},
+"U-12": {
+"r": "FC Art. 148: wages belong to the earner and, through them, to their subsisting regime; separation in fact does not dissolve it (Arts. 100, 127).",
+"a": "Each income is separate and goes to the valid marriage's regime.",
+"w": [
+"There is no CPG between them.",
+"Correct: separate, tied to the valid marriages.",
+"Agreement does not create Art. 148 co-ownership of wages.",
+"There is no community between them."
+]
+},
+"U-13": {
+"r": "FC Art. 148 applies where a party is not capacitated (Mabel was 16); housekeeping is not a contribution.",
+"a": "Rico owned the coconut land alone.",
+"w": [
+"Correct: Art. 148, no contribution from Mabel.",
+"Housekeeping gives her nothing under Art. 148.",
+"Mabel was not capacitated, so Art. 147 does not apply.",
+"Art. 147 does not apply."
+]
+},
+"U-14": {
+"r": "A legally separated spouse is still married, so Art. 148 applies; housekeeping is not a contribution under it.",
+"a": "Susan would have no share under Art. 148.",
+"w": [
+"Legal separation does not dissolve the marriage.",
+"Art. 148, not Art. 147, would apply.",
+"Correct: Art. 148 excludes housekeeping.",
+"Susan would get nothing, not everything."
+]
+},
+"U-15": {
+"r": "FC Art. 147 covers wages and property acquired through work or industry, not gratuitous acquisitions.",
+"a": "The donated car is Rizza's alone.",
+"w": [
+"Gratuitous property is not shared.",
+"The children do not own it.",
+"Correct: the donation is hers.",
+"It was a donation, not a contribution."
+]
+},
+"U-16": {
+"r": "A bigamous marriage is void, so Art. 148 applies: co-ownership only by actual contribution, with James's share accruing to his CPG with Mary.",
+"a": "Art. 148 governs James and Ophelia.",
+"w": [
+"James was not capacitated to marry Ophelia.",
+"A void marriage has no CPG.",
+"A void marriage has no ACP.",
+"Correct: Art. 148."
+]
+},
+"U-17": {
+"r": "Neither Art. 147 nor Art. 148 covers property acquired by gratuitous title.",
+"a": "The inherited land is B's alone either way.",
+"w": [
+"Gratuitous title is outside Art. 147.",
+"Gratuitous title is outside Art. 148.",
+"Correct: B's alone.",
+"A has no claim to B's inheritance."
+]
+},
+"U-18": {
+"r": "FC Art. 147: wages and salaries are owned in equal shares.",
+"a": "Not in proportion. False."
+},
+"U-19": {
+"r": "FC Art. 147, second paragraph, last sentence.",
+"a": "Verbatim. True."
+},
+"U-20": {
+"r": "FC Art. 147, third paragraph.",
+"a": "Verbatim. True."
+},
+"U-21": {
+"r": "FC Art. 147, fourth paragraph: the bad-faith party's share goes to the common children, then their descendants, and only then to the innocent party.",
+"a": "The innocent party is last in line. False."
+},
+"U-22": {
+"r": "FC Art. 148, first paragraph; the presumption of equal shares presupposes proof of contribution (Ventura v. Abuda).",
+"a": "Verbatim. True."
+},
+"U-23": {
+"r": "FC Art. 148, last paragraph: the forfeiture rules apply even if both parties are in bad faith.",
+"a": "The statement reverses the rule. False."
+},
+"U-24": {
+"r": "FC Art. 148: a married party's share accrues to their valid regime; household care is not a contribution (Cariño v. Cariño).",
+"s": [
+"True: Art. 148, second paragraph.",
+"False: that rule is only in Art. 147."
+]
+},
+"U-25": {
+"r": "NCC Art. 144, now FC Art. 147 (Maxey v. CA): even if only the man works, the property is shared 50-50.",
+"a": "Both own it equally.",
+"w": [
+"The woman's care is a real contribution.",
+"Monetary proportion is not the rule.",
+"The children do not own it.",
+"Correct: fifty-fifty."
+]
+},
+"U-26": {
+"r": "Juaniza v. Jose: NCC Art. 144 co-ownership requires capacity to marry; now codified in Art. 148.",
+"a": "R is not a co-owner; the jeepney is E's conjugal property with his wife.",
+"w": [
+"Living together is not enough.",
+"Art. 144 did not apply because E was married.",
+"Correct: Juaniza v. Jose.",
+"Registration is not the reason."
+]
+},
+"U-27": {
+"r": "Vda. de Consuegra v. GSIS (following Gomez v. Lipana): half to the good-faith second wife, half to the first marriage's partnership.",
+"a": "The benefits are split between the second wife and the first CPG.",
+"w": [
+"The children are not the measure.",
+"The second wife in good faith gets half.",
+"Correct: Consuegra.",
+"The first CPG still subsists."
+]
+},
+"U-28": {
+"r": "Yap v. CA: a void second \"wife\" has no share in the husband's estate.",
+"a": "Only T, the legal wife, shares.",
+"w": [
+"N gets no half.",
+"N is not a legal heir as wife.",
+"Correct: Yap v. CA.",
+"N does not share with T."
+]
+},
+"U-29": {
+"r": "Cariño v. Cariño: under Art. 148, wages belong to the earner; co-ownership needs actual joint contribution; household care is excluded.",
+"a": "Choice A states Cariño.",
+"w": [
+"Correct: wages are exclusive.",
+"Equal wages is an Art. 147 rule.",
+"There is no general presumption without proof of contribution.",
+"Household care does not count under Art. 148."
+]
+},
+"U-30": {
+"r": "Go-Bangayan: \"married to\" is descriptive; without proof of actual contribution there is no Art. 148 co-ownership (Ventura v. Abuda).",
+"a": "S is not a co-owner.",
+"w": [
+"The phrase only describes civil status.",
+"Correct: no proof of contribution.",
+"Bad faith is not the reason.",
+"The presumption needs proof of contribution first."
+]
+},
+"U-31": {
+"r": "Salas v. Aguila: property from a marriage void under Art. 36 between capacitated parties is presumed co-owned under Art. 147.",
+"a": "Partition on co-ownership, not CPG.",
+"w": [
+"A void marriage has no CPG.",
+"Correct: Art. 147.",
+"A void marriage has no ACP.",
+"Both were capacitated, so Art. 148 does not apply."
+]
+},
+"U-32": {
+"r": "FC Art. 148 covers unions of parties not capacitated to marry each other, such as a married man and his paramour (Cariño).",
+"a": "Only C involves an incapacitated party.",
+"w": [
+"Both are capacitated: Art. 147.",
+"Both are capacitated: Art. 147.",
+"Correct: Art. 148.",
+"Both are capacitated: Art. 147."
+]
+}
+}

@@ -1,0 +1,224 @@
+{
+"PF-1": {
+"r": "FC Art. 165: children conceived and born outside a valid marriage are illegitimate; Art. 164: conceived or born during the marriage are legitimate.",
+"a": "\"Or\" makes the statement false."
+},
+"PF-2": {
+"r": "FC Art. 164: children conceived or born during the marriage of the parents are legitimate.",
+"a": "Either conception or birth during the marriage suffices.",
+"w": [
+"One way, but not the only way.",
+"One way, but not the only way.",
+"Too strict: either suffices.",
+"Correct: Art. 164.",
+"The options are alternatives, not all required.",
+"Wrong, because choice D is correct."
+]
+},
+"PF-3": {
+"r": "Legitimacy also arises under Art. 54 (Art. 36 and Art. 53 marriages) and by adoption.",
+"a": "\"Must\" is not absolutely true. False."
+},
+"PF-4": {
+"r": "FC Art. 164, second paragraph: both spouses must authorize or ratify the insemination in a written instrument signed before the birth.",
+"a": "The proviso is missing. False."
+},
+"PF-5": {
+"r": "FC Art. 164: insemination of the wife with the husband's or a donor's sperm, authorized in a writing signed before birth.",
+"a": "Written authorization by both is required.",
+"w": [
+"Insemination must be of the wife, not C.",
+"Donor sperm is allowed.",
+"Correct: written authorization by both.",
+"It must be signed before the birth.",
+"Wrong, because choice C is correct."
+]
+},
+"PF-6": {
+"r": "FC Art. 164: a written instrument signed before birth; no public instrument is required.",
+"a": "Every choice misstates the requirement.",
+"w": [
+"Insemination must be of the wife.",
+"Donor sperm is allowed.",
+"A written, not public, instrument is required.",
+"It must be signed before the birth.",
+"Correct: none of the above."
+]
+},
+"PF-7": {
+"r": "FC Art. 54: children conceived or born before the judgment becomes final are legitimate.",
+"a": "Before promulgation is necessarily before finality. True."
+},
+"PF-8": {
+"r": "FC Art. 164: a child conceived during the marriage is legitimate even if born after its dissolution, such as after the father's death.",
+"a": "True."
+},
+"PF-9": {
+"r": "FC Art. 165 is subject to \"unless otherwise provided\"; Art. 54 makes some children of void marriages legitimate.",
+"a": "Not absolutely true. False."
+},
+"PF-10": {
+"r": "FC Art. 165: conceived and born outside a valid marriage. Art. 54 and the bond's survival in legal separation keep the others legitimate.",
+"a": "Choice C states Art. 165.",
+"w": [
+"\"Or\" is wrong.",
+"Legitimate under Art. 54.",
+"Correct: Art. 165.",
+"Legal separation does not affect legitimacy."
+]
+},
+"PF-11": {
+"r": "FC Arts. 164 and 167: a child born during the marriage is legitimate, whatever the mother says, until impugned under Arts. 166 and 170.",
+"a": "The child is legitimate.",
+"w": [
+"The mother's declaration does not matter.",
+"Skin color does not change status until impugned.",
+"Correct: born during a valid marriage.",
+"Fidel's agreement is not the reason."
+]
+},
+"PF-12": {
+"r": "A foreign divorce validly obtained by a spouse who is then a foreigner dissolves the marriage (cf. Art. 26); children born after it, outside wedlock, are illegitimate.",
+"a": "Per the UPLC answer, only the first two children are legitimate.",
+"w": [
+"Correct: per the UPLC answer.",
+"The divorce does not affect children born before it.",
+"The divorce is recognized here.",
+"Common parentage alone does not make them legitimate."
+]
+},
+"PF-13": {
+"r": "FC Art. 54 covers only Art. 36 marriages and Art. 53 subsequent marriages; children of other void marriages are illegitimate.",
+"a": "A marriage void for lack of license gives no Art. 54 benefit.",
+"w": [
+"Correct: illegitimate.",
+"Art. 54 does not cover lack of license.",
+"Legitimation requires a later valid marriage.",
+"\"Best interest\" does not create legitimacy."
+]
+},
+"PF-14": {
+"r": "FC Art. 164 covers artificial insemination of the wife; the Family Code does not recognize surrogacy.",
+"a": "The surrogate gave birth. False."
+},
+"PF-15": {
+"r": "Legitimation presupposes an illegitimate child; a child born in a valid marriage is already legitimate.",
+"a": "X was legitimate from birth. False."
+},
+"PF-16": {
+"r": "FC Arts. 54 and 164: the child stays legitimate unless impugned under Art. 166 within the Art. 170 period.",
+"a": "Annulment alone does not change the child's status. False."
+},
+"PF-17": {
+"r": "FC Art. 163.",
+"a": "Verbatim. True."
+},
+"PF-18": {
+"r": "Filiation is the child's relationship to the parent; paternity and maternity describe the parent's side.",
+"a": "The term is filiation.",
+"w": [
+"Legitimacy is a kind of status, not the relation itself.",
+"Paternity is the father's side.",
+"Maternity is the mother's side.",
+"Correct: filiation."
+]
+},
+"PF-19": {
+"r": "The term is filiation, which is not among the choices.",
+"a": "None of the choices is the term.",
+"w": [
+"Legitimacy is not the relation itself.",
+"Paternity is the father's side.",
+"Maternity is the mother's side.",
+"\"Natural\" is a kind of filiation.",
+"Correct: filiation is missing."
+]
+},
+"PF-20": {
+"r": "FC Art. 176: the legitime of each illegitimate child is one-half of that of a legitimate child.",
+"a": "The comparison is child to child. False."
+},
+"PF-21": {
+"r": "FC Art. 176 as amended by RA 9255: the father's recognition in the birth record, a public document, or a private handwritten instrument.",
+"a": "The mother's affidavit is not the father's recognition.",
+"w": [
+"Allowed under RA 9255.",
+"Allowed under RA 9255.",
+"Allowed under RA 9255.",
+"Correct: not the father's recognition."
+]
+},
+"PF-22": {
+"r": "FC Art. 176 as amended: the child \"may\" use the father's surname; the choice is the child's (Grande v. Antonio; Barcelote v. Republic).",
+"a": "Rodolfo cannot compel it.",
+"w": [
+"Acknowledgment does not compel use.",
+"Correct: \"may\" is permissive.",
+"They may use it upon recognition.",
+"Support does not compel use."
+]
+},
+"PF-23": {
+"r": "FC Art. 176 as amended: they \"may\" use the father's surname upon express recognition.",
+"a": "\"Shall\" is wrong. False."
+},
+"PF-24": {
+"r": "FC Art. 176: illegitimate children are under the mother's parental authority and entitled to support.",
+"a": "Correct. True."
+},
+"PF-25": {
+"r": "Osmeña de Valencia v. Rodriguez: legitimate children's right to their surname gives no monopoly over it.",
+"a": "The suit fails.",
+"w": [
+"Others may bear the same surname.",
+"Use of a surname does not imply legitimacy.",
+"The reason is not that surnames are not property.",
+"Correct: no monopoly."
+]
+},
+"PF-26": {
+"r": "Moore v. Republic: a legitimate child may not use the surname of someone who is not his father; it confuses paternity.",
+"a": "The petition should be denied.",
+"w": [
+"Correct: Moore v. Republic.",
+"Support is not a ground.",
+"\"Best interest\" does not override the rule.",
+"Consent does not cure the confusion."
+]
+},
+"PF-27": {
+"r": "Mangulabnan v. IAC: a spurious child need not be recognized before support; a provisional declaration of status suffices.",
+"a": "Recognition is not a prerequisite. False."
+},
+"PF-28": {
+"r": "FC Art. 166(1): physical impossibility within the first 120 days of the 300 days before the birth.",
+"a": "120 of the 300 days.",
+"w": [
+"Not the statutory window.",
+"Not the statutory window.",
+"Not the statutory window.",
+"Correct: Art. 166(1)."
+]
+},
+"PF-29": {
+"r": "FC Art. 166(1): the first 120 days of the 300 days before the birth.",
+"a": "Every choice misstates the window.",
+"w": [
+"Not the statutory window.",
+"Not the statutory window.",
+"Not the statutory window.",
+"180 replaces 120.",
+"Correct: none of the above."
+]
+},
+"PF-30": {
+"r": "FC Art. 170: one year if the husband resides in the place of birth or recording; two years elsewhere in the Philippines; three years abroad.",
+"a": "One year.",
+"w": [
+"Correct: Art. 170, first paragraph.",
+"Two years applies if he lives elsewhere in the Philippines.",
+"Three years applies if he lives abroad.",
+"There is no four-year period."
+]
+}
+}

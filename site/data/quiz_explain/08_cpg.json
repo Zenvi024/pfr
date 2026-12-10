@@ -1,0 +1,446 @@
+{
+"C-1": {
+"r": "FC Art. 108: the CPG is governed by the rules on the contract of partnership; co-ownership supplements the ACP (Art. 90).",
+"a": "Co-ownership is the wrong suppletory law. False."
+},
+"C-2": {
+"r": "FC Art. 121, last paragraph: if the partnership is insufficient, the spouses are solidarily liable with their separate properties.",
+"a": "Liability is solidary.",
+"w": [
+"Correct: Art. 121.",
+"Joint liability was the old Civil Code rule (PNB v. Quintos).",
+"Not the term used by the law.",
+"Not the term used by the law."
+]
+},
+"C-3": {
+"r": "CPG: net fruits of exclusive property are conjugal regardless of title (Art. 117(3)). ACP: fruits of property excluded under Art. 92(1) or (3) are excluded too.",
+"a": "No choice states the rule for its regime correctly.",
+"w": [
+"Under CPG, the fruits are conjugal.",
+"\"Only\" is wrong: title does not matter.",
+"Under ACP, fruits of gratuitously acquired property are excluded.",
+"Title alone does not decide ACP treatment.",
+"Correct: none of the above."
+]
+},
+"C-4": {
+"r": "FC Art. 117(3): net fruits of each spouse's exclusive property are conjugal, however the property was acquired.",
+"a": "Rentals are conjugal regardless of title, and \"community\" belongs to ACP.",
+"w": [
+"Rentals are conjugal, not exclusive.",
+"\"Only\" is wrong: title does not matter.",
+"\"Only\" is wrong: title does not matter.",
+"\"Community\" refers to ACP, not CPG.",
+"\"Community\" refers to ACP, not CPG.",
+"Correct: none of the above."
+]
+},
+"C-5": {
+"r": "FC Art. 117(3): net fruits of each spouse's exclusive property are conjugal, however the property was acquired.",
+"a": "Rentals are conjugal regardless of title.",
+"w": [
+"Rentals are conjugal, not exclusive.",
+"\"Only\" is wrong: title does not matter.",
+"\"Only\" is wrong: title does not matter.",
+"\"Community\" refers to ACP, not CPG.",
+"Correct: none of the above."
+]
+},
+"C-6": {
+"r": "FC Art. 117(3): net fruits of each spouse's exclusive property are conjugal, however the property was acquired.",
+"a": "Rentals are conjugal regardless of title.",
+"w": [
+"Rentals are conjugal, not exclusive.",
+"\"Only\" is wrong: title does not matter.",
+"\"Only\" is wrong: title does not matter.",
+"\"Community\" refers to ACP, not CPG.",
+"Correct: none of the above."
+]
+},
+"C-7": {
+"r": "CPG: all net fruits of exclusive property are conjugal (Art. 117(3)). ACP: fruits follow the excluded property under Art. 92(1) and (3).",
+"a": "No choice is absolutely true.",
+"w": [
+"Under CPG, the fruits are conjugal.",
+"\"Only\" is wrong: title does not matter.",
+"Under ACP, fruits of gratuitous acquisitions are excluded.",
+"Title alone does not decide ACP treatment.",
+"Correct: none of the above."
+]
+},
+"C-8": {
+"r": "FC Art. 116: all property acquired during the marriage is presumed conjugal, however registered; gratuitous title rebuts, but does not prevent, the presumption.",
+"a": "None of the facts prevents the presumption.",
+"w": [
+"Gratuitous title rebuts the presumption; it does not prevent it.",
+"Onerous title does not prevent it.",
+"Acquisition during the marriage triggers it.",
+"Registration does not matter.",
+"Correct: none of the above."
+]
+},
+"C-9": {
+"r": "FC Art. 109(1): what a spouse brings to the marriage is exclusive. Art. 117(1), (3): onerous acquisitions and net fruits are conjugal. Art. 109(2) yields to the donor or testator.",
+"a": "Only D is absolutely exclusive.",
+"w": [
+"Conjugal under Art. 117(3).",
+"Not absolute: the donor may direct it to the partnership.",
+"Conjugal under Art. 117(1).",
+"Correct: Art. 109(1).",
+"Wrong, because choice D is correct."
+]
+},
+"C-10": {
+"r": "FC Art. 118: installment property belongs to the buyer if full ownership vested before the marriage, and to the partnership if during it. Art. 44: an Art. 41 marriage is void if both spouses acted in bad faith.",
+"s": [
+"False: it depends on when ownership vested.",
+"True: bad faith of both voids it."
+]
+},
+"C-11": {
+"r": "FC Art. 109(1): what each spouse brings to the marriage as their own is exclusive.",
+"a": "Verbatim. True."
+},
+"C-12": {
+"r": "FC Art. 118: installment property belongs to the buyer if full ownership vested before the marriage, with reimbursement.",
+"a": "Ownership vested in Audrey before the marriage.",
+"w": [
+"The time of vesting governs, not the source of payments.",
+"Correct: ownership vested before the marriage.",
+"Mixed payments do not split ownership.",
+"The test is vesting, not who purchased."
+]
+},
+"C-13": {
+"r": "FC Art. 117(4): a spouse's share in hidden treasure as finder or owner is conjugal (NCC Art. 438 splits it half and half).",
+"a": "Both halves fall to a spouse, so both are conjugal.",
+"w": [
+"True, but so is B.",
+"True, but so is A.",
+"Each half becomes conjugal, not exclusive.",
+"Correct: both halves are conjugal."
+]
+},
+"C-14": {
+"r": "FC Art. 109(4): property bought with a spouse's exclusive money is exclusive; Art. 116's presumption is rebuttable.",
+"a": "The car is Karen's because her exclusive money paid for it.",
+"w": [
+"Family use is not the test.",
+"Registration is not the test.",
+"The presumption is rebutted by the source of funds.",
+"Correct: Art. 109(4)."
+]
+},
+"C-15": {
+"r": "FC Arts. 88 and 107: the regime starts at the precise moment of the celebration; any other start date is void.",
+"a": "The CPG begins when the parties declare each other spouses.",
+"w": [
+"Correct: at the celebration.",
+"Joint efforts do not start the regime.",
+"A settlement date cannot start the regime.",
+"Any other start date is void."
+]
+},
+"C-16": {
+"r": "FC Art. 120: if the improvement's cost and the increase exceed the property's value at the time, it all becomes conjugal; otherwise the owner-spouse keeps it, with reimbursement either way.",
+"a": "The ₱3M cost plus ₱1M increase is less than the ₱5M lot, so Josie keeps both.",
+"w": [
+"There is no 50-50 rule.",
+"Correct: Josie keeps both and reimburses.",
+"The house follows the lot under Art. 120.",
+"The improvement is smaller than the lot's value."
+]
+},
+"C-17": {
+"r": "FC Art. 119: installments on the principal collected during the marriage are exclusive; interest falling due during the marriage is conjugal.",
+"a": "Principal to Solomon, interest to the partnership.",
+"w": [
+"This reverses Art. 119.",
+"Interest due during the marriage is conjugal.",
+"The principal stays exclusive.",
+"Correct: Art. 119."
+]
+},
+"C-18": {
+"r": "FC Art. 120 (reverse accession): compare the improvement's cost and increase with the lot's value; reimbursement either way.",
+"a": "Ownership depends on the comparison.",
+"w": [
+"Conjugal only if the improvement exceeds the lot's value.",
+"Art. 120 replaces ordinary accession here.",
+"There is no co-ownership rule.",
+"Correct: it depends on Art. 120."
+]
+},
+"C-19": {
+"r": "FC Art. 116: property acquired during the marriage is presumed conjugal whatever the registered name (Cordova v. Ty); Art. 124 voids a sale without consent.",
+"a": "The sale is void.",
+"w": [
+"Registration in one name does not decide ownership.",
+"The descriptive phrase does not rebut the presumption.",
+"Correct: conjugal property sold without consent.",
+"Voidability was the old Civil Code rule."
+]
+},
+"C-20": {
+"r": "FC Arts. 96 and 124: disposition without the other's written consent or court authority is void (Abalos v. Macatangay).",
+"a": "Linda never consented, so the sale is void.",
+"w": [
+"Good faith does not cure lack of consent.",
+"Correct: both spouses must consent in writing.",
+"Damages need proof of bad faith.",
+"An administrator cannot sell alone."
+]
+},
+"C-21": {
+"r": "ACP: acquisitions during the marriage are community (Arts. 91, 93). CPG: treasure shares and acquisitions by chance are conjugal (Arts. 106, 117(4)).",
+"a": "Both shares enter the respective regimes.",
+"w": [
+"Correct: both shares are common property.",
+"The owner's share is also common.",
+"They are not exclusive.",
+"The finder's share is also common."
+]
+},
+"C-22": {
+"r": "NCC Art. 777: rights pass at death. FC Arts. 88 and 107: the regime starts at the wedding. Art. 109(1): property brought in is exclusive.",
+"a": "A owned the land at 10 AM, before the 5 PM wedding.",
+"w": [
+"Ownership at 10 AM predates the regime.",
+"Correct: exclusive property.",
+"The regime is CPG, not ACP.",
+"Rights passed at X's death."
+]
+},
+"C-23": {
+"r": "FC Art. 118 looks to when full ownership vested, with reimbursement either way.",
+"a": "It depends on whether the sale was absolute or conditional.",
+"w": [
+"Full payment during the marriage does not decide it.",
+"The larger payer does not decide it.",
+"Not always: ownership may have vested only during the marriage.",
+"Correct: it depends on vesting."
+]
+},
+"C-24": {
+"r": "FC Art. 119: principal collected during the marriage is exclusive; interest falling due during the marriage is conjugal.",
+"a": "The principal goes to A, the interest to the partnership.",
+"w": [
+"This reverses Art. 119.",
+"Correct: Art. 119.",
+"The principal stays exclusive.",
+"Interest due during the marriage is conjugal."
+]
+},
+"C-25": {
+"r": "FC Art. 106 defines the CPG.",
+"a": "Verbatim. True."
+},
+"C-26": {
+"r": "FC Art. 106: the CPG pools the fruits and income of separate property and acquisitions by effort or chance; Art. 109 keeps separate property exclusive.",
+"a": "That describes ACP. False."
+},
+"C-27": {
+"r": "FC Art. 109(3): property acquired by redemption, barter or exchange with one spouse's property is exclusive (real subrogation).",
+"a": "It is exclusive, not conjugal. False."
+},
+"C-28": {
+"r": "FC Art. 110: transfer of administration of exclusive property requires a public instrument recorded in the registry of property.",
+"a": "A private instrument is not enough. False."
+},
+"C-29": {
+"r": "FC Art. 111: a spouse of age may dispose of exclusive property without the other's consent and litigate alone.",
+"a": "Verbatim. True."
+},
+"C-30": {
+"r": "FC Art. 112: alienation of exclusive property administered by the other terminates the administration; proceeds go to the owner.",
+"a": "Verbatim. True."
+},
+"C-31": {
+"r": "FC Art. 113: property given to the spouses jointly is exclusive, share and share alike, subject to accretion.",
+"a": "It does not go to the partnership. False."
+},
+"C-32": {
+"r": "FC Art. 115: retirement benefits, pensions and similar benefits follow the rules on gratuitous or onerous acquisitions (Berciles v. GSIS).",
+"a": "Verbatim. True."
+},
+"C-33": {
+"r": "FC Art. 116: the presumption holds unless the contrary is proved (Laperal v. Katigbak; Andrade v. Tan).",
+"a": "It is rebuttable, not conclusive. False."
+},
+"C-34": {
+"r": "FC Art. 109(2): inheritance during the marriage is exclusive; Art. 117(2), (3), (7): salaries, net fruits and winnings are conjugal.",
+"a": "The inherited house and lot is the wife's own.",
+"w": [
+"Rentals are conjugal under Art. 117(3).",
+"Winnings are conjugal under Art. 117(7).",
+"Correct: exclusive under Art. 109(2).",
+"Salaries are conjugal under Art. 117(2)."
+]
+},
+"C-35": {
+"r": "FC Art. 117(6): livestock in excess of what each spouse brought is conjugal.",
+"a": "Verbatim. True."
+},
+"C-36": {
+"r": "FC Art. 119: installments on the principal are exclusive; interest falling due during the marriage is conjugal.",
+"a": "The interest is conjugal. False."
+},
+"C-37": {
+"r": "FC Art. 120: ownership vests upon reimbursement at liquidation (Maramba v. Lozano).",
+"s": [
+"True: Art. 120, second paragraph.",
+"False: ownership vests upon reimbursement at liquidation."
+]
+},
+"C-38": {
+"r": "FC Art. 121(5) has no \"used by the family\" qualifier (unlike Art. 94(5)). Art. 122 allows enforcement of pre-marriage debts against partnership assets after Art. 121 items.",
+"s": [
+"False: the qualifier belongs to ACP only.",
+"True: Art. 122, third paragraph."
+]
+},
+"C-39": {
+"r": "Luzon Surety v. de Garcia and FC Art. 121(3): without consent, the partnership answers only to the extent the family clearly benefited.",
+"a": "A boost to H's reputation is too remote a benefit.",
+"w": [
+"Being administrator does not make every debt conjugal.",
+"Timing alone does not make it conjugal.",
+"\"Always\" overstates; a guaranty may benefit the family.",
+"Correct: the benefit must be clear."
+]
+},
+"C-40": {
+"r": "FC Art. 121 (Carlos v. Abelardo): a loan that redounded to the family's benefit binds the partnership, and the spouses are solidarily liable for any balance.",
+"a": "The loan bought the conjugal home, so H is liable.",
+"w": [
+"It benefited the family.",
+"Correct: solidarily liable.",
+"Benefit to the family, not consent, decides.",
+"Liability is solidary, not half."
+]
+},
+"C-41": {
+"r": "BA Finance v. CA: conjugal property answers only for obligations that redounded to the partnership's benefit.",
+"a": "H's personal loan after abandonment did not benefit the partnership.",
+"w": [
+"The wife cannot always repudiate; benefit decides.",
+"Correct: no benefit to the partnership.",
+"Registration does not change the rule.",
+"Not all debts during the marriage are conjugal."
+]
+},
+"C-42": {
+"r": "The Art. 116 presumption requires proof of acquisition during the marriage (Torela v. Torela); proof of conjugal funds is not needed.",
+"a": "She must first prove acquisition during the marriage.",
+"w": [
+"Proof of conjugal funds is not required.",
+"Not a requisite.",
+"Registration in both names is not required.",
+"Correct: acquisition during the marriage."
+]
+},
+"C-43": {
+"r": "Magallon v. Montejo: \"married to\" merely describes civil status and does not prove conjugality.",
+"a": "The phrase is descriptive.",
+"w": [
+"Correct: descriptive only.",
+"It does not make her a co-owner.",
+"It does not prove conjugality.",
+"It creates no presumption by itself."
+]
+},
+"C-44": {
+"r": "NCC Arts. 166 and 173: the wife may annul the sale during the marriage and within ten years (Felipe v. Heirs of Aldon). FC Art. 124 makes later sales void.",
+"a": "A 1983 sale is voidable.",
+"w": [
+"The husband needed the wife's consent.",
+"Not unenforceable under the Civil Code.",
+"Void is the Family Code rule.",
+"Correct: voidable under the Civil Code."
+]
+},
+"C-45": {
+"r": "NCC Art. 158 (Calimlim-Canullas v. Fortun): a building at conjugal expense on one spouse's land makes both conjugal, with reimbursement for the land (Maramba v. Lozano).",
+"a": "Both become conjugal under the Civil Code rule.",
+"w": [
+"The Civil Code rule makes both conjugal.",
+"Correct: NCC Art. 158.",
+"There is no proportional co-ownership.",
+"The lot follows the building under NCC Art. 158."
+]
+},
+"C-46": {
+"r": "FC Art. 133 (Santero): support during liquidation goes to the surviving spouse and the children without distinction.",
+"a": "Adult, employed children are entitled, as an advance on their shares.",
+"w": [
+"Procedural rules cannot limit the substantive right.",
+"Correct: no distinction.",
+"Employment does not matter.",
+"Living arrangements do not matter."
+]
+},
+"C-47": {
+"r": "Beumer v. Amores and NCC Art. 1412: an alien who knowingly buys land in violation of the Constitution cannot recover.",
+"a": "Equity will not help him do indirectly what he cannot do directly.",
+"w": [
+"Paraphernal status is not the reason.",
+"Unjust enrichment does not apply to an unconstitutional purchase.",
+"Correct: equity follows the law.",
+"He has no share in the land."
+]
+},
+"C-48": {
+"r": "FC Art. 122 (People v. Lagrimas): fines and indemnities may be enforced against the partnership after Art. 121 items, charged to the spouse at liquidation.",
+"a": "The indemnity may be enforced, then charged to H.",
+"w": [
+"H is charged at liquidation.",
+"Enforcement is possible.",
+"Correct: Art. 122.",
+"Enforcement need not wait for liquidation."
+]
+},
+"C-49": {
+"r": "Ansaldo: a spouse's right to half the conjugal property vests only upon dissolution; before that, it is inchoate.",
+"a": "It vests at dissolution.",
+"w": [
+"Registration does not vest it.",
+"Correct: at dissolution.",
+"It is inchoate until dissolution.",
+"It is inchoate at the wedding."
+]
+},
+"C-50": {
+"r": "FC Art. 130: the surviving spouse liquidates the CPG within six months; one year is the ACP rule.",
+"a": "Wrong period. False."
+},
+"C-51": {
+"r": "FC Art. 129(6): loss of a spouse's movables used for the family, even by fortuitous event, is paid from conjugal funds.",
+"a": "Verbatim. True."
+},
+"C-52": {
+"r": "FC Art. 129(7): the net remainder constitutes the profits, divided equally.",
+"a": "The net remainder is divided.",
+"w": [
+"Correct: Art. 129(7).",
+"Exclusive properties are returned first.",
+"Fruits are only part of the mass.",
+"\"Net assets of the community\" is ACP language."
+]
+},
+"C-53": {
+"r": "FC Art. 133: support from the common mass during liquidation, deducting what exceeds the fruits or rents pertaining to them.",
+"a": "Verbatim. True."
+},
+"C-54": {
+"r": "NCC Art. 777: rights pass at death. A valid written CPG starts at the wedding (Arts. 88, 107), and what a spouse brings in is exclusive (Art. 109(1)).",
+"a": "A owned the land at 10 AM, before the 5 PM wedding.",
+"w": [
+"The land predates the CPG.",
+"The regime is a valid CPG, not ACP.",
+"Correct: separate property of A.",
+"The land passed to A at X's death.",
+"The State has no claim."
+]
+}
+}

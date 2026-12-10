@@ -1,0 +1,279 @@
+{
+"F-1": {
+"r": "FC Art. 151 covers only suits between family members; a stranger co-party takes the case out of it (Gonzales v. Lopez; Hontiveros v. RTC). The defect is not jurisdictional (Heirs of Favis).",
+"a": "Laura is a stranger, so the dismissal is wrong.",
+"w": [
+"Correct: a stranger is a party.",
+"Promoting settlement does not override Art. 151's scope.",
+"The rule does not apply when a stranger is a party.",
+"The reason is not the family council."
+]
+},
+"F-2": {
+"r": "FC Art. 151 does not apply to matters that cannot be compromised; NCC Art. 2035 bars compromise on legal separation.",
+"a": "No prior compromise effort was needed.",
+"w": [
+"The reason is legal, not emotional.",
+"Correct: legal separation cannot be compromised.",
+"Art. 151 does not apply here.",
+"Spouses cannot agree to legal separation."
+]
+},
+"F-3": {
+"r": "Lack of earnest efforts is only a ground for a motion to dismiss and is not jurisdictional; a stepmother is not family under Art. 150; future support cannot be compromised (NCC Art. 2035(4)).",
+"a": "The defense, raised late and with a stranger party, fails.",
+"w": [
+"Correct: waived, and Y is a stranger.",
+"Art. 151 is not jurisdictional.",
+"No remand is needed.",
+"Future support cannot be compromised."
+]
+},
+"F-4": {
+"r": "FC Art. 150 excludes relatives by affinity; NCC Art. 2035(4) bars compromise on future support.",
+"a": "Y is a stranger, so the motion fails. False."
+},
+"F-5": {
+"r": "FC Arts. 150(2) and 151: parents and children are family, and a money claim may be compromised.",
+"a": "Assuming Y is the mother, the motion to dismiss is proper. True."
+},
+"F-6": {
+"r": "FC Art. 149.",
+"a": "Verbatim. True."
+},
+"F-7": {
+"r": "FC Art. 149: family relations are governed by law, and no destructive custom, practice or agreement is recognized.",
+"a": "Customs do not govern family relations. False."
+},
+"F-8": {
+"r": "FC Art. 150: spouses, parents and children, other ascendants and descendants, and siblings; affinity is excluded (Gayon v. Gayon).",
+"a": "A brother-in-law is a relative by affinity.",
+"w": [
+"Listed in Art. 150(3).",
+"Listed in Art. 150(4).",
+"Listed in Art. 150(1).",
+"Correct: affinity is not included."
+]
+},
+"F-9": {
+"r": "FC Art. 150(3): among other ascendants and descendants.",
+"a": "Grandparents and grandchildren are included. False."
+},
+"F-10": {
+"r": "FC Art. 151, first sentence.",
+"a": "Verbatim. True."
+},
+"F-11": {
+"r": "Earnest efforts is a condition precedent, waived if not raised; the court cannot dismiss motu proprio (Heirs of Favis v. Gonzales; Rule 9, Sec. 1).",
+"a": "It is not jurisdictional. False."
+},
+"F-12": {
+"r": "FC Art. 150 is strictly construed and excludes nephews (Gayon v. Gayon); future support cannot be compromised (NCC Art. 2035(4); Wainwright-Versoza).",
+"s": [
+"False: a nephew is not family under Art. 150.",
+"False: future support is not compromisable."
+]
+},
+"F-13": {
+"r": "NCC Art. 2035 bars compromise on civil status, marriage validity, legal separation, its grounds, future support, jurisdiction and future legitime.",
+"a": "Support in arrears may be compromised.",
+"w": [
+"Not compromisable.",
+"Not compromisable.",
+"Correct: support already due may be compromised.",
+"Not compromisable."
+]
+},
+"F-14": {
+"r": "Arroyo v. CA: a pardon must precede the criminal action; once filed, control passes to the prosecutor.",
+"a": "The conviction stands.",
+"w": [
+"Both remain convicted.",
+"Correct: the pardon came too late.",
+"The wife is not acquitted.",
+"Being a private crime does not allow a late pardon."
+]
+},
+"F-15": {
+"r": "FC Art. 37(2) limits incestuous marriages to siblings; Art. 38(1) covers other collaterals. Art. 152: the dwelling house and the land.",
+"s": [
+"False: void for public policy, not incestuous.",
+"False: \"and\" the land, not \"or.\""
+]
+},
+"F-16": {
+"r": "FC Art. 156 allows a spouse's exclusive property with consent, or the head's own property. Art. 54 covers children conceived or born before finality.",
+"s": [
+"False: exclusive property may also be used.",
+"True: Art. 54."
+]
+},
+"F-17": {
+"r": "FC Art. 155: taxes, prior debts, mortgages, and debts to laborers for the construction of the building.",
+"a": "Repairs and improvements are not in Art. 155(4), so D is the odd one out.",
+"w": [
+"An exception under Art. 155(1).",
+"An exception under Art. 155(2).",
+"An exception under Art. 155(4).",
+"Correct: Art. 155(4) covers construction only.",
+"Wrong per this key, because choice D is correct."
+]
+},
+"F-18": {
+"r": "FC Art. 154(2): siblings are beneficiaries only if living in the home and dependent on the head for support.",
+"a": "The qualifiers are missing. False."
+},
+"F-19": {
+"r": "FC Arts. 152 and 156: the family home includes the land, which must belong to the spouses or the head.",
+"a": "The land belongs to B's parents, so it is not a family home.",
+"w": [
+"Consent of the owners does not satisfy Art. 156.",
+"No judicial declaration is needed.",
+"Correct: per the key and bar answer.",
+"Living there is not enough."
+]
+},
+"F-20": {
+"r": "FC Art. 159: the home continues ten years or while a minor beneficiary remains; a beneficiary must live there and depend on the head (Art. 154; Patricio v. Dario III).",
+"a": "The grandchild is supported by his parents, so only the ten years apply.",
+"w": [
+"It continues for ten years.",
+"The grandchild is not a beneficiary.",
+"Correct: ten years only.",
+"Living there is not enough."
+]
+},
+"F-21": {
+"r": "The class's recorded answer follows Uribe's policy view and Art. 156, second paragraph (conditional sale on installments).",
+"a": "Per the class answer, true; the stricter codal line says otherwise."
+},
+"F-22": {
+"r": "De Mesa v. Acero: the exemption must be invoked at the time of the levy or within a reasonable time.",
+"a": "Raising it only during the case is too late. False."
+},
+"F-23": {
+"r": "Patricio v. Dario III: a beneficiary must be listed in Art. 154, live in the home, and depend on the head for support.",
+"a": "Lucas's support is his father's duty, so he is not a beneficiary.",
+"w": [
+"The period is ten years or while a minor beneficiary lives there.",
+"Judicial constitution is not required.",
+"Lucas is not a beneficiary.",
+"Correct: Lucas fails the dependence test."
+]
+},
+"F-24": {
+"r": "NCC Art. 1083 allows a testator to bar partition for up to 20 years; Art. 159 may also bar it.",
+"a": "The co-heirs cannot demand partition at any time. False."
+},
+"F-25": {
+"r": "FC Art. 152.",
+"a": "Verbatim. True."
+},
+"F-26": {
+"r": "FC Art. 153: the family home is constituted from the time it is occupied as a family residence (Ramos v. Pangilinan).",
+"a": "Registration is not required. False."
+},
+"F-27": {
+"r": "FC Art. 153, second sentence.",
+"a": "Verbatim. True."
+},
+"F-28": {
+"r": "Modequillo v. Breva: Art. 162 gives existing residences family-home benefits only prospectively; prior debts are excepted (Art. 155(2)).",
+"a": "The 1976 liability predates the constitution.",
+"w": [
+"Correct: Modequillo v. Breva.",
+"Art. 162 is not retroactive.",
+"Occupancy before 1988 did not constitute a family home.",
+"Judicial constitution is not required under the Family Code."
+]
+},
+"F-29": {
+"r": "FC Art. 154(2): listed relatives who live in the family home and depend on the head for support.",
+"a": "Only W's mother meets all three tests.",
+"w": [
+"The brother is self-supporting.",
+"A nephew is not a listed relative.",
+"The daughter does not live there.",
+"Correct: listed, resident and dependent."
+]
+},
+"F-30": {
+"r": "FC Art. 154(2): whether the relationship be legitimate or illegitimate.",
+"a": "\"Provided legitimate\" is wrong. False."
+},
+"F-31": {
+"r": "FC Art. 155: taxes, prior debts, mortgages, and debts for construction.",
+"a": "Mortgage debts are an exception.",
+"w": [
+"Debts after the constitution are covered by the exemption.",
+"Not an Art. 155 exception.",
+"Correct: Art. 155(3).",
+"Not an Art. 155 exception."
+]
+},
+"F-32": {
+"r": "Siari Valley Estates v. Lucasan: a debt incurred before the constitution is excepted, whether disputed or inchoate (Art. 155(2)).",
+"a": "The home is not exempt.",
+"w": [
+"Family homes are generally exempt.",
+"The debt predated the constitution.",
+"A disputed debt is still a debt.",
+"Correct: Art. 155(2)."
+]
+},
+"F-33": {
+"r": "FC Art. 156, second paragraph.",
+"a": "Verbatim. True."
+},
+"F-34": {
+"r": "FC Art. 157: ₱300,000 in urban areas and ₱200,000 in rural areas.",
+"a": "The figures are reversed. False."
+},
+"F-35": {
+"r": "FC Art. 157: actual value at the time of constitution (Eulogio v. Bell); Art. 160 also counts voluntary improvements.",
+"a": "Present value is not the test. False."
+},
+"F-36": {
+"r": "FC Art. 158: written consent of the constituting person, their spouse, and a majority of the beneficiaries of legal age.",
+"a": "Choice A states Art. 158.",
+"w": [
+"Correct: Art. 158.",
+"A majority suffices.",
+"The court decides only conflicts.",
+"A majority, not all, suffices."
+]
+},
+"F-37": {
+"r": "FC Art. 159, first sentence.",
+"a": "Verbatim. True."
+},
+"F-38": {
+"r": "FC Art. 159: the rule applies regardless of who owns the property or constituted the home.",
+"a": "Ownership does not matter. False."
+},
+"F-39": {
+"r": "FC Art. 160: proceeds go first to the Art. 157 amount, then to the judgment and costs.",
+"s": [
+"True: Art. 160, first sentence.",
+"False: the order is reversed."
+]
+},
+"F-40": {
+"r": "FC Art. 161.",
+"a": "Verbatim. True."
+},
+"F-41": {
+"r": "De Mesa v. Acero: the exemption must be invoked and proved at the levy or within a reasonable time; the sheriff need not presume it (Salazar v. Felias).",
+"a": "Choice B states the rule.",
+"w": [
+"Occupancy is not conclusive proof.",
+"Correct: De Mesa v. Acero.",
+"Laches may bar a late claim.",
+"The sheriff need not raise it."
+]
+},
+"F-42": {
+"r": "FC Art. 155(3): the family home is not exempt for debts secured by mortgages on it (Fortaleza v. Lapitan).",
+"a": "A voluntary mortgage defeats the exemption. False."
+}
+}

@@ -1,0 +1,844 @@
+{
+"L-1": {
+"r": "FC Art. 55(4): the conviction ground requires a final judgment sentencing the respondent to imprisonment of more than six years, even if pardoned.",
+"a": "A penalty of at least 2 years and 1 day does not reach the six-year threshold.",
+"w": [
+"Adultery is sexual infidelity under Art. 55(8).",
+"Correct: the penalty is below the more-than-six-years threshold.",
+"A ground under Art. 55(9).",
+"A ground under Art. 55(5), whether or not existing at the wedding.",
+"Wrong, because choice B is correct."
+]
+},
+"L-2": {
+"r": "FC Art. 63(4): the offending spouse is disqualified from inheriting from the innocent spouse by intestate succession only; testamentary provisions in their favor are revoked by operation of law.",
+"a": "Choice C adds testamentary succession to the disqualification, which Art. 63(4) does not say.",
+"w": [
+"An effect under Art. 63(1).",
+"An effect under Art. 63(2).",
+"Correct: the disqualification is from intestate succession only.",
+"An effect under Art. 63(3).",
+"Wrong, because choice C is correct."
+]
+},
+"L-3": {
+"r": "FC Art. 55(10): abandonment of the petitioner without justifiable cause for more than one year.",
+"a": "The statement drops \"without justifiable cause,\" so it is not absolutely true. False."
+},
+"L-4": {
+"r": "FC Art. 63(4): disqualification from intestate succession is an effect of the decree; merely giving cause is a ground for disinheritance under NCC Art. 921(4).",
+"a": "Without a decree there is no intestate disqualification. False."
+},
+"L-5": {
+"r": "FC Art. 55(4), (7), (9) and (10) state each ground as worded in the choices.",
+"a": "Every choice is a ground, so none is the exception.",
+"w": [
+"A ground under Art. 55(4).",
+"A ground under Art. 55(7).",
+"A ground under Art. 55(9).",
+"A ground under Art. 55(10).",
+"Correct: all four are grounds."
+]
+},
+"L-6": {
+"r": "FC Art. 55(9) covers an attempt against the life of the petitioner only; \"a common child, or a child of the petitioner\" appears in pars. (1) and (3).",
+"a": "Choice C adds the children to par. (9), so it misstates the ground.",
+"w": [
+"A ground under Art. 55(4).",
+"A ground under Art. 55(7).",
+"Correct: par. (9) covers only the petitioner's life.",
+"A ground under Art. 55(10).",
+"Wrong, because choice C is correct."
+]
+},
+"L-7": {
+"r": "FC Art. 198: after final judgment of legal separation, annulment or nullity, mutual support between the spouses ceases; death also extinguishes it.",
+"a": "Mutual support ceases in all four cases, so there is no exception.",
+"w": [
+"Death dissolves the marriage and ends support.",
+"Mutual support ceases under Art. 198.",
+"Mutual support ceases under Art. 198.",
+"Mutual support ceases; the court may only order the guilty spouse to support the innocent one.",
+"Correct: mutual support ceases in every case listed."
+]
+},
+"L-8": {
+"r": "FC Art. 198: after legal separation the court may order the guilty spouse to support the innocent one, since the bond subsists.",
+"a": "The duty to support a spouse may survive legal separation, unlike nullity, annulment or death.",
+"w": [
+"Support ends with death.",
+"Support ends with nullity.",
+"Support ends with annulment.",
+"Correct: support of the innocent spouse may continue.",
+"Wrong, because choice D is correct."
+]
+},
+"L-9": {
+"r": "FC Art. 198 and Arts. 99(1), 126(1): mutual support ends upon death, nullity and annulment.",
+"a": "All three listed events end mutual support.",
+"w": [
+"True, but so are B and C.",
+"True, but so are A and C.",
+"True, but so are A and B.",
+"Correct: all three apply.",
+"Wrong, because choice D is correct."
+]
+},
+"L-10": {
+"r": "FC Art. 63(1), (2) and (4) list living separately, forfeiture of the offender's share in the net profits, and disqualification from intestate succession.",
+"a": "Each choice is an effect of the decree.",
+"w": [
+"True under Art. 63(1), but so are B and C.",
+"True under Art. 63(2), but so are A and C.",
+"True under Art. 63(4), but so are A and B.",
+"Correct: all three are effects.",
+"Wrong, because choice D is correct."
+]
+},
+"L-11": {
+"r": "FC Art. 63(2): the offending spouse has no right to any share of the net profits, which are forfeited under Art. 43(2).",
+"a": "Choice B gives the offender a share, which reverses Art. 63(2).",
+"w": [
+"An effect under Art. 63(1).",
+"Correct: the offender gets no share of the net profits.",
+"An effect under Art. 63(4).",
+"Choices A and C are effects, so not all are exceptions.",
+"Wrong, because choice B is correct."
+]
+},
+"L-12": {
+"r": "FC Art. 55(5) and (6): drug addiction, habitual alcoholism, lesbianism and homosexuality are grounds whether or not they existed at the wedding.",
+"a": "Some grounds may predate the marriage. False."
+},
+"L-13": {
+"r": "A concealed condition existing at the wedding can be fraud under Arts. 45(3) and 46(4) and also a ground under Art. 55(5) or (6).",
+"a": "The same facts may support both remedies, and the petitioner may choose. True."
+},
+"L-14": {
+"r": "FC Art. 55(7): the ground is the act of contracting a subsequent bigamous marriage, in the Philippines or abroad.",
+"a": "B need not prove the validity of A's second marriage; conversion to Islam is no defense. False."
+},
+"L-15": {
+"r": "FC Art. 58 bars only trial on the merits within six months of filing; the court may act on support, custody and administration (Arts. 49, 61, 62; Araneta v. Concepcion).",
+"a": "A hearing four weeks after filing is proper if it is on provisional remedies, not trial.",
+"w": [
+"Correct: the bar is on trial, not on incidental hearings.",
+"Trial cannot begin before six months.",
+"Hearings on provisional remedies are allowed.",
+"Consent cannot waive the cooling-off period."
+]
+},
+"L-16": {
+"r": "FC Art. 56(2): legal separation is denied where the aggrieved party consented to the offense (People v. Schneckenberger).",
+"a": "The advance agreement to take paramours, though void, is consent. False."
+},
+"L-17": {
+"r": "FC Art. 56(4): recrimination applies whenever both spouses gave ground for legal separation; the grounds need not be similar.",
+"a": "Any Art. 55 ground committed by the petitioner suffices. False."
+},
+"L-18": {
+"r": "FC Art. 60 with Ocampo v. Florenciano: the decree may not rest on a stipulation or confession alone, but it may stand on independent evidence.",
+"a": "With other evidence supporting the petition, the decree is proper. True."
+},
+"L-19": {
+"r": "NCC Art. 372: after legal separation the wife continues to use the name she used before; the bond is not severed (Art. 63(1); Laperal v. Republic).",
+"a": "She does not revert to her maiden name. False."
+},
+"L-20": {
+"r": "FC Art. 55(8) makes sexual infidelity a ground; Art. 55(10) requires abandonment without justifiable cause for more than one year.",
+"s": [
+"True: adultery is sexual infidelity.",
+"False: it omits \"without justifiable cause.\""
+]
+},
+"L-21": {
+"r": "FC Art. 57: five years from the occurrence of the cause. Condonation under Art. 56(1) is forgiveness, express or implied, after knowledge.",
+"s": [
+"False: one year from knowledge was the old Civil Code rule.",
+"False: not searching for the wife is not forgiveness (Ginez v. Bugayong distinguishes)."
+]
+},
+"L-22": {
+"r": "FC Art. 61: the spouses may live separately after the filing of the petition. Art. 63(4): intestate disqualification follows the decree.",
+"s": [
+"False: the right arises upon filing, not finality.",
+"False: giving cause alone does not disqualify."
+]
+},
+"L-23": {
+"r": "FC Art. 63(1): the spouses may live separately, but the marriage bonds are not severed.",
+"a": "Legal separation is only a relative divorce. False."
+},
+"L-24": {
+"r": "FC Art. 63(1): the decree entitles the spouses to live separately, but the marriage bonds are not severed.",
+"a": "The statement is the text of Art. 63(1). True."
+},
+"L-25": {
+"r": "FC Art. 61: the spouses may live separately after the filing of the petition.",
+"a": "Tying the right to finality of the decree makes the statement false."
+},
+"L-26": {
+"r": "FC Art. 57: the action must be filed within five years from the occurrence of the cause; the one-year-from-knowledge rule of NCC Art. 102 is gone.",
+"a": "The statement recites the old Civil Code rule. False."
+},
+"L-27": {
+"r": "FC Art. 99(2): the absolute community terminates when there is a decree of legal separation.",
+"a": "The statement restates Art. 99(2). True."
+},
+"L-28": {
+"r": "FC Art. 58 (six-month bar) applies to legal separation only; Art. 57 counts five years from occurrence.",
+"s": [
+"False: annulment has no cooling-off period.",
+"False: the period runs from occurrence, not discovery."
+]
+},
+"L-29": {
+"r": "Death and annulment dissolve both the marriage and the regime (Arts. 99(1), (3); 126(1), (3)); legal separation dissolves the regime but not the bond (Art. 63(1), (2)).",
+"a": "Legal separation leaves the marriage intact.",
+"w": [
+"Death dissolves both.",
+"Annulment dissolves both.",
+"Correct: the bond survives legal separation.",
+"A and B do dissolve both, so not all are exceptions.",
+"Wrong, because choice C is correct."
+]
+},
+"L-30": {
+"r": "FC Art. 55(1) covers a child of the petitioner; par. (3) covers the respondent's attempt; par. (4) requires imprisonment of more than six years.",
+"a": "Each choice alters the text of Art. 55, so none is a ground as worded.",
+"w": [
+"Par. (1) speaks of a child of the petitioner, not of the respondent.",
+"Par. (3) concerns an attempt by the respondent, not the petitioner.",
+"Par. (4) requires a sentence of more than six years, not moral turpitude.",
+"None of the choices is a ground as worded.",
+"Correct: every choice misstates Art. 55."
+]
+},
+"L-31": {
+"r": "FC Art. 58 bars only trial within six months; incidental motions may be acted upon (Araneta v. Concepcion; Somosa-Ramos v. Vamenta).",
+"a": "A motion filed within three months may be resolved. True."
+},
+"L-32": {
+"r": "FC Art. 58: the six-month bar applies only to legal separation.",
+"a": "None of the listed actions has a cooling-off period.",
+"w": [
+"Nullity has no cooling-off period.",
+"Annulment has no cooling-off period.",
+"Separation of property has no cooling-off period.",
+"None of them is covered, so not all.",
+"Correct: the bar is for legal separation only."
+]
+},
+"L-33": {
+"r": "FC Art. 57: the action shall be filed within five years from the time of the occurrence of the cause.",
+"a": "The statement is verbatim Art. 57. True."
+},
+"L-34": {
+"r": "FC Art. 126(2): the conjugal partnership terminates when there is a decree of legal separation.",
+"a": "The statement restates Art. 126(2). True."
+},
+"L-35": {
+"r": "FC Art. 56(4): the petition is denied where both parties have given ground for legal separation (recrimination).",
+"a": "Saul's adultery is sexual infidelity under Art. 55(8), so his petition fails despite the timely filing.",
+"w": [
+"No conviction is needed, but recrimination bars Saul.",
+"Timeliness does not cure recrimination.",
+"Correct: both spouses gave ground for legal separation.",
+"Art. 55(9) does not require a conviction."
+]
+},
+"L-36": {
+"r": "FC Art. 56(4): recrimination or mutual guilt is a defense; Art. 57 gives five years from occurrence.",
+"a": "Saul's adultery is the strongest defense; the action was filed within five years.",
+"w": [
+"The period is five years, so the four-year filing is timely.",
+"Correct: Saul himself committed sexual infidelity.",
+"Not filing a criminal case is not forgiveness.",
+"Art. 55(9) requires no conviction.",
+"Nothing shows the spouses agreed to manufacture a ground."
+]
+},
+"L-37": {
+"r": "Legal separation keeps the bond (Art. 63(1)), so the guilty spouse may be ordered to give support (Art. 198) and reconciliation remains possible (Arts. 65–66).",
+"a": "A spouse who still wants support from the other chooses legal separation.",
+"w": [
+"Correct: the bond, and so support, is retained.",
+"Neither spouse may remarry after legal separation.",
+"The action prescribes in five years (Art. 57).",
+"No decree may rest on a stipulation of facts (Art. 60)."
+]
+},
+"L-38": {
+"r": "Legal separation is a relative divorce a mensa et thoro: the spouses live apart, but the bond subsists (Art. 63(1)).",
+"a": "It is a relative, not absolute, divorce. True."
+},
+"L-39": {
+"r": "The Family Code uses both terms: Art. 55 says \"petition\"; Arts. 57 and 58 say \"action.\"",
+"a": "The Code uses the words interchangeably. False."
+},
+"L-40": {
+"r": "FC Art. 55(4) requires imprisonment of more than six years; under PD 968 Sec. 9(a), as amended, such offenders cannot get probation.",
+"a": "B's probation shows his sentence did not exceed six years, so the ground is absent. False."
+},
+"L-41": {
+"r": "FC Art. 55(8): sexual infidelity is a ground; an agreement to keep paramours is consent under Art. 56(2).",
+"a": "The document concerns sexual infidelity, although it also supplies the defense of consent.",
+"w": [
+"Correct: the agreement relates to sexual infidelity.",
+"The document says nothing about violence.",
+"The document says nothing about abandonment.",
+"The document says nothing about prostitution."
+]
+},
+"L-42": {
+"r": "FC Art. 56(1)–(2): consent is given before the offense; condonation forgives an offense already committed.",
+"a": "The statement reverses the two. False."
+},
+"L-43": {
+"r": "FC Art. 56(1): condonation needs intent to forgive. Ginez v. Bugayong says one act of intercourse ordinarily condones, leaving room for exceptions (Hawkins v. Hawkins).",
+"a": "Intercourse with knowledge may fall short of condonation in some cases. True."
+},
+"L-44": {
+"r": "FC Art. 57: five years from the occurrence of each cause.",
+"a": "The last act, in January 2013, prescribed in January 2018, before the December 2018 filing. False."
+},
+"L-45": {
+"r": "FC Art. 57: each act of sexual infidelity is a separate ground with its own five-year period (compare People v. Zapata).",
+"a": "The 2005 act may be sued on until 2010, so the period does not run from 2002 alone. False."
+},
+"L-46": {
+"r": "NCC Art. 921(4): giving cause for legal separation suffices for disinheritance; FC Art. 63(4) effects need a decree.",
+"a": "No decree is needed to disinherit. False."
+},
+"L-47": {
+"r": "FC Art. 55(5)–(6) covers these conditions whenever they arise. Art. 36 needs incapacity at the wedding, and fraud under Art. 46(4) needs concealment at the wedding.",
+"a": "Conditions arising only during the marriage support legal separation alone.",
+"w": [
+"Art. 36 requires incapacity existing at the wedding.",
+"Fraud requires concealment of a condition existing at the wedding.",
+"Correct: legal separation only.",
+"They are grounds for legal separation."
+]
+},
+"L-48": {
+"r": "FC Art. 101: failure to return for three months raises a presumption of abandonment, allowing separation of property (Arts. 101, 135(4)); Art. 55(10) needs more than one year without justifiable cause.",
+"a": "The contract period is justified; the remedies start after it ends.",
+"w": [
+"Absence during the contract is justified; one year must pass after it.",
+"Refusing to come home is not, by itself, psychological incapacity.",
+"Correct: separation of property after three months, legal separation after one year.",
+"Abandonment during the marriage is not an annulment ground."
+]
+},
+"L-49": {
+"r": "FC Art. 55(8) and Art. 135(4) with Arts. 68 and 101: infidelity supports legal separation and separation of property; it is not, per se, a nullity ground (Dedel v. CA).",
+"a": "The wife may seek legal separation and judicial separation of property.",
+"w": [
+"Infidelity during the marriage is not an annulment ground.",
+"Infidelity per se is not psychological incapacity.",
+"Correct: legal separation and/or separation of property.",
+"Remedies exist."
+]
+},
+"L-50": {
+"r": "FC Art. 55(1) (repeated violence), Art. 135(4) (breach of marital duties) and Art. 36 if the violence shows incapacity existing at the wedding.",
+"a": "Several remedies are open, and no conviction is required.",
+"w": [
+"Force under Art. 45(4) concerns consent to marry, not later beatings.",
+"Art. 55(1) needs no conviction.",
+"Correct: legal separation, separation of property, and possibly nullity.",
+"Other remedies are also open."
+]
+},
+"L-51": {
+"r": "FC Art. 55(5), 56 and 57: the respondent's drug addiction, no condonation or consent, and filing within five years from occurrence.",
+"a": "Choice A states the conditions.",
+"w": [
+"Correct: no condonation or consent, filed within five years from occurrence.",
+"Concealment at the wedding is the fraud ground for annulment.",
+"Gravity, antecedence and incurability are Art. 36 requisites.",
+"The period runs from occurrence, not the wedding."
+]
+},
+"L-52": {
+"r": "FC Art. 56(1): condonation may be implied, such as by living together with knowledge (Ginez v. Bugayong); each new act of infidelity is a new ground.",
+"a": "Nikki condoned the affair unless it continued after she forgave it.",
+"w": [
+"Timeliness does not overcome condonation.",
+"Five years have not run.",
+"Correct: condonation, unless the affair continued.",
+"Condonation may be implied."
+]
+},
+"L-53": {
+"r": "FC Art. 55(7): a subsequent bigamous marriage, in the Philippines or abroad; Art. 55(10): abandonment without justifiable cause for more than one year.",
+"a": "Ariel's second marriage and abandonment are grounds; conversion to Islam does not authorize it.",
+"w": [
+"Correct: bigamous marriage and abandonment are grounds.",
+"Conversion does not dissolve the prior civil or Catholic marriage.",
+"Rosa may sue for legal separation.",
+"Art. 55(7) expressly covers marriages abroad."
+]
+},
+"L-54": {
+"r": "FC Art. 57: five years from the occurrence of the cause.",
+"a": "The bigamous marriage happened no earlier than 1990, so the February 1994 filing is timely.",
+"w": [
+"The period runs from the cause, not the wedding.",
+"Correct: within five years from occurrence.",
+"The one-year-from-discovery rule is gone.",
+"The action does prescribe, in five years."
+]
+},
+"L-55": {
+"r": "FC Art. 151 requires earnest efforts at compromise only for compromisable matters; NCC Art. 2035 bars compromise on legal separation.",
+"a": "No prior compromise effort was needed, so the dismissal is improper.",
+"w": [
+"The reason is legal, not the wife's anguish.",
+"Correct: legal separation cannot be compromised.",
+"Art. 151 does not apply here.",
+"Spouses cannot agree to legal separation."
+]
+},
+"L-56": {
+"r": "FC Art. 59: no decree unless the court has taken steps toward reconciliation and is satisfied that it is highly improbable.",
+"a": "Futile reconciliation efforts are a precondition of the decree.",
+"w": [
+"Not a requisite for the decree.",
+"Correct: Art. 59.",
+"Mediation is not the requisite.",
+"The prosecutor guards against collusion under Art. 60; it is not an investigation precondition."
+]
+},
+"L-57": {
+"r": "FC Art. 61: the spouses may live separately after the filing of the petition. Arts. 57, 58 and 60 govern prescription, the cooling-off period and the prosecutor.",
+"a": "Choice C ties the right to the start of trial, which is wrong.",
+"w": [
+"Correct statement of Art. 57.",
+"Correct statement of Art. 58.",
+"Correct: the right arises upon filing, not upon trial.",
+"Correct under Art. 60 and A.M. No. 02-11-11-SC."
+]
+},
+"L-58": {
+"r": "FC Art. 55(8): sexual infidelity of either spouse is a ground even if it is not concubinage; the civil action does not await criminal conviction.",
+"s": [
+"True: the Family Code equalizes husband and wife.",
+"False: the civil action may proceed ahead of or with the criminal case."
+]
+},
+"L-59": {
+"r": "FC Art. 55(9): an attempt against the petitioner's life needs intent to kill, as in attempted or frustrated parricide; a justified act is no ground.",
+"a": "Only the poisoning with intent to kill qualifies.",
+"w": [
+"Self-defense is justified, so it is no ground.",
+"Slight injuries without intent to kill fall short of par. (9).",
+"Correct: intent to kill, frustrated by medical help.",
+"A and B do not qualify.",
+"Wrong, because choice C is correct."
+]
+},
+"L-60": {
+"r": "Sexual perversion under Art. 55(8) implies coercion; with mutual agreement both are guilty (Art. 56). Art. 55(10) covers abandonment without justifiable cause for more than one year.",
+"s": [
+"False: mutual agreement bars both spouses.",
+"True: verbatim Art. 55(10)."
+]
+},
+"L-61": {
+"r": "FC Art. 56(1): implied condonation needs deliberate cohabitation with clear intent to forgive (Tolentino, citing Hawkins v. Hawkins).",
+"a": "One night in a hotel for the children's sake, in a failed reconciliation, is not condonation.",
+"w": [
+"Correct: no clear intent to forgive.",
+"Condonation may be implied, but not on these facts.",
+"Not every cohabitation after knowledge is condonation.",
+"Condonation need not be in writing.",
+"Wrong, because choice A is correct."
+]
+},
+"L-62": {
+"r": "FC Art. 56(2)–(3): consent is one spouse's advance agreement; connivance implies agreement by both. Merely giving an opportunity is not connivance.",
+"s": [
+"True: Tolentino's distinction.",
+"False: pretending to leave does not actively bring about the adultery."
+]
+},
+"L-63": {
+"r": "FC Art. 56(3): a spouse is chargeable with connivance if he, directly or through an agent, brings about the misconduct, even without authorizing the agent's act.",
+"a": "The detective was H's agent, so H is guilty of connivance.",
+"w": [
+"Proof of infidelity does not overcome connivance.",
+"Correct: connivance through an agent.",
+"Lack of authorization does not excuse him.",
+"H committed no Art. 55 ground himself.",
+"Wrong, because choice B is correct."
+]
+},
+"L-64": {
+"r": "Legal separation is purely personal and abates upon death (Lapuz-Sy v. Eufemio). Art. 56(4) denies the petition where both gave ground.",
+"s": [
+"False: the action does not survive.",
+"True: recrimination under Art. 56(4)."
+]
+},
+"L-65": {
+"r": "FC Art. 57: five years from the occurrence of the cause, not discovery.",
+"a": "Five years from March 2018 ended in March 2023, so the December 2023 petition is late.",
+"w": [
+"Discovery does not start the period.",
+"The period has no discovery rule.",
+"The action prescribes in five years.",
+"Correct: more than five years from occurrence.",
+"Wrong, because choice D is correct."
+]
+},
+"L-66": {
+"r": "FC Art. 58 bars trial only; custody and support pendente lite may be resolved (Art. 62 with Art. 49). Art. 60 bars decrees on stipulation or confession.",
+"s": [
+"False: incidental matters may be resolved within six months.",
+"True: verbatim Art. 60."
+]
+},
+"L-67": {
+"r": "FC Art. 63(1): the bonds are not severed, so fidelity subsists. Art. 63(4): intestate disqualification and revocation of testamentary provisions by operation of law.",
+"s": [
+"False: the bond and the duty of fidelity remain.",
+"True: verbatim Art. 63(4)."
+]
+},
+"L-68": {
+"r": "FC Art. 64: the innocent spouse may revoke donations within five years from finality, and may revoke an insurance designation even if irrevocable.",
+"s": [
+"False: revocation of donations is optional, not by operation of law.",
+"True: verbatim Art. 64."
+]
+},
+"L-69": {
+"r": "FC Art. 65: a joint manifestation under oath is filed in the same proceeding. Art. 66(2): separation of property and forfeiture subsist unless the spouses agree to revive the former regime.",
+"s": [
+"True: verbatim Art. 65.",
+"False: revival needs an agreement approved by the court."
+]
+},
+"L-70": {
+"r": "FC Arts. 61, 62 and 49: upon filing, the spouses may live apart, the court designates an administrator and provides for support and custody. Fidelity continues.",
+"a": "Fidelity does not cease, even after the decree.",
+"w": [
+"An effect under Art. 61.",
+"An effect under Art. 61.",
+"Correct: fidelity does not cease.",
+"An effect under Art. 62 with Art. 49.",
+"Wrong, because choice C is correct."
+]
+},
+"L-71": {
+"r": "FC Art. 55(2) covers physical violence to change religious or political affiliation, with no repetition needed; par. (1) requires repeated violence.",
+"s": [
+"True: a single act suffices under par. (2).",
+"False: par. (1) requires repeated violence."
+]
+},
+"L-72": {
+"r": "FC Art. 55(3): attempt to corrupt the petitioner, a common child or a child of the petitioner, or connivance in it; \"child\" includes an adopted child.",
+"a": "Only choice B involves a child covered by par. (3).",
+"w": [
+"A niece is not covered.",
+"Correct: connivance involving the petitioner's adopted child.",
+"The respondent's own child by another relationship is not covered.",
+"A and C are not grounds.",
+"Wrong, because choice B is correct."
+]
+},
+"L-73": {
+"r": "FC Art. 55(4) applies even if pardoned. Art. 55(6) covers lesbianism; concealment of it at the wedding is fraud under Arts. 45(3) and 46(4).",
+"s": [
+"False: a pardon does not remove the ground.",
+"True: legal separation ground and annulment fraud."
+]
+},
+"L-74": {
+"r": "FC Art. 60: the prosecutor prevents collusion and fabrication. No default is allowed in legal separation (Pacete v. Carriaga).",
+"s": [
+"True: verbatim Art. 60.",
+"False: the court orders an investigation for collusion instead of default."
+]
+},
+"L-75": {
+"r": "FC Art. 61: absent a written agreement, the court designates an administrator, who has the powers and duties of a guardian.",
+"s": [
+"True: Art. 61.",
+"False: a guardian, not a receiver."
+]
+},
+"L-76": {
+"r": "FC Art. 63(3) gives custody to the innocent spouse subject to Art. 213: no child under seven is separated from the mother without compelling reasons (Pablo-Gualberto v. Gualberto).",
+"a": "Infidelity alone is not a compelling reason, so custody need not go to H. False."
+},
+"L-77": {
+"r": "FC Art. 64: revoke donations within five years from finality; revocation of an insurance designation takes effect upon written notice to the insured.",
+"s": [
+"True: the last sentence of Art. 64.",
+"False: it takes effect upon written notice, not finality."
+]
+},
+"L-78": {
+"r": "FC Art. 65: a joint manifestation under oath in the same proceeding. Art. 66(1): pending proceedings terminate at whatever stage.",
+"a": "The spouses file a sworn joint manifestation, and the case ends.",
+"w": [
+"Correct: Arts. 65 and 66(1).",
+"No new petition or hearing is needed.",
+"The manifestation must be joint.",
+"The six-month period has nothing to do with reconciliation.",
+"Wrong, because choice A is correct."
+]
+},
+"L-79": {
+"r": "FC Art. 66(2): separation and forfeiture subsist unless the spouses agree to revive. Art. 67: the revival agreement needs court approval after notice to creditors.",
+"s": [
+"True: Art. 66(2).",
+"False: the court must approve the agreement."
+]
+},
+"L-80": {
+"r": "RA 9262 Sec. 19: Art. 58 does not apply when VAWC violence is alleged. Legal separation abates on a party's death before the decree is final.",
+"s": [
+"True: Sec. 19 of RA 9262.",
+"False: death abates the action even after submission."
+]
+},
+"L-81": {
+"r": "FC Art. 68: the duty to live together cannot be enforced by contempt (Arroyo v. Vasquez de Arroyo).",
+"a": "The court cannot compel W to return, even though she left without just cause. False."
+},
+"L-82": {
+"r": "Courts cannot compel cohabitation (Arroyo v. Vasquez de Arroyo). A wife who leaves with just cause may still get support (Goitia v. Campos-Rueda).",
+"a": "The husband may still be compelled to support her when she had just cause to leave.",
+"w": [
+"Cohabitation cannot be compelled by contempt.",
+"Even without just cause, contempt is not available.",
+"Correct: support may still be ordered.",
+"A wife who leaves without just cause loses support.",
+"Wrong, because choice C is correct."
+]
+},
+"L-83": {
+"r": "FC Art. 69: the spouses fix the family domicile; in case of disagreement, the court decides.",
+"a": "The husband's prevailing decision was the old Civil Code rule.",
+"w": [
+"The spouses fix it jointly.",
+"The spouses fix it jointly.",
+"The husband's prevailing view was NCC Art. 110, now abolished.",
+"There is no family council rule.",
+"Correct: verbatim Art. 69."
+]
+},
+"L-84": {
+"r": "A husband who unlawfully ejects his wife and refuses to take her back is deemed to have abandoned her (De la Viña v. Villareal).",
+"a": "This is constructive abandonment by the husband.",
+"w": [
+"She did not desert; she was ejected.",
+"Recrimination is a defense, not this act.",
+"Correct: constructive abandonment.",
+"De facto separation describes the result, not the legal character."
+]
+},
+"L-85": {
+"r": "A promise to pay a spouse for cohabitation is void for want of cause, since the law already requires it (Tolentino). Art. 68 states the spouses' duties.",
+"s": [
+"False: the promise has no valid consideration.",
+"True: verbatim Art. 68."
+]
+},
+"L-86": {
+"r": "FC Arts. 68 and 72: cohabitation cannot be compelled by force or contempt (Arroyo v. Vasquez de Arroyo); a spouse who leaves without just cause loses support (Arts. 100(1), 127(1)).",
+"a": "The court cannot order W back, but she may be denied support.",
+"w": [
+"Correct: no compulsion; the sanction is patrimonial.",
+"Police cannot be used to force cohabitation.",
+"Contempt is not available to compel cohabitation.",
+"Courts do not decree legal separation motu proprio.",
+"Wrong, because choice A is correct."
+]
+},
+"L-87": {
+"r": "The right to marital relations is not absolute (Goitia v. Campos-Rueda; RA 8353 on marital rape). A third person who interferes with cohabitation is liable under NCC Art. 26.",
+"s": [
+"False: the wife may justly refuse, and marital rape is a crime.",
+"True: Tolentino on NCC Art. 26."
+]
+},
+"L-88": {
+"r": "FC Art. 69: the spouses fix the domicile, and the court decides disagreements; an exemption does not apply if incompatible with family solidarity.",
+"s": [
+"True: Art. 69, first paragraph.",
+"False: the exemption yields to family solidarity."
+]
+},
+"L-89": {
+"r": "FC Art. 70: community property first, then the income or fruits of separate properties, then the separate properties.",
+"a": "Choice B is the text of Art. 70.",
+"w": [
+"The order starts with community property.",
+"Correct: verbatim Art. 70.",
+"The spouses are jointly responsible.",
+"Equal payment from separate properties is not the rule.",
+"Wrong, because choice B is correct."
+]
+},
+"L-90": {
+"r": "FC Art. 71: household management is the right and duty of both spouses. Art. 72: the aggrieved spouse may apply to court for relief.",
+"s": [
+"False: management belongs to both spouses.",
+"True: verbatim Art. 72."
+]
+},
+"L-91": {
+"r": "FC Art. 73: either spouse may practice a profession without the other's consent; the other may object only on valid, serious and moral grounds.",
+"s": [
+"False: \"any ground\" overstates the right to object.",
+"True: Art. 73, first sentence."
+]
+},
+"L-92": {
+"r": "FC Art. 68 states the spouses' duties; filing the petition allows only living apart (Art. 61), and even the decree keeps the bond (Art. 63(1)).",
+"s": [
+"True: verbatim Art. 68.",
+"False: fidelity continues during and after the case."
+]
+},
+"L-93": {
+"r": "Ilusorio v. Bildner: habeas corpus cannot enforce marital rights such as cohabitation, and a competent spouse's free choice is not illegal restraint.",
+"a": "The writ must be denied, with no visitation rights either.",
+"w": [
+"Art. 68 rights cannot be enforced by habeas corpus.",
+"The writ cannot issue absent illegal restraint.",
+"Correct: no illegal restraint, and marital rights are not enforceable by the writ.",
+"The Court struck down visitation rights in Ilusorio.",
+"Wrong, because choice C is correct."
+]
+},
+"L-94": {
+"r": "Goitia v. Campos-Rueda: a wife forced out by maltreatment may get support elsewhere. Art. 204: the option to support in the family dwelling yields to a moral or legal obstacle.",
+"s": [
+"True: support does not depend on legal separation.",
+"False: \"always\" ignores the moral or legal obstacle."
+]
+},
+"L-95": {
+"r": "FC Art. 69: the court may exempt a spouse from living with the other who lives abroad, unless incompatible with family solidarity.",
+"a": "The exemption is discretionary and limited by family solidarity.",
+"w": [
+"Correct: discretionary exemption under Art. 69.",
+"The husband no longer fixes the domicile alone.",
+"The exemption is not automatic.",
+"Cohabitation cannot be compelled by contempt.",
+"Wrong, because choice A is correct."
+]
+},
+"L-96": {
+"r": "FC Art. 69: the spouses fix the domicile jointly; in case of disagreement, the court decides.",
+"a": "The husband's prevailing decision was the Civil Code rule. False."
+},
+"L-97": {
+"r": "FC Art. 70: the spouses are jointly responsible; payment comes from community property, then fruits of separate property, then the separate property itself.",
+"s": [
+"True: Art. 70, first sentence.",
+"False: fruits come before the capital."
+]
+},
+"L-98": {
+"r": "FC Art. 71: both spouses manage the household, and the expenses follow the order in Art. 70.",
+"a": "Expenses are not paid first from separate property. False."
+},
+"L-99": {
+"r": "FC Art. 72 allows any lawful relief, but not coercion of personal acts such as cohabitation (Arroyo v. Vasquez de Arroyo).",
+"s": [
+"True: verbatim Art. 72.",
+"False: cohabitation cannot be ordered under pain of contempt."
+]
+},
+"L-100": {
+"r": "FC Art. 72: the aggrieved spouse may seek court relief when the other neglects duties or brings danger, dishonor or injury to the family.",
+"a": "W may seek support, separation of property or receivership without legal separation.",
+"w": [
+"Correct: Art. 72 relief.",
+"Art. 72 is independent of legal separation.",
+"No conviction is needed.",
+"The family council rule is not in the Family Code.",
+"Wrong, because choice A is correct."
+]
+},
+"L-101": {
+"r": "FC Art. 73, as amended by RA 10572: obligations from benefits accrued before the objection go to the community property; those after it go to the separate property of the spouse who did not get consent.",
+"s": [
+"True: benefit before the objection binds the community.",
+"False: after the objection, the separate property answers."
+]
+},
+"L-102": {
+"r": "FC Art. 73, last paragraph: the rules do not prejudice the rights of creditors who acted in good faith.",
+"a": "The statement is verbatim. True."
+},
+"L-103": {
+"r": "FC Art. 73: the court decides whether the objection is proper and whether benefit accrued before or after it.",
+"a": "Both A and B are for the court to decide.",
+"w": [
+"True, but so is B.",
+"True, but so is A.",
+"Correct: both are for the court.",
+"Family consultation was the Civil Code rule.",
+"Wrong, because choice C is correct."
+]
+},
+"L-104": {
+"r": "FC Art. 100(1)–(2) / 127(1)–(2): a spouse who leaves without just cause loses support; required consent is replaced by judicial authorization in a summary proceeding.",
+"s": [
+"True: Art. 100(1).",
+"False: consent is replaced by judicial authorization, not dispensed with."
+]
+},
+"L-105": {
+"r": "FC Art. 100(3) / 127(3): absent sufficient community property, the separate properties of both spouses are solidarily liable for family support.",
+"a": "Both spouses' separate properties answer solidarily.",
+"w": [
+"Both spouses are liable.",
+"Correct: solidary liability.",
+"Support is not suspended.",
+"No legal separation is needed; a summary proceeding suffices.",
+"Wrong, because choice B is correct."
+]
+},
+"L-106": {
+"r": "FC Art. 101: three months' absence raises a presumption of no intent to return, for Art. 101 remedies; Art. 55(10) needs more than one year without justifiable cause.",
+"s": [
+"True: Art. 101, third paragraph.",
+"False: three months is not enough for legal separation."
+]
+},
+"L-107": {
+"r": "Arts. 100(1) and 127(1) deny support to a spouse who leaves without just cause; Art. 55(10) allows legal separation after one year; habeas corpus is unavailable (Ilusorio v. Bildner).",
+"a": "H may withhold support and, after a year, sue for legal separation.",
+"w": [
+"True, but B is also available.",
+"True, but A is also available.",
+"Habeas corpus cannot compel cohabitation.",
+"Correct: both A and B.",
+"C is not available."
+]
+},
+"L-108": {
+"r": "Republic v. Molina (guideline 6): the essential marital obligations are those in Arts. 68 to 71 and Arts. 220, 221 and 225.",
+"a": "The statement restates Molina. True."
+},
+"L-109": {
+"r": "Goitia v. Campos-Rueda and FC Art. 204: the option to support in the family dwelling yields to a moral or legal obstacle.",
+"a": "H's perverse demands and maltreatment entitle W to support outside the home.",
+"w": [
+"The option is unavailable because of the obstacle.",
+"Support flows from the marriage; no decree is needed.",
+"Correct: support outside the conjugal dwelling.",
+"No criminal case is required.",
+"Wrong, because choice C is correct."
+]
+}
+}

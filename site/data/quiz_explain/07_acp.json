@@ -1,0 +1,405 @@
+{
+"A-1": {
+"r": "FC Art. 91 is subject to \"unless otherwise provided\"; Art. 92 excludes gratuitous acquisitions during the marriage, personal-use property except jewelry, and property of a spouse with legitimate descendants by a former marriage.",
+"a": "The statement omits the exclusions. False."
+},
+"A-2": {
+"r": "FC Art. 91: property owned at the celebration or acquired thereafter, subject to Art. 92 exclusions.",
+"a": "The statement omits property acquired thereafter and the exclusions. False."
+},
+"A-3": {
+"r": "FC Arts. 91–93: property owned at the wedding is community however acquired; Art. 92(1) excludes only gratuitous acquisitions during the marriage; jewelry is community.",
+"a": "None of the choices is excluded.",
+"w": [
+"Onerous acquisitions during the marriage are presumed community.",
+"Property owned at the wedding is community, however acquired.",
+"Jewelry is community under Art. 92(2).",
+"None is excluded.",
+"Correct: none of the above."
+]
+},
+"A-4": {
+"r": "FC Art. 92(1) excludes gratuitous acquisitions during the marriage unless the donor or testator provides otherwise.",
+"a": "Choice B is not absolutely excluded, and the rest are community.",
+"w": [
+"Presumed community under Art. 93.",
+"Not absolute: the donor or testator may include it.",
+"Community under Art. 91.",
+"Jewelry is community.",
+"Correct: none is absolutely excluded."
+]
+},
+"A-5": {
+"r": "FC Art. 93: property acquired during the marriage is presumed community.",
+"a": "None of the listed facts triggers the presumption.",
+"w": [
+"The title does not trigger the presumption.",
+"The title does not trigger the presumption.",
+"Pre-marriage property is community by Art. 91, not by presumption.",
+"Registration is not acquisition.",
+"Correct: none of the above."
+]
+},
+"A-6": {
+"r": "FC Art. 93: property acquired during the marriage is presumed community.",
+"a": "Acquisition during the marriage triggers the presumption.",
+"w": [
+"The title does not trigger it.",
+"The title does not trigger it.",
+"Pre-marriage property is community by Art. 91, not presumption.",
+"Correct: Art. 93.",
+"Registration is not acquisition."
+]
+},
+"A-7": {
+"r": "FC Art. 92(3): property acquired before the marriage by a spouse with legitimate descendants by a former marriage is excluded.",
+"a": "Choice B is Art. 92(3).",
+"w": [
+"Community under Arts. 91 and 93.",
+"Correct: Art. 92(3).",
+"Community under Art. 91.",
+"Jewelry is community.",
+"Wrong, because choice B is correct."
+]
+},
+"A-8": {
+"r": "FC Art. 92(3) requires legitimate descendants by a former marriage; a child of a marriage is legitimate (Art. 164).",
+"a": "A child by a prior marriage is legitimate, so B is excluded.",
+"w": [
+"Community under Arts. 91 and 93.",
+"Correct: a child of a prior marriage is legitimate.",
+"Community under Art. 91.",
+"Jewelry is community.",
+"Wrong, because choice B is correct."
+]
+},
+"A-9": {
+"r": "FC Art. 92(3) requires legitimate descendants by a former marriage.",
+"a": "A child born before the marriage may be illegitimate, so B is not absolutely excluded.",
+"w": [
+"Community under Arts. 91 and 93.",
+"The child may be illegitimate.",
+"Community under Art. 91.",
+"Jewelry is community.",
+"Correct: none is absolutely excluded."
+]
+},
+"A-10": {
+"r": "The alien-residency requirement may be waived when adopting the child of a Filipino spouse. Art. 92(1) excludes property inherited during the marriage.",
+"s": [
+"True: the residency requirement is waived in this case.",
+"True: land inherited during the marriage is separate under ACP."
+]
+},
+"A-11": {
+"r": "A spouse who adopts their own illegitimate child does so alone, with the other's consent. Under ACP, fruits of gratuitously acquired property are excluded too (Art. 92(1)).",
+"s": [
+"False: consent is not co-adoption.",
+"False: the rentals are B's separate property."
+]
+},
+"A-12": {
+"r": "NCC Art. 76 required five years of cohabitation by unmarried parties, free of impediment (Niñal v. Bayadog). Art. 94(5) covers preservation of separate property used by the family.",
+"s": [
+"False: the cohabitation must be free of impediment.",
+"False: it omits \"used by the family.\""
+]
+},
+"A-13": {
+"r": "NCC Art. 777: rights pass at death. FC Art. 77 voids an oral settlement, so ACP applies (Art. 75), beginning at the wedding (Art. 88) and including property owned then (Art. 91).",
+"a": "A owned the land at 10 AM, before the 5 PM wedding, so it became community property.",
+"w": [
+"The oral CPG settlement is void.",
+"Correct: owned at the celebration, so community.",
+"Art. 92(1) covers only acquisitions during the marriage.",
+"The land passed to A at X's death.",
+"The State has no claim."
+]
+},
+"A-14": {
+"r": "FC Arts. 75, 91 and 92: property owned at the wedding is community; Art. 92(3) needs legitimate descendants by a former marriage.",
+"a": "The land is community, since D and E are illegitimate.",
+"w": [
+"Gratuitous title excludes only acquisitions during the marriage.",
+"Illegitimate children do not trigger Art. 92(3).",
+"Correct: community property.",
+"There is no co-ownership with the children."
+]
+},
+"A-15": {
+"r": "The Family Code governs Liza and Rudy's marriage. The oral CPG is void, so ACP applies; Art. 92(3) excludes Liza's land and its fruits because of Imee.",
+"a": "The rentals are Liza's separate property.",
+"w": [
+"Art. 92(3) excludes the land and its fruits.",
+"The CPG agreement is void.",
+"Correct: excluded because Imee is a legitimate descendant by a former marriage.",
+"Inherited property owned at the wedding is ordinarily community."
+]
+},
+"A-16": {
+"r": "FC Art. 91: land owned at the wedding becomes community; Art. 96 voids a disposition without the other's consent or court authority; Art. 100(2) requires judicial authorization.",
+"a": "The sale is void.",
+"w": [
+"Registration in Danny's name does not make it exclusive.",
+"Correct: community property sold without consent or authority.",
+"The sale is void, not voidable.",
+"A good purpose does not cure lack of consent."
+]
+},
+"A-17": {
+"r": "FC Arts. 91 and 96: pre-marriage land becomes community; a sale without consent is void but is a continuing offer.",
+"a": "The sale is void.",
+"w": [
+"The sale is void, not voidable.",
+"Pre-marriage land is community under ACP.",
+"Abandonment does not dispense with consent.",
+"Correct: void for lack of consent."
+]
+},
+"A-18": {
+"r": "FC Arts. 93 and 96: lands acquired during the marriage are presumed community; an encumbrance without consent is void, and so is the foreclosure (PNB v. Reyes, Jr.).",
+"a": "The whole mortgage and sale are void.",
+"w": [
+"The whole mortgage is void, not half.",
+"Registration in A's name does not make it exclusive.",
+"Good faith does not cure a void mortgage.",
+"Correct: void without B's consent."
+]
+},
+"A-19": {
+"r": "FC Arts. 96 and 124: an encumbrance without consent or court authority is void but construed as a continuing offer.",
+"a": "The antichresis is a continuing offer.",
+"w": [
+"It may still be perfected.",
+"It may still be perfected by acceptance.",
+"It may be accepted or authorized.",
+"Correct: a continuing offer."
+]
+},
+"A-20": {
+"r": "FC Arts. 98 and 125: neither spouse may donate common property without consent, except moderate donations for charity or family rejoicing or distress.",
+"a": "Moderate donations for those purposes are allowed.",
+"w": [
+"Moderate donations are allowed.",
+"Value matters: the donation must be moderate.",
+"Correct: Arts. 98 and 125.",
+"A mortis causa donation is not the exception."
+]
+},
+"A-21": {
+"r": "FC Art. 94(7): the community answers for ante-nuptial debts that benefited the family; Art. 94(4): repairs on community property.",
+"a": "The community, not the individual alone, answers. False."
+},
+"A-22": {
+"r": "FC Art. 94(5): ACP bears preservation of separate property only if used by the family. Art. 121(5): CPG bears it regardless.",
+"a": "The answer depends on the regime and use.",
+"w": [
+"Correct: it depends on the regime and use.",
+"The regime may bear the expense.",
+"There is no income-proportion rule.",
+"Not always; it depends on the regime."
+]
+},
+"A-23": {
+"r": "FC Arts. 75 and 91: property owned at the wedding is community; Art. 92(3) needs legitimate descendants by a former marriage.",
+"a": "The land is community.",
+"w": [
+"Gratuitous title excludes only acquisitions during the marriage.",
+"An illegitimate child does not trigger Art. 92(3).",
+"Correct: community property.",
+"There is no co-ownership with the child."
+]
+},
+"A-24": {
+"r": "FC Arts. 88 and 107: the regime starts at the wedding, and any other start date is void. Art. 109(1): property brought into the marriage is exclusive.",
+"a": "A acquired the land before the 5 PM wedding, so it is his exclusive property.",
+"w": [
+"The commencement stipulation is void.",
+"The land passed to A at X's death.",
+"The land is exclusive, not conjugal.",
+"Correct: entirely exclusive."
+]
+},
+"A-25": {
+"r": "Best argument: the land is the client's own (bought with her exclusive funds, or held by X in trust). The Art. 93 presumption needs proof of acquisition during the marriage.",
+"a": "Claiming full ownership protects Y more than claiming half.",
+"w": [
+"Registration does not trigger the presumption.",
+"Correct: the strongest claim is ownership.",
+"A surviving spouse does not take everything.",
+"Equal partition gives up Y's claims."
+]
+},
+"A-26": {
+"r": "FC Art. 88: a stipulation for commencement at another time is void.",
+"a": "Void, not voidable. False."
+},
+"A-27": {
+"r": "FC Art. 89: no waiver during the marriage except in case of judicial separation of property.",
+"a": "The exception is judicial separation of property, not legal separation. False."
+},
+"A-28": {
+"r": "FC Art. 89: a waiver after judicial separation, dissolution or annulment must be in a public instrument and recorded; creditors may rescind it to the extent of their credits.",
+"s": [
+"True: Art. 89, second paragraph.",
+"False: rescission, and only to the extent of their credits."
+]
+},
+"A-29": {
+"r": "FC Art. 90: co-ownership rules supplement the ACP; partnership rules supplement the CPG (Art. 108).",
+"a": "Partnership is the wrong suppletory law. False."
+},
+"A-30": {
+"r": "FC Art. 92(2): personal-use property is excluded, but jewelry is community.",
+"a": "Jewelry is not excluded. False."
+},
+"A-31": {
+"r": "FC Art. 93: the presumption yields to proof that the property is excluded.",
+"a": "It is disputable, not conclusive. False."
+},
+"A-32": {
+"r": "FC Art. 95: gambling losses are borne by the loser; winnings are community.",
+"a": "Verbatim. True."
+},
+"A-33": {
+"r": "FC Art. 95: losses in gambling, whether permitted or prohibited, are borne by the loser.",
+"a": "Art. 95 makes no distinction. False."
+},
+"A-34": {
+"r": "FC Art. 94(5): the ACP bears preservation of separate property only if used by the family.",
+"a": "Choice C lacks family use.",
+"w": [
+"Chargeable under Art. 94(6).",
+"Chargeable under Art. 94(7).",
+"Correct: not used by the family.",
+"Chargeable under Art. 94(10) unless groundless."
+]
+},
+"A-35": {
+"r": "FC Art. 94(7) covers beneficial ante-nuptial debts. The solidary liability in Art. 94's last paragraph excludes par. (9) items, such as support of illegitimate children.",
+"s": [
+"True: Art. 94(7).",
+"False: par. (9) items are excepted."
+]
+},
+"A-36": {
+"r": "FC Art. 94(9): absent exclusive property, the community pays quasi-delict liabilities as advances deducted from the debtor-spouse's share.",
+"a": "The community pays, but charges it to H's share.",
+"w": [
+"The payment is an advance, reimbursed at liquidation.",
+"The community pays when H has no exclusive property.",
+"Correct: advance charged to H's share.",
+"Solidary liability does not extend to par. (9) items."
+]
+},
+"A-37": {
+"r": "FC Art. 96, first paragraph (same as Art. 124).",
+"a": "Verbatim. True."
+},
+"A-38": {
+"r": "FC Art. 96: the wife's recourse must be within five years from the date of the contract implementing the decision.",
+"a": "Wrong period and starting point. False."
+},
+"A-39": {
+"r": "FC Art. 96: without authority or consent, the disposition is void, though construed as a continuing offer.",
+"a": "Void, not voidable. False."
+},
+"A-40": {
+"r": "FC Art. 97: either spouse may dispose by will of their interest in the community property.",
+"a": "Verbatim. True."
+},
+"A-41": {
+"r": "FC Art. 98: moderate donations for charity or family rejoicing or distress need no consent.",
+"a": "Verbatim. True."
+},
+"A-42": {
+"r": "FC Art. 99: death, legal separation, annulment or nullity, and judicial separation of property terminate the ACP; separation in fact does not (Art. 100).",
+"a": "Separation in fact does not terminate the community.",
+"w": [
+"Terminates under Art. 99(2).",
+"Correct: separation in fact does not terminate it.",
+"Terminates under Art. 99(1).",
+"Terminates under Art. 99(4)."
+]
+},
+"A-43": {
+"r": "FC Art. 101: a spouse absent for three months is prima facie presumed to have no intention of returning.",
+"a": "The presumption is disputable, not conclusive. False."
+},
+"A-44": {
+"r": "FC Art. 101: receivership, judicial separation of property, or sole administration.",
+"a": "Abandonment never dissolves the marriage.",
+"w": [
+"Correct: not an Art. 101 remedy.",
+"Available under Art. 101.",
+"Available under Art. 101.",
+"Available under Art. 101."
+]
+},
+"A-45": {
+"r": "FC Art. 102(4), last sentence: net profits are the increase in market value from celebration to dissolution.",
+"a": "Verbatim. True."
+},
+"A-46": {
+"r": "FC Art. 102(6): unless agreed otherwise, the dwelling goes to the spouse with whom most of the common children choose to remain.",
+"a": "The children's choice decides.",
+"w": [
+"Correct: Art. 102(6).",
+"Innocence is not the test.",
+"Children under seven are deemed to choose the mother, but not \"in all cases.\"",
+"Contribution is not the test."
+]
+},
+"A-47": {
+"r": "FC Art. 103: the surviving spouse liquidates within one year from death; six months is the CPG rule (Art. 130).",
+"a": "Wrong period. False."
+},
+"A-48": {
+"r": "FC Art. 103, last paragraph: remarriage without liquidation imposes complete separation of property.",
+"a": "Correct. True."
+},
+"A-49": {
+"r": "FC Art. 103: without liquidation within one year from death, any disposition of community property is void.",
+"a": "The 2022 sale is void.",
+"w": [
+"It is void, not voidable.",
+"It is void entirely.",
+"Correct: Art. 103.",
+"Being the surviving spouse does not cure it."
+]
+},
+"A-50": {
+"r": "FC Art. 104: in case of doubt, divide in proportion to the capital and duration of each community (Delizo v. Delizo).",
+"a": "Divide by capital and duration.",
+"w": [
+"Equal division is not the rule.",
+"The later community has no priority.",
+"Correct: Art. 104.",
+"The property belongs to the communities."
+]
+},
+"A-51": {
+"r": "FC Art. 92(3) excludes property acquired before the marriage by a spouse with legitimate descendants by a former marriage (Abrenica).",
+"a": "A's properties are excluded from his second marriage's community.",
+"w": [
+"Registration is not the reason.",
+"Art. 92(3) is an exception to Art. 91.",
+"The presumption is for property acquired during the marriage.",
+"Correct: Art. 92(3)."
+]
+},
+"A-52": {
+"r": "FC Art. 92(1): gratuitous acquisitions during the marriage, with their fruits and income, are excluded unless the testator provides otherwise.",
+"a": "Both the farm and the rentals are H's.",
+"w": [
+"Under ACP the fruits follow the farm.",
+"Correct: both are separate property.",
+"The will made no provision for the community.",
+"The farm passed to H alone."
+]
+},
+"A-53": {
+"r": "A void marriage never had an ACP or CPG; Art. 147 or 148 governs (Art. 50 aside).",
+"a": "There is nothing to dissolve. False."
+}
+}
