@@ -95,3 +95,37 @@
 .rv details.try>summary .tprev{font-weight:400;color:var(--muted)}
 .rv details.try[open]>summary .tprev{display:none}
 .rv details.try>summary .tprev,.rv details.try>summary .tprev *{pointer-events:none}
+/* Quiz traps: statement, verdict and one-line reason, one item at a time */
+.rv .note.trap.qt{padding:10px 14px 11px}
+.rv .qt-h{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:7px;min-height:28px}
+.rv .qt-l{font:600 .72rem var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--warn)}
+.rv .qt-s{font-size:.75rem;color:var(--muted)}
+.rv .qt-nav{margin-left:auto;display:inline-flex;align-items:center;gap:5px}
+.rv .qt-n{font:500 .74rem var(--mono);color:var(--muted);margin-right:3px;white-space:nowrap}
+.rv .qt-b{width:30px;height:30px;border-radius:50%;border:1px solid color-mix(in srgb,var(--warn) 40%,transparent);background:var(--surface);color:var(--warn);font:600 1.05rem/1 var(--body);cursor:pointer;padding:0}
+.rv .qt-b:hover{background:var(--warn-soft)}
+.rv .qt-all{border:0;background:none;color:var(--warn);font:500 .75rem var(--body);text-decoration:underline;text-underline-offset:2px;cursor:pointer;padding:4px 2px;white-space:nowrap}
+.rv .qt-list{list-style:none;margin:0;padding:0;display:grid}
+.rv .qt.multi:not(.all) .qt-i{grid-area:1/1;visibility:hidden}
+.rv .qt.multi:not(.all) .qt-i.on{visibility:visible}
+.rv .qt.multi:not(.all) .qt-list{cursor:pointer;touch-action:pan-y}
+.rv .qt.all .qt-i+.qt-i{border-top:1px dashed color-mix(in srgb,var(--warn) 35%,transparent);margin-top:9px;padding-top:9px}
+.rv .qt-i{line-height:1.55}
+.rv .qv{display:inline-block;font:600 .64rem/1 var(--mono);letter-spacing:.05em;text-transform:uppercase;padding:3px 6px;border-radius:4px;margin-right:7px;vertical-align:2px;border:1px solid transparent}
+.rv .qt-i[data-v=F] .qv{background:var(--bad-soft);color:var(--bad);border-color:color-mix(in srgb,var(--bad) 30%,transparent)}
+.rv .qt-i[data-v=T] .qv{background:var(--good-soft);color:var(--good);border-color:color-mix(in srgb,var(--good) 30%,transparent)}
+.rv .qt-i[data-v=D] .qv{background:var(--surface);color:var(--warn);border-color:color-mix(in srgb,var(--warn) 45%,transparent)}
+.rv .qt-i[data-v=A] .qv{background:var(--accent-soft);color:var(--accent);border-color:color-mix(in srgb,var(--accent) 30%,transparent)}
+.rv .qt-i[data-v=N] .qv{background:var(--surface);color:var(--muted);border-color:var(--line)}
+.rv .qt-i:is([data-v=F],[data-v=T],[data-v=D]) .qs::before{content:"\201C"}
+.rv .qt-i:is([data-v=F],[data-v=T],[data-v=D]) .qs::after{content:"\201D"}
+.rv .qs{font-weight:500;color:var(--ink)}
+.rv .qw{display:block;color:color-mix(in srgb,var(--ink) 74%,var(--muted));font-size:.93em;margin-top:4px}
+.rv .qt-dots{display:flex;gap:6px;justify-content:center;margin-top:9px}
+.rv .qt-dots i{width:7px;height:7px;border-radius:50%;background:color-mix(in srgb,var(--warn) 28%,transparent);cursor:pointer}
+.rv .qt-dots i.on{background:var(--warn)}
+.rv .qt.all .qt-dots{display:none}
+.rv .qt:focus-visible{outline:2px solid var(--warn);outline-offset:2px}
+@media (max-width:480px){.rv .qt-all{flex-basis:100%;text-align:right;order:5}}
+@media print{.qt .qt-i{visibility:visible!important;grid-area:auto!important}.qt-nav,.qt-dots{display:none!important}}
+.rv .qt.all .qt-n,.rv .qt.all .qt-b{display:none}

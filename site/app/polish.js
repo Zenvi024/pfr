@@ -86,3 +86,47 @@ document.addEventListener("keydown", e => { const r = e.target.closest && e.targ
     b.onclick = () => set(lg.hidden); row.append(b); set(store.get("pfr_legend", false));
   }
 }
+
+/* Quiz traps: one item at a time. Tap the item or ›, swipe, or use ← → when the box has focus; "Show all" lists them. */
+(function(){
+  const cur = a => +(a.dataset.i || 0);
+  function show(a, j){
+    const it = a.querySelectorAll(".qt-i"), k = it.length; j = ((j % k) + k) % k;
+    it.forEach((x, i) => x.classList.toggle("on", i === j));
+    a.querySelectorAll(".qt-dots i").forEach((x, i) => x.classList.toggle("on", i === j));
+    const n = a.querySelector(".qt-n"); if (n) n.textContent = (j + 1) + " / " + k;
+    a.dataset.i = j;
+  }
+  window.qtShow = show;
+  document.addEventListener("click", e => {
+    const a = e.target.closest && e.target.closest(".qt.multi"); if (!a) return;
+    if (e.target.closest(".qt-p")) return show(a, cur(a) - 1);
+    if (e.target.closest(".qt-x")) return show(a, cur(a) + 1);
+    const all = e.target.closest(".qt-all");
+    if (all) { const on = a.classList.toggle("all"); all.textContent = on ? "One at a time" : "Show all"; return; }
+    if (a.classList.contains("all") || Date.now() - (a._sw || 0) < 400) return;
+    if (e.target.closest("a,button,.cref,.caseref,.xref,mark")) return;
+    const sel = getSelection(); if (sel && String(sel).trim()) return;
+    const d = e.target.closest(".qt-dots i");
+    if (d) return show(a, [...d.parentNode.children].indexOf(d));
+    if (e.target.closest(".qt-list")) show(a, cur(a) + 1);
+  });
+  document.addEventListener("keydown", e => {
+    const a = document.activeElement;
+    if (!a || !a.classList || !a.classList.contains("qt") || a.classList.contains("all")) return;
+    if (e.key === "ArrowRight" || e.key === "ArrowLeft") { show(a, cur(a) + (e.key === "ArrowRight" ? 1 : -1)); e.preventDefault(); e.stopPropagation(); }
+  }, true);
+  let sx = 0, sy = 0, box = null;
+  document.addEventListener("pointerdown", e => { box = e.target.closest && e.target.closest(".qt.multi:not(.all) .qt-list") ? e.target.closest(".qt") : null; sx = e.clientX; sy = e.clientY; });
+  document.addEventListener("pointerup", e => {
+    if (!box) return; const dx = e.clientX - sx, dy = e.clientY - sy;
+    if (Math.abs(dx) > 40 && Math.abs(dx) > 1.5 * Math.abs(dy)) { show(box, cur(box) + (dx < 0 ? 1 : -1)); box._sw = Date.now(); }
+    box = null;
+  });
+  // search results and links that land on a hidden item bring it to the front
+  const g = goTo; goTo = function(el){
+    const li = el && el.closest && el.closest(".qt-i"), a = li && li.closest(".qt.multi");
+    if (a && !a.classList.contains("all")) show(a, [...li.parentNode.children].indexOf(li));
+    return g(el);
+  };
+})();

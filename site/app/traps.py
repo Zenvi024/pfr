@@ -175,4 +175,22 @@ def structure_traps(html):
     def sub(m):
         out = structure(m.group(1))
         return f'<aside class="note trap tp">{out}</aside>' if out else m.group(0)
-    return re.sub(r'<aside class="note trap">(.*?)</aside>', sub, html, flags=re.S)
+    html = re.sub(r'<aside class="note trap">(.*?)</aside>', sub, html, flags=re.S)
+    return re.sub(r'<aside class="note trap qt" data-src="([^"]*)"><ol>(.*?)</ol></aside>', qt_to_tp, html, flags=re.S)
+
+
+VERD = {'F': 'False.', 'T': 'True.', 'D': 'Careful.', 'A': '', 'N': ''}
+
+
+def qt_to_tp(m):
+    """Rewritten traps (statement / verdict / reason items) in the bullet layout the summary sheets use."""
+    lis = []
+    for v, body in re.findall(r'<li data-v="(\w)">(.*?)</li>', m.group(2), re.S):
+        st = re.search(r'<span class="qs">(.*?)</span>(?=\s*(?:<span class="qw">|$))', body, re.S)
+        w = re.search(r'<span class="qw">(.*)</span>\s*$', body, re.S)
+        st = st.group(1) if st else body
+        c = (f'"{st}" <strong>{VERD[v]}</strong>' if v in 'FTD' else st)
+        why = f'<ul class="tp-why"><li>{w.group(1)}</li></ul>' if w else ''
+        lis.append(f'<li><div class="tp-c">{c}</div>{why}</li>')
+    return (f'<aside class="note trap tp"><div class="tp-h"><span class="tp-l">Quiz trap:</span><span class="tp-s">{m.group(1)}</span></div>'
+            f'<ul class="tp-list">{"".join(lis)}</ul></aside>')

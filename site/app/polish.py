@@ -173,6 +173,24 @@ def polish(src, chapter):
         return f'<details class="comm tolc"><summary>{H.escape(summ)}</summary><div class="commb">{inner}</div></details>'
     src = re.sub(r'<aside class="note tol( tn)?">(.*?)</aside>', tol, src, flags=re.S)
 
+    # rewritten quiz traps: one item at a time (tap, swipe or arrows), or all of them
+    LAB = {'F': 'False', 'T': 'True', 'D': 'Careful', 'A': 'Answer', 'N': 'Remember'}
+    def qt(m):
+        srcl, body = m.group(1), m.group(2)
+        items = re.findall(r'<li data-v="(\w)">(.*?)</li>', body, re.S)
+        k = len(items)
+        lis = ''.join(f'<li class="qt-i{" on" if j == 0 else ""}" data-v="{v}"><span class="qv uichrome">{LAB[v]}</span>{b}</li>' for j, (v, b) in enumerate(items))
+        nav = ('' if k < 2 else
+               f'<span class="qt-nav uichrome"><span class="qt-n">1 / {k}</span>'
+               '<button type="button" class="qt-b qt-p" aria-label="Previous trap">‹</button>'
+               '<button type="button" class="qt-b qt-x" aria-label="Next trap">›</button>'
+               '<button type="button" class="qt-all">Show all</button></span>')
+        dots = '' if k < 2 else '<span class="qt-dots uichrome">' + ''.join(f'<i{" class=on" if j == 0 else ""}></i>' for j in range(k)) + '</span>'
+        return (f'<aside class="note trap qt{" multi" if k > 1 else ""}" data-n="{k}"{" tabindex=0" if k > 1 else ""}>'
+                f'<div class="qt-h"><span class="qt-l">Quiz trap{"s" if k > 1 else ""}</span><span class="qt-s">{srcl}</span>{nav}</div>'
+                f'<ol class="qt-list">{lis}</ol>{dots}</aside>')
+    src = re.sub(r'<aside class="note trap qt" data-src="([^"]*)"><ol>(.*?)</ol></aside>', qt, src, flags=re.S)
+
     # single Q&A boxes: folded "Try it" panels, answer hidden until asked
     def tryit(m):
         b = m.group(1)

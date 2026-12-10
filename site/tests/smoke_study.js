@@ -1,4 +1,4 @@
-// Study tools: quiz traps (prose), reading settings, highlighter + notes, NCC vs FC comparison, summary sheets.
+// Study tools: quiz trap cards, reading settings, highlighter + notes, NCC vs FC comparison, summary sheets.
 // NODE_PATH=$(npm root -g) CHROMIUM=/opt/pw-browsers/chromium node tests/smoke_study.js
 const {chromium}=require('playwright');const path=require('path');
 const URL='file://'+path.resolve(__dirname,'../build/site.html');
@@ -8,9 +8,19 @@ for(const [w,scheme] of [[400,'light'],[1280,'dark']]){
   const ctx=await b.newContext({viewport:{width:w,height:860},colorScheme:scheme});const p=await ctx.newPage();
   const errs=[];p.on('pageerror',e=>errs.push(e.message));
   await p.goto(URL);await p.click('#tabRev');
-  // quiz traps
-  const tr=await p.evaluate(()=>({n:document.querySelectorAll('#rcontent .note.trap.tp').length,all:document.querySelectorAll('#rcontent .note.trap').length,vd:document.querySelectorAll('#rcontent .tp .vd.no').length,li:document.querySelectorAll('#rcontent .tp-list>li').length}));
-  ok(tr.n===0&&tr.all>=150,`${w}: quiz traps shown as written prose (${tr.all} boxes, ${tr.n} restructured)`);
+  // quiz traps: short tap-through cards (statement + verdict + one-line reason)
+  const tr=await p.evaluate(()=>({tp:document.querySelectorAll('#rcontent .note.trap.tp').length,all:document.querySelectorAll('#rcontent .note.trap').length,qt:document.querySelectorAll('#rcontent .note.trap.qt').length,
+    items:document.querySelectorAll('#rcontent .qt-i').length,noV:[...document.querySelectorAll('#rcontent .qt-i')].filter(li=>!li.querySelector('.qv')).length,
+    oneOn:[...document.querySelectorAll('#rcontent .qt.multi')].every(a=>a.querySelectorAll('.qt-i.on').length===1)}));
+  ok(tr.tp===0&&tr.qt===tr.all&&tr.qt>=150&&tr.items>=450&&tr.noV===0&&tr.oneOn,`${w}: quiz traps are cards ${JSON.stringify(tr)}`);
+  const qc=await p.evaluate(()=>{setTab('rev');const a=document.querySelector('#rcontent .qt.multi');a.id='QTT';goTo(a);a.scrollIntoView({block:'center'});return a.dataset.n});
+  await p.click('#QTT .qt-list');const q1=await p.textContent('#QTT .qt-n');
+  await p.click('#QTT .qt-p');const q2=await p.textContent('#QTT .qt-n');
+  await p.focus('#QTT');await p.keyboard.press('ArrowRight');await p.keyboard.press('ArrowRight');const q3=await p.textContent('#QTT .qt-n');
+  await p.click('#QTT .qt-all');const vis=await p.evaluate(()=>[...document.querySelectorAll('#QTT .qt-i')].filter(li=>getComputedStyle(li).visibility==='visible'&&li.offsetHeight>0).length);
+  await p.click('#QTT .qt-all');
+  const gt=await p.evaluate(()=>{const a=document.getElementById('QTT');const li=a.querySelectorAll('.qt-i')[1];goTo(li);return li.classList.contains('on')});
+  ok(q1===`2 / ${qc}`&&q2===`1 / ${qc}`&&q3===`3 / ${qc}`&&vis===+qc&&gt,`${w}: tap, arrows, keys, Show all and goTo move through traps (${q1}, ${q2}, ${q3}, all=${vis}/${qc}, goTo=${gt})`);
   // Tolentino notes: header, lead, numbered lists, his-view tags; text kept
   const tn=await p.evaluate(()=>{const C=[...document.querySelectorAll('#rcontent details.comm')].filter(d=>/^Commentary \(Tolentino\)/.test(d.querySelector('summary').textContent));return {n:C.length,closed:C.filter(d=>!d.open).length,left:document.querySelectorAll('#rcontent aside.note.tol').length,ol:document.querySelectorAll('#rcontent .commb ol.tl-enum').length,view:document.querySelectorAll('#rcontent .commb .tl-view').length,
     ex:(()=>{const el=C.find(n=>n.textContent.includes('valid where celebrated is valid everywhere'));return el&&el.querySelectorAll('ol.tl-enum>li').length})(),
