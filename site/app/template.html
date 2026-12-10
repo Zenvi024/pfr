@@ -891,7 +891,7 @@ function nestArt(r){
     const k=key.split("#")[0]; if(!CODAL[k])return;
     let el=CP.querySelector(`.cp-art[data-key="${CSS.escape(k)}"]`);
     if(!el){const w=document.createElement("div");w.innerHTML=artHTML(key);el=w.firstElementChild;el.classList.add("nested");
-      el.insertAdjacentHTML("afterbegin",`<div class="cp-from">Cited in ${esc0(CODAL[from]?CODAL[from].l:"the article above")} <button class="ghost cp-drop" aria-label="Remove this article">×</button></div>`);
+      el.insertAdjacentHTML("afterbegin",`<div class="cp-from">Cited in ${esc0(CODAL[from]?CODAL[from].l:(host&&host.classList.contains("cp-case")?"this case":"the text above"))} <button class="ghost cp-drop" aria-label="Remove this article">×</button></div>`);
       last.after(el);last=el}
     first=first||el;
   });

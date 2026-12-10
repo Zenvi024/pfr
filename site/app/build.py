@@ -22,6 +22,7 @@ from traps import structure_traps
 from tol import structure_notes
 from onepager import sheet
 from probs import pull as pull_probs, template as probs_template
+from polish import polish
 import shutil
 ap = argparse.ArgumentParser(); ap.add_argument('--data', default='example_data'); ap.add_argument('--out', default='build/site.html')
 A = ap.parse_args()
@@ -88,7 +89,7 @@ for f in rev_files:
     src = rev_src[f]
     rev_src[f], probs[f] = pull_probs(src)
 probs_html = probs_template([(f, (rev_trp[f], probs[f])) for f in rev_files], lambda h, f: link_html(h, os.path.basename(f), codal))
-rev = '\n'.join(link_html(tag_codal_blocks(rev_src[f], os.path.basename(f)), os.path.basename(f), codal) for f in rev_files)
+rev = '\n'.join(link_html(polish(tag_codal_blocks(rev_src[f], os.path.basename(f)), n + 1), os.path.basename(f), codal) for n, f in enumerate(rev_files))
 # summary sheets: one compact page per section, built from the section's checklist, traps, cases (onepager.py)
 sheets = '\n'.join(link_html(sheet(rev_trp[f])[1], os.path.basename(f), codal) for f in rev_files)
 cl = [{k: x[k] for k in ('id', 'topic', 'art', 'text', 'accept', 'why') if k in x} for x in load(os.path.join(A.data, 'drill', 'cloze.json'), [])]
@@ -143,8 +144,8 @@ md = os.path.join(here, 'mock')
 t = t.replace('__MOCKCSS__', open(os.path.join(md, 'mock.css')).read()).replace('__MOCKHTML__', open(os.path.join(md, 'mock.html')).read())
 t = t.replace('__MOCKJS__', open(os.path.join(md, 'mock.js')).read().replace('__MOCK__', J(mock)))
 t = t.replace('__VIZCSS__', open(os.path.join(here, 'viz.css')).read()).replace('__VIZJS__', open(os.path.join(here, 'viz.js')).read())
-t = t.replace('__STUDYCSS__', open(os.path.join(here, 'study.css')).read()).replace('__STUDYHTML__', open(os.path.join(here, 'study.html')).read())
-t = t.replace('__STUDYJS__', open(os.path.join(here, 'study.js')).read()).replace('__SHEETS__', sheets).replace('__PROBS__', probs_html)
+t = t.replace('__STUDYCSS__', open(os.path.join(here, 'study.css')).read() + open(os.path.join(here, 'polish.css')).read()).replace('__STUDYHTML__', open(os.path.join(here, 'study.html')).read())
+t = t.replace('__STUDYJS__', open(os.path.join(here, 'study.js')).read() + '\n' + open(os.path.join(here, 'polish.js')).read()).replace('__SHEETS__', sheets).replace('__PROBS__', probs_html)
 # fonts the reading panel offers that Google Fonts lacks (OpenDyslexic, SIL OFL) ship next to the page
 fd = os.path.join(os.path.dirname(os.path.abspath(A.out)), 'fonts'); os.makedirs(fd, exist_ok=True)
 for f in glob.glob(os.path.join(here, 'fonts', '*')): shutil.copy(f, fd)
