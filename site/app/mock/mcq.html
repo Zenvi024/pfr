@@ -1,0 +1,69 @@
+  <!-- MODE: essay problems or the multiple-choice exam (mcq.js) -->
+  <div class="mmode" role="group" aria-label="Kind of mock exam">
+    <button class="ghost" data-mode="mcq" aria-pressed="false"><b>Multiple choice</b><span>50 items · 1 hour</span></button>
+    <button class="ghost" data-mode="essay" aria-pressed="false"><b>Essay problems</b><span>one problem at a time</span></button>
+  </div>
+
+  <!-- MCQ SET-UP -->
+  <section id="xSetup" class="panel xpanel" aria-labelledby="xSetupH">
+    <div>
+      <h2 id="xSetupH">Multiple-choice mock exam</h2>
+      <p class="mlede">Fifty items from every topic, in proportion to the question bank, with one hour on the clock. Answer in any order, mark items to come back to, then submit. The results show your score, the topics and articles behind your misses, and every item with its explanation.</p>
+    </div>
+    <div class="xfacts">
+      <span><b>50</b>items</span><span><b>60</b>minutes</span><span><b id="xTopicCt">25</b>topics</span><span><b id="xBankCt">0</b>items in the bank</span>
+    </div>
+    <label class="chip" for="xFresh"><input type="checkbox" id="xFresh"><span>Prefer items I haven't seen in a mock exam <em id="xSeenCt"></em></span></label>
+    <div id="xPast"></div>
+    <div class="startbar">
+      <div class="count tiny">The clock keeps running while you look at other tabs. Pause stops it.</div>
+      <div class="row"><button class="ghost" id="xNew" hidden>Start a new exam</button><button class="primary" id="xStart">Start the exam</button></div>
+    </div>
+  </section>
+
+  <!-- MCQ RUN -->
+  <section id="xRun" class="panel xpanel" hidden aria-labelledby="xQno">
+    <div class="mhead">
+      <span class="qnum" id="xQno"></span>
+      <div class="mclock" id="xClock" role="timer" aria-live="off">
+        <svg viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="15.5" class="mtrack"/><circle cx="18" cy="18" r="15.5" class="mring" id="xRing"/></svg>
+        <span id="xTime">60:00</span>
+      </div>
+      <span class="tiny" id="xAnsCt"></span>
+      <span class="mbtns">
+        <button class="ghost" id="xPause" aria-pressed="false">Pause</button>
+        <button class="primary" id="xSubmit">Submit</button>
+      </span>
+    </div>
+    <div class="prog"><i id="xProg" style="width:0"></i></div>
+    <div class="xbody" id="xBody">
+      <div class="tags" id="xTags"></div>
+      <div class="xstem" id="xStem"></div>
+      <div class="choices" id="xChoices"></div>
+    </div>
+    <div class="mpaused xpaused" id="xPausedMsg" hidden>Paused. The items are hidden until you resume.</div>
+    <div class="mbar">
+      <button class="ghost" id="xPrev">← Back</button>
+      <button class="ghost" id="xFlag" aria-pressed="false" title="Mark this item to come back to it (M)">Mark for review</button>
+      <button class="primary" id="xNext">Next →</button>
+    </div>
+    <div class="xconfirm" id="xConfirm" hidden></div>
+    <details class="xnavwrap" open>
+      <summary><span>All items</span><span class="tiny xlegend"><i class="xl a"></i>answered <i class="xl f"></i>marked <i class="xl c"></i>current</span></summary>
+      <div class="xnav" id="xNav"></div>
+    </details>
+    <p class="tiny xkeys"><kbd>1</kbd>–<kbd>6</kbd> or <kbd>A</kbd>–<kbd>F</kbd> answer · <kbd>←</kbd> <kbd>→</kbd> move · <kbd>M</kbd> mark</p>
+  </section>
+
+  <!-- MCQ RESULTS -->
+  <section id="xDone" class="panel xpanel" hidden aria-labelledby="xDoneH">
+    <div class="xscore" id="xScore"></div>
+    <div class="xcols">
+      <div><h3 class="xh">By topic <span class="tiny">weakest first</span></h3><div id="xByTopic"></div></div>
+      <div><h3 class="xh">Articles behind your misses</h3><div id="xByArt"></div></div>
+    </div>
+    <h3 class="xh">Every item</h3>
+    <div class="row xfilter" id="xFilter"></div>
+    <div class="xrev" id="xRev"></div>
+    <div class="startbar"><span></span><div class="row"><button class="ghost" id="xRetry">Retake the items I missed</button><button class="primary" id="xAgain">New 50-item exam</button></div></div>
+  </section>

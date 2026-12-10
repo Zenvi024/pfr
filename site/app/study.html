@@ -40,6 +40,20 @@
   <div class="sv-fit tiny" id="svFit"></div>
   <div class="sv-body" id="svBody"></div>
 </div>
+<div id="provView" hidden role="dialog" aria-modal="true" aria-labelledby="pvT">
+  <div class="sv-bar">
+    <b id="pvT">Finals codal sheet</b>
+    <select id="pvJump" aria-label="Jump to topic"></select>
+    <label class="tiny" for="pvPaper">Paper</label>
+    <select id="pvPaper"><option value="8.5in 13in">Long bond 8.5 × 13 in</option><option value="210mm 297mm">A4</option><option value="8.5in 11in">Letter</option></select>
+    <button class="primary" id="pvPrint">Print</button>
+    <button class="ghost" id="pvPdf" title="Save the codal sheet as a PDF (long bond)">Save PDF</button>
+    <button class="ghost" id="pvX">Close <kbd>Esc</kbd></button>
+  </div>
+  <div class="sv-fit tiny" id="pvFit"></div>
+  <div class="sv-body" id="pvBody"></div>
+</div>
 <div id="printRoot" aria-hidden="true"></div>
+<template id="provsheet">__PROVSHEET__</template>
 <template id="sheets">__SHEETS__</template>
 <template id="probs">__PROBS__</template>

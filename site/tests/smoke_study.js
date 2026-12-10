@@ -1,8 +1,8 @@
-// Study tools: quiz trap cards, reading settings, highlighter + notes, NCC vs FC comparison, summary sheets.
+// Study tools: quiz trap cards, summary tables, the finals codal sheet, reading settings, highlighter + notes, NCC vs FC comparison, summary sheets.
 // NODE_PATH=$(npm root -g) CHROMIUM=/opt/pw-browsers/chromium node tests/smoke_study.js
 const {chromium}=require('playwright');const path=require('path');
 const URL='file://'+path.resolve(__dirname,'../build/site.html');
-let bad=0;const ok=(c,m)=>{console.log((c?'ok':'FAIL')+' - '+m);if(!c)bad++};
+const TOPN=25;let bad=0;const ok=(c,m)=>{console.log((c?'ok':'FAIL')+' - '+m);if(!c)bad++};
 (async()=>{const b=await chromium.launch(process.env.CHROMIUM?{executablePath:process.env.CHROMIUM}:{});
 for(const [w,scheme] of [[400,'light'],[1280,'dark']]){
   const ctx=await b.newContext({viewport:{width:w,height:860},colorScheme:scheme});const p=await ctx.newPage();
@@ -118,6 +118,19 @@ for(const [w,scheme] of [[400,'light'],[1280,'dark']]){
   await p.click('#nextBtn');ok(await p.evaluate(()=>!document.querySelector('#qchoices .struck')),`${w}: strikes are per item`);
   await p.click('#prevBtn');ok(await p.evaluate(()=>document.querySelector('#qchoices [data-i="0"]').classList.contains('struck')),`${w}: and come back with it`);
   await p.click('#nextBtn');await p.click('#nextBtn');ok(await p.evaluate(()=>$("qcall").hidden),`${w}: no pulled-out question on a true-or-false item`);
+  // summary tables (adapted from Rj's reviewer) after the topics they sum up
+  const st=await p.evaluate(()=>{const f=[...document.querySelectorAll('#rcontent figure.sumtab')];return {n:f.length,cap:f.every(x=>x.querySelector('figcaption .sumtab-k')&&x.querySelector('tbody tr')),
+    head:f.every(x=>x.querySelector('thead th')),src:f.every(x=>/Rj/.test(x.querySelector('.sumtab-src').textContent))}});
+  ok(st.n>=14&&st.cap&&st.head&&st.src,`${w}: summary tables ${JSON.stringify(st)}`);
+  // finals codal sheet: every topic, verbatim provisions, fits five long-bond pages at 7 pt or more
+  await p.evaluate(()=>{setTab('rev')});await p.click('#provBtn');await p.waitForTimeout(200);
+  const ps=await p.evaluate(()=>{const b=$("pvBody");const f=prepProv('8.5in 13in',true);return {open:!$("provView").hidden,t:b.querySelectorAll('.ps-t').length,a:b.querySelectorAll('.ps-a').length,
+    marks:/\(\d+a\)|\(n\)\s*$/m.test(b.textContent),k:b.querySelectorAll('.ps-k.cref').length,f,fit:$("pvFit").textContent}});
+  ok(ps.open&&ps.t===TOPN&&ps.a>=150&&ps.k===ps.a&&!ps.marks,`${w}: codal sheet covers every topic ${JSON.stringify(ps)}`);
+  ok(ps.f.pages<=5&&ps.f.pt>=7,`${w}: codal sheet prints on at most 5 pages at 7 pt or more ${JSON.stringify(ps.f)}`);
+  await p.click('#pvBody .ps-k');ok(!(await p.isHidden('#cpop')),`${w}: an article tag opens the full text`);await p.keyboard.press('Escape');
+  await p.selectOption('#pvJump','adopt');ok(await p.evaluate(()=>{const r=$("pvBody").querySelector('.ps-t[data-t="adopt"]').getBoundingClientRect(),q=$("pvBody").getBoundingClientRect();return Math.abs(r.top-q.top)<40}),`${w}: jump to a topic`);
+  await p.keyboard.press('Escape');ok(await p.isHidden('#provView'),`${w}: Esc closes the codal sheet`);
   const sw=await p.evaluate(()=>document.documentElement.scrollWidth);ok(sw<=w,`${w}: no horizontal scroll (${sw})`);
   ok(!errs.length,`${w}: no page errors ${errs.join('; ')}`);
   await ctx.close();

@@ -189,7 +189,7 @@ $("mBack").onclick = () => show("setup");
 /* ---- tab wiring ---- */
 document.addEventListener("pfr:tab", e => {
   document.body.classList.toggle("mock", e.detail === "mock");
-  if (e.detail === "mock") { if ($("mRun").hidden && $("mDone").hidden) show("setup"); else if (!$("mRun").hidden && run && !run.revealed && !$("mRun").classList.contains("paused")) startClock(); }
+  if (e.detail === "mock") { if ($("mockTab").classList.contains("mode-mcq")) return; if ($("mRun").hidden && $("mDone").hidden) show("setup"); else if (!$("mRun").hidden && run && !run.revealed && !$("mRun").classList.contains("paused")) startClock(); }
   else if (tick) { stopClock(); persist(); if (run) { $("mRun").classList.add("paused"); $("mClock").classList.add("paused"); $("mPausedMsg").hidden = false; $("mText").style.visibility = "hidden"; $("mPause").setAttribute("aria-pressed", "true"); $("mPause").textContent = "Resume"; } }
 });
 document.addEventListener("visibilitychange", () => { if (document.hidden && tick) { $("mPause").click(); } });

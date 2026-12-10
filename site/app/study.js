@@ -98,7 +98,7 @@ document.addEventListener("keydown",e=>{
   if(e.ctrlKey||e.metaKey||e.altKey)return;
   const t=e.target,tag=t.tagName;
   if(tag==="INPUT"||tag==="TEXTAREA"||tag==="SELECT"||t.isContentEditable)return;
-  if(tabNow()!=="rev"||!$("ovl").hidden||!$("sheetView").hidden)return;
+  if(tabNow()!=="rev"||!$("ovl").hidden||!$("sheetView").hidden||!$("provView").hidden)return;
   const k=e.key.toLowerCase(),c=HLKEY[e.key];
   // highlighter: 1-4 colour the selected text, N highlights it and opens a note; with a highlight open, 1-4 recolour it and Delete removes it
   if(!e.repeat&&(c||k==="n"||e.key==="Delete"||e.key==="Backspace")){
@@ -382,9 +382,9 @@ function openSheet(id){
   $("svX").focus();
 }
 function closeSheet(){$("sheetView").hidden=true;document.body.style.overflow="";$("printRoot").innerHTML=""}
-function paperPx(paper){
-  const [w,h]=paper.split(" ").map(v=>parseFloat(v)*(v.endsWith("mm")?96/25.4:96));
-  const mg=0.4*96;return {W:w-2*mg,H:h-2*mg,css:`@page{size:${paper};margin:0.4in}`};
+function paperPx(paper,m){
+  m=m||0.4;const [w,h]=paper.split(" ").map(v=>parseFloat(v)*(v.endsWith("mm")?96/25.4:96));
+  const mg=m*96;return {W:w-2*mg,H:h-2*mg,css:`@page{size:${paper};margin:${m}in}`};
 }
 /* Fill #printRoot with the sheets. "one": shrink the type, then leave out the least essential parts (trap
    explanations, then cases or professor notes, then traps) until each sheet fits one page; "full": 8 pt, all parts. */
@@ -434,6 +434,53 @@ $("svX").onclick=closeSheet;
 $("svPdf").onclick=()=>savePdf(svSec,$("svPdf"));$("svPdfAll").onclick=()=>savePdf("all",$("svPdfAll"));
 window.prepSheets=prepSheets;
 
+/* ---------- 4b. finals codal sheet: key provisions and enumerations of every topic (app/provsheet.py) ---------- */
+const PSHEET=$("provsheet").content.querySelector(".psheet"),PS_MAXP=5;
+/* Fit the sheet to at most five pages: the largest type size from 8.5 pt down to 6.5 pt that fits. */
+function prepProv(paper,measureOnly){
+  const P=paperPx(paper,0.3),root=$("printRoot");root.innerHTML="";root.className="measure";
+  let ps=document.getElementById("pageStyle");if(!ps){ps=document.createElement("style");ps.id="pageStyle";document.head.appendChild(ps)}ps.textContent=P.css;
+  const sh=PSHEET.cloneNode(true);sh.style.width=P.W+"px";root.appendChild(sh);
+  // lay the two-column body out as one page-high strip: the columns it overflows into = columns printed
+  const bd=sh.querySelector(".ps-b"),hd=sh.querySelector(".ps-h");
+  // (the page-one header becomes a spacer at the top of the first column, twice its height: it spans both)
+  const pages=pt=>{sh.style.fontSize=pt+"pt";const sp=document.createElement("div");sp.style.height=2*hd.offsetHeight+"px";bd.prepend(sp);
+    bd.style.height=P.H+"px";bd.style.columnFill="auto";
+    const gap=parseFloat(getComputedStyle(bd).columnGap)||0,cols=Math.round((bd.scrollWidth+gap)/((bd.clientWidth+gap)/2));
+    bd.style.height="";bd.style.columnFill="";sp.remove();return Math.max(1,Math.ceil(cols/2))};
+  let pt=8.5;while(pt>6.75&&pages(pt)>PS_MAXP)pt-=0.25;
+  const n=pages(pt);sh.style.fontSize=pt+"pt";root.className="";if(measureOnly)root.innerHTML="";
+  return {pt:Math.round(pt*100)/100,pages:n};
+}
+function openProv(t){
+  $("pvPaper").value=store.get("pfr_paper","8.5in 13in");
+  if(!$("pvBody").firstChild){
+    $("pvBody").appendChild(PSHEET.cloneNode(true));
+    $("pvJump").innerHTML='<option value="">Jump to a topic…</option>'+[...$("pvBody").querySelectorAll(".ps-t")].map(s=>`<option value="${s.dataset.t}">${esc0(s.querySelector("h3").textContent.replace(/^\d+/,m=>m+". "))}</option>`).join("");
+  }
+  $("provView").hidden=false;document.body.style.overflow="hidden";
+  const f=prepProv($("pvPaper").value,true);
+  $("pvFit").textContent=`${$("pvBody").querySelectorAll(".ps-a").length} provisions across ${$("pvBody").querySelectorAll(".ps-t").length} topics. Prints on ${f.pages} page${f.pages>1?"s":""} at ${f.pt} pt, two columns.`;
+  if(t){const s=$("pvBody").querySelector(`.ps-t[data-t="${t}"]`);if(s)s.scrollIntoView({block:"start"})}else $("pvBody").scrollTop=0;
+  $("pvX").focus();
+}
+function closeProv(){$("provView").hidden=true;document.body.style.overflow="";$("printRoot").innerHTML=""}
+function printProv(){
+  const paper=$("pvPaper").value;store.set("pfr_paper",paper);
+  prepProv(paper,false);document.body.classList.add("printing");
+  const done=()=>{document.body.classList.remove("printing");$("printRoot").innerHTML="";removeEventListener("afterprint",done)};
+  addEventListener("afterprint",done);
+  try{window.print()}catch(e){done();$("pvFit").textContent="Printing is blocked here. Use Save PDF instead, then print the PDF."}
+  setTimeout(()=>{if(document.body.classList.contains("printing")&&!matchMedia("print").matches)done()},4000);
+}
+$("pvJump").onchange=()=>{const v=$("pvJump").value;if(v){$("pvBody").querySelector(`.ps-t[data-t="${v}"]`).scrollIntoView({block:"start"})}$("pvJump").value=""};
+$("pvPaper").onchange=()=>{store.set("pfr_paper",$("pvPaper").value);const f=prepProv($("pvPaper").value,true);$("pvFit").textContent=$("pvFit").textContent.replace(/Prints on .*$/,`Prints on ${f.pages} page${f.pages>1?"s":""} at ${f.pt} pt, two columns.`)};
+$("pvPrint").onclick=printProv;$("pvX").onclick=closeProv;
+$("pvPdf").dataset.lab=$("pvPdf").textContent;
+$("pvPdf").onclick=()=>{const b=$("pvPdf");b.textContent="Preparing…";
+  fetch("sheets/codal.pdf").then(r=>{if(!r.ok)throw 0;return r.blob()}).then(x=>{b.textContent=b.dataset.lab;saveFile("Finals codal sheet - PFR.pdf",x,b)},()=>{b.textContent="PDF unavailable";setTimeout(()=>{b.textContent=b.dataset.lab},2600)})};
+window.openProv=openProv;window.prepProv=prepProv;
+
 /* ---------- 5. written problems: the reviewer's Q&A boxes and drills, moved to the Quiz tab (app/probs.py) ---------- */
 const PROBS=(()=>{const d=document.createElement("div");d.append($("probs").content.cloneNode(true));
   const m={};d.querySelectorAll(".pb-sec").forEach(x=>{m[x.dataset.sec]=x});return m})();
@@ -463,9 +510,9 @@ $("ovl").addEventListener("click",e=>{const bt=e.target.closest(".pb-show");if(!
 /* ---------- reviewer tools row, Esc, init ---------- */
 (function initTools(){
   const row=document.createElement("div");row.className="rtools uichrome";
-  row.innerHTML=`<button class="ghost" id="sheetBtn" title="A compact summary of this topic, ready to print">Summary sheet</button><button class="ghost" id="cmpBtn" title="Every Family Code article in this section beside the Civil Code text it replaced">NCC ↔ FC changes <em id="cmpCt"></em></button><button class="ghost" id="notesBtn" title="Your highlights and notes (select text in the reviewer to add one)">My notes <em id="notesCt"></em></button>`;
+  row.innerHTML=`<button class="ghost" id="sheetBtn" title="A compact summary of this topic, ready to print">Summary sheet</button><button class="ghost" id="cmpBtn" title="Every Family Code article in this section beside the Civil Code text it replaced">NCC ↔ FC changes <em id="cmpCt"></em></button><button class="ghost" id="provBtn" title="The key provisions and enumerations of every topic, about five printed pages">Codal sheet</button><button class="ghost" id="notesBtn" title="Your highlights and notes (select text in the reviewer to add one)">My notes <em id="notesCt"></em></button>`;
   document.querySelector("#rmain .legend").before(row);
-  $("sheetBtn").onclick=()=>openSheet();$("cmpBtn").onclick=openCmpAll;$("notesBtn").onclick=openNotes;
+  $("sheetBtn").onclick=()=>openSheet();$("provBtn").onclick=()=>openProv(SECS[curSec]&&SECS[curSec].id);$("cmpBtn").onclick=openCmpAll;$("notesBtn").onclick=openNotes;
 })();
 function updTools(){
   const n=secCmpKeys(SECS[curSec]).length;$("cmpBtn").hidden=!n;$("cmpCt").textContent=n;
@@ -474,7 +521,10 @@ function updTools(){
 const _openSec=openSec;openSec=function(i,s){_openSec(i,s);updTools();hideBar();closeEdit()};
 document.addEventListener("keydown",e=>{
   if(e.key!=="Escape")return;
+  // over a sheet, an article pop-up opened by a click closes first; one that only followed the mouse closes with the sheet
+  if((!$("sheetView").hidden||!$("provView").hidden)&&typeof CP!=="undefined"&&!CP.hidden){if(cpPinned)return;closePop()}
   if(!$("sheetView").hidden){e.preventDefault();e.stopImmediatePropagation();closeSheet();return}
+  if(!$("provView").hidden){e.preventDefault();e.stopImmediatePropagation();closeProv();return}
   if(!ED.hidden){e.preventDefault();e.stopImmediatePropagation();saveHL();closeEdit();return}
   if(!BAR.hidden){e.stopImmediatePropagation();hideBar();getSelection().removeAllRanges();return}
   if(!$("rdPanel").hidden){e.preventDefault();e.stopImmediatePropagation();toggleRD(false);$("rdBtn").focus();return}

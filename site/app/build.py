@@ -23,6 +23,7 @@ from tol import structure_notes
 from onepager import sheet
 from probs import pull as pull_probs, template as probs_template
 from polish import polish
+from provsheet import build as provsheet
 import shutil
 ap = argparse.ArgumentParser(); ap.add_argument('--data', default='example_data'); ap.add_argument('--out', default='build/site.html')
 A = ap.parse_args()
@@ -142,11 +143,13 @@ for o in data:
     src = re.sub(r'\s*\[[^\]]*\]', '', o['s'].split(';')[0]).strip().replace(' - ', ', ').replace(' – ', ', ')
     mock.append({'i': 'B' + o['i'], 't': o['t'], 'k': 'bar', 'src': src, 'q': o['q'], 'a': [ans.rstrip('.') + '.'] + [p for p in body if p.strip()]})
 md = os.path.join(here, 'mock')
-t = t.replace('__MOCKCSS__', open(os.path.join(md, 'mock.css')).read()).replace('__MOCKHTML__', open(os.path.join(md, 'mock.html')).read())
-t = t.replace('__MOCKJS__', open(os.path.join(md, 'mock.js')).read().replace('__MOCK__', J(mock)))
+# the mock tab: the 50-item multiple-choice exam (mcq.*) sits above the essay problems (mock.*)
+_mh = open(os.path.join(md, 'mock.html')).read().replace('id="mockTab" hidden>', 'id="mockTab" hidden>\n' + open(os.path.join(md, 'mcq.html')).read(), 1)
+t = t.replace('__MOCKCSS__', open(os.path.join(md, 'mock.css')).read() + open(os.path.join(md, 'mcq.css')).read()).replace('__MOCKHTML__', _mh)
+t = t.replace('__MOCKJS__', open(os.path.join(md, 'mock.js')).read().replace('__MOCK__', J(mock)) + '\n' + open(os.path.join(md, 'mcq.js')).read())
 t = t.replace('__VIZCSS__', open(os.path.join(here, 'viz.css')).read()).replace('__VIZJS__', open(os.path.join(here, 'viz.js')).read())
 t = t.replace('__STUDYCSS__', open(os.path.join(here, 'study.css')).read() + open(os.path.join(here, 'polish.css')).read()).replace('__STUDYHTML__', open(os.path.join(here, 'study.html')).read())
-t = t.replace('__STUDYJS__', open(os.path.join(here, 'study.js')).read() + '\n' + open(os.path.join(here, 'polish.js')).read()).replace('__SHEETS__', sheets).replace('__PROBS__', probs_html)
+t = t.replace('__STUDYJS__', open(os.path.join(here, 'study.js')).read() + '\n' + open(os.path.join(here, 'polish.js')).read()).replace('__SHEETS__', sheets).replace('__PROVSHEET__', provsheet(codal, cfg['topics'])[0]).replace('__PROBS__', probs_html)
 # fonts the reading panel offers that Google Fonts lacks (OpenDyslexic, SIL OFL) ship next to the page
 fd = os.path.join(os.path.dirname(os.path.abspath(A.out)), 'fonts'); os.makedirs(fd, exist_ok=True)
 for f in glob.glob(os.path.join(here, 'fonts', '*')): shutil.copy(f, fd)
