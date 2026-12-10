@@ -426,7 +426,7 @@ def link_html(html, secfile, db, aclass="cref"):
             else:
                 cls = re.search(r'class="([^"]*)"', attrs)
                 cls = cls.group(1).split() if cls else []
-                skip = name in SKIP_TAGS or "art" in cls or "viz" in cls or "cn" in cls
+                skip = name in SKIP_TAGS or "art" in cls or "cn" in cls
                 cc = re.search(r'data-cc="([^"]+)"', attrs)
                 stack.append([name, skip, cc.group(1) if cc else None, "codal" in cls])
             continue

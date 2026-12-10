@@ -56,6 +56,19 @@ for k, v in xpl.items():
 # Article pop-ups: data/codal.json (built by data_src/codal.py) holds the verbatim text; citations in the
 # quiz text become \ue000keys\ue001text\ue002 markers and citations in the reviewer become <a class="cref">.
 codal = load(os.path.join(A.data, 'codal.json'), {})
+# Cross-references inside the codal text itself (FC 26 citing "Articles 35 (1) ... 37 and 38") become
+# xr = [[paragraph, start, end, "keys"]] so the pop-up can open a cited article below the one being read.
+XR_DEFAULT = {'FC': 'FC', 'RA10572': 'FC', 'RA9255': 'FC', 'RA6809': 'FC', 'PD603': 'PD603', 'RPC': 'RPC'}
+from codal_link import find as _cfind, resolve as _cres
+for _k, _c in codal.items():
+    _d = XR_DEFAULT.get(_k.split(' ')[0], 'NCC'); _xr = []
+    for _pi, _p in enumerate(_c.get('p', [])):
+        for _s, _e, _raw in _cfind(_p, _d):
+            try: _ks = _cres(_raw, _d, codal, _p, _s, _e, True) or []
+            except Exception: _ks = []
+            _ks = [x for x in _ks if x.split('#')[0] != _k and x.split('#')[0] in codal]
+            if _ks: _xr.append([_pi, _s, _e, ','.join(_ks)])
+    if _xr: _c['xr'] = _xr
 NCC_TOPICS = set(cfg.get('nccTopics', ['laws', 'human', 'persons', 'names', 'absence', 'funerals', 'civreg']))
 for o in data:
     d = 'NCC' if o['t'] in NCC_TOPICS else 'FC'
@@ -86,7 +99,7 @@ t = open(os.path.join(here, 'template.html')).read()
 d = os.path.join(here, 'drill')
 js = open(os.path.join(d, 'drill.js')).read().replace('__CLOZE__', J(cl)).replace('__ALTER__', J(al)).replace('__GRIDS__', J(gr))
 t = t.replace('__DRILLHTML__', open(os.path.join(d, 'drill.html')).read()).replace('__DRILLCSS__', open(os.path.join(d, 'drill.css')).read()).replace('__DRILLJS__', js)
-for k, v in {'__TITLE__': cfg['title'], '__EYEBROW__': cfg['eyebrow'], '__INTRO__': cfg['intro'], '__FOOTER__': cfg['footer'], '__PROF_LABEL__': cfg.get('profLabel', 'Professor')}.items():
+for k, v in {'__TITLE__': cfg['title'], '__EYEBROW__': cfg['eyebrow'], '__INTRO__': cfg.get('intro', ''), '__CREDIT__': cfg.get('credit', ''), '__FOOTER__': cfg['footer'], '__PROF_LABEL__': cfg.get('profLabel', 'Professor')}.items():
     t = t.replace(k, v)
 vd = os.path.join(here, 'video')
 vids = load(os.path.join(A.data, 'videos.json'), [])

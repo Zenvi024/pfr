@@ -9,6 +9,8 @@
 html{font-size:calc(16px*var(--rs,1))}
 body{font-size:calc(15px*var(--rs,1))}
 .rv,.rstick,.rpager,#rresults,.rtools{max-width:var(--measure,74ch)}
+/* visuals and tables take the reader's chosen line width instead of a fixed 74ch */
+.rv .viz,.rv .tw,.rv figure{max-width:100%}
 .rv{line-height:calc(1.7*var(--lhm,1));letter-spacing:var(--ls,0);word-spacing:calc(var(--ls,0)*2)}
 .rv .codal{line-height:calc(1.65*var(--lhm,1))}
 .stem,.stmts p,.choice,.expl p,#cpop .cp-txt p,.tp-c{letter-spacing:var(--ls,0)}

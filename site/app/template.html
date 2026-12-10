@@ -24,7 +24,10 @@
 [hidden]{display:none!important}
 body{background:var(--bg);color:var(--ink);font:15px/1.6 var(--body)}
 .wrap{max-width:780px;margin:0 auto;padding-inline:16px;display:flex;flex-direction:column;gap:22px}
-header h1{font:700 clamp(1.7rem,4.5vw,2.3rem)/1.15 var(--display);margin:0;text-wrap:balance}
+header h1{font:700 clamp(1.55rem,3.6vw,2.05rem)/1.12 var(--display);margin:0;text-wrap:balance}
+header .credit{margin:5px 0 0;font-size:.84rem;color:var(--muted)}
+header .credit:empty,header .intro:empty{display:none}
+header .eyebrow{margin-bottom:7px}
 header p{margin:6px 0 0;color:var(--muted);max-width:62ch}
 .eyebrow{font:500 .72rem/1 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--accent);margin-bottom:10px}
 .panel{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:20px;display:flex;flex-direction:column;gap:18px}
@@ -112,6 +115,7 @@ footer{color:var(--muted);font-size:.8rem}
 
 .top{max-width:780px;margin:0 auto;padding-inline:16px;padding-block:28px 0;display:flex;flex-direction:column;gap:18px}
 body.rev .top,body.vid .top{max-width:1180px}
+@media(min-width:760px){.top{display:grid;grid-template-columns:auto minmax(260px,1fr);column-gap:28px;row-gap:16px;align-items:end}.top>*{grid-column:1/-1}.top>header{grid-column:1;grid-row:1}.top>.gsrow{grid-column:2;grid-row:1;padding-bottom:4px}}
 .wrap{padding-block:22px 64px}
 .tabs{display:flex;gap:4px;border-bottom:1px solid var(--line)}
 .tabs button{border:0;border-bottom:2px solid transparent;border-radius:0;background:transparent;padding:10px 14px;color:var(--muted);font-weight:600}
@@ -268,6 +272,13 @@ div.tp-why::before{content:"↳";position:absolute;left:2px;top:0;color:var(--wa
 #cpop .cp-body{overflow:auto;padding:4px 16px 14px;overscroll-behavior:contain}
 #cpop .cp-art{padding-top:10px}
 #cpop .cp-art+.cp-art{border-top:1px dashed var(--line);margin-top:10px}
+#cpop .cp-art.nested{margin-left:10px;padding-left:12px;border-left:3px solid var(--accent);border-top:0;background:color-mix(in srgb,var(--accent) 5%,transparent);border-radius:0 8px 8px 0;padding-bottom:6px}
+#cpop .cp-art.flash{animation:cpflash 1.1s ease-out}
+@keyframes cpflash{from{background:color-mix(in srgb,var(--accent) 22%,transparent)}}
+#cpop .cp-from{font-size:.72rem;color:var(--muted);display:flex;align-items:center;gap:6px;margin-bottom:2px}
+#cpop .cp-from .cp-drop{margin-left:auto;padding:0 7px;min-height:0;line-height:1.5}
+#cpop .xref{text-decoration:underline dotted;text-underline-offset:2px;cursor:pointer;color:var(--accent)}
+@media(prefers-reduced-motion:reduce){#cpop .cp-art.flash{animation:none}}
 #cpop .cp-lab{font:700 .8rem var(--mono);color:var(--accent);letter-spacing:.03em;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
 #cpop .cp-lab .cp-nav{margin-left:auto;display:flex;gap:4px}
 #cpop .cp-lab .cp-nav button{padding:2px 8px;font:500 .75rem var(--mono)}
@@ -335,7 +346,8 @@ __STUDYCSS__
   <header>
     <div class="eyebrow">__EYEBROW__</div>
     <h1>__TITLE__</h1>
-    <p>__INTRO__</p>
+    <p class="credit">__CREDIT__</p>
+    <p class="intro">__INTRO__</p>
   </header>
   <div class="gsrow" id="gsrow">
     <div class="gsin"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input type="search" id="gsq" placeholder="Search everything: reviewer, cases, quiz items, codal (e.g. Art. 36, Cantor, cooling-off)" aria-label="Search everything" autocomplete="off" aria-controls="gsres"><kbd title="Press / to search">/</kbd></div>
@@ -813,14 +825,27 @@ const BOLDRX=new RegExp([
   String.raw`(?:P|₱)\s?\d[\d,]*(?:\.\d+)?`,
   String.raw`\b(?:void(?:\sab\sinitio|\sfrom\sthe\sbeginning)?|voidable|null and void|shall not|cannot|can not|may not|in no case|only|unless|except|exclusively|exclusive|solidarily|subsidiarily|principally|jointly|absolute(?:ly)?|prescribes?|shall not prescribe|imprescriptible|in writing|public (?:instrument|document)|private handwritten instrument|good faith|bad faith|irrevocabl[ey]|personally|mandatory|prima facie|conclusive(?:ly)?|presumed|ipso facto|without prejudice|automatically|immediately|sole|solely|always|never|whether or not)\b`
 ].join("|"),"gi");
-function boldify(t,extra){
+function boldify(t,extra,links){
   const R=[];
   (extra||[]).forEach(p=>{let i=0,lo=t.toLowerCase(),pl=p.toLowerCase();while((i=lo.indexOf(pl,i))>=0){R.push([i,i+p.length]);i+=p.length}});
   BOLDRX.lastIndex=0;let m;while((m=BOLDRX.exec(t))){const lead=m[0].match(/^\s*/)[0].length;R.push([m.index+lead,m.index+m[0].length])}
   R.sort((a,b)=>a[0]-b[0]||b[1]-a[1]);
-  let out="",at=0;
-  for(const [a,b] of R){if(a<at)continue;out+=esc0(t.slice(at,a))+"<b>"+esc0(t.slice(a,b))+"</b>";at=b}
-  return out+esc0(t.slice(at));
+  if(!links||!links.length){
+    let out="",at=0;
+    for(const [a,b] of R){if(a<at)continue;out+=esc0(t.slice(at,a))+"<b>"+esc0(t.slice(a,b))+"</b>";at=b}
+    return out+esc0(t.slice(at));
+  }
+  // with cross-references: split at every bold and link edge so <b> never straddles a link
+  const bold=new Uint8Array(t.length),lk=new Array(t.length).fill(null);let at=0;
+  for(const [a,b] of R){if(a<at)continue;bold.fill(1,a,b);at=b}
+  links.forEach(([a,b,k])=>{for(let i=a;i<b&&i<t.length;i++)lk[i]=k});
+  let out="",i=0;
+  while(i<t.length){
+    const k=lk[i];let j=i;while(j<t.length&&lk[j]===k)j++;
+    let seg="",m=i;while(m<j){const bb=bold[m];let n=m;while(n<j&&bold[n]===bb)n++;seg+=bb?"<b>"+esc0(t.slice(m,n))+"</b>":esc0(t.slice(m,n));m=n}
+    out+=k?`<span class="cref xref" role="button" tabindex="0" data-k="${esc0(k)}">${seg}</span>`:seg;i=j;
+  }
+  return out;
 }
 const CODE_ORDER=k=>k.replace(/ .*/,"");
 function neighbor(k,d){const [pre,n]=k.split(" ");if(!/^\d+$/.test(n))return null;for(let i=1;i<6;i++){const nk=`${pre} ${+n+d*i}`;if(CODAL[nk])return nk}return null}
@@ -829,7 +854,7 @@ function artHTML(key,i){
   const [k,sub]=key.split("#"), c=CODAL[k]; if(!c)return "";
   const subRx=sub?new RegExp(String.raw`^\(?${sub.replace(/[.*+?^${}()|[\]\\]/g,"\\$&")}\)`,"i"):null;
   let hit=false;
-  const ps=c.p.map(p=>{const on=subRx&&!hit&&subRx.test(p);if(on)hit=true;return `<p${on?' class="on"':""}>${boldify(p,c.b)}</p>`}).join("");
+  const ps=c.p.map((p,pi)=>{const on=subRx&&!hit&&subRx.test(p);if(on)hit=true;const L=(c.xr||[]).filter(x=>x[0]===pi).map(x=>x.slice(1));return `<p${on?' class="on"':""}>${boldify(p,c.b,L)}</p>`}).join("");
   const prev=neighbor(k,-1), next=neighbor(k,1), rb=revBlock(k);
   return `<div class="cp-art" data-key="${esc0(k)}"><div class="cp-lab">${esc0(c.l)}${sub?` <span class="tag">(${esc0(sub)})</span>`:""}<span class="cp-nav">${prev?`<button class="ghost" data-go="${prev}" title="${esc0(CODAL[prev].l)}" aria-label="Previous provision">‹</button>`:""}${next?`<button class="ghost" data-go="${next}" title="${esc0(CODAL[next].l)}" aria-label="Next provision">›</button>`:""}</span></div>`+
     (c.n?`<p class="cp-note${c.x?" x":""}">${esc0(c.n)}</p>`:"")+`<div class="cp-txt">${ps}</div>`+
@@ -855,17 +880,34 @@ function placePop(){
   let top=r.bottom+8; if(top+h>innerHeight-8&&r.top-h-8>8)top=r.top-h-8;
   CP.style.left=(left+scrollX)+"px"; CP.style.top=(top+scrollY)+"px";
 }
+// an article cited inside a pop-up opens right below the article that cites it (once; a second click scrolls to it)
+function nestArt(r){
+  const host=r.closest(".cp-art"), from=host?host.dataset.key:"";
+  let last=host, first=null;
+  r.dataset.k.split(",").forEach(key=>{
+    const k=key.split("#")[0]; if(!CODAL[k])return;
+    let el=CP.querySelector(`.cp-art[data-key="${CSS.escape(k)}"]`);
+    if(!el){const w=document.createElement("div");w.innerHTML=artHTML(key);el=w.firstElementChild;el.classList.add("nested");
+      el.insertAdjacentHTML("afterbegin",`<div class="cp-from">Cited in ${esc0(CODAL[from]?CODAL[from].l:"the article above")} <button class="ghost cp-drop" aria-label="Remove this article">×</button></div>`);
+      last.after(el);last=el}
+    first=first||el;
+  });
+  cpPinned=true;
+  if(first){first.classList.remove("flash");void first.offsetWidth;first.classList.add("flash");first.scrollIntoView({block:"nearest",behavior:"smooth"});const on=first.querySelector(".cp-txt p.on");if(on)on.scrollIntoView({block:"nearest"})}
+}
 function closePop(){clearTimeout(cpT);CP.hidden=true;CP.innerHTML="";if(cpRef&&cpRef.setAttribute)cpRef.setAttribute("aria-expanded","false");cpRef=null;cpPinned=false}
 document.addEventListener("click",e=>{
   const r=e.target.closest(".cref");
   if(r){
     if(r.closest(".bl:not(.shown)"))return; // blur mode reveals first
     e.preventDefault();e.stopPropagation();
+    if(r.closest("#cpop")){nestArt(r);return}
     if(cpRef===r&&cpPinned){closePop();return}
     openPop(r.dataset.k.split(","),r,true);return}
   if(e.target.closest("#cpop")){
     const b=e.target.closest("button");if(!b)return;
     if(b.id==="cpX")closePop();
+    else if(b.classList.contains("cp-drop"))b.closest(".cp-art").remove();
     else if(b.dataset.go){const a=b.closest(".cp-art");a.outerHTML=artHTML(b.dataset.go);cpPinned=true}
     else if(b.dataset.rev){const el=revBlock(b.dataset.rev);closePop();closeOvl();closeGS();setFocus&&document.body.classList.contains("inquiz")&&setFocus(false);setTab("rev");goTo(el)}
     else if(b.dataset.copy){const c=CODAL[b.dataset.copy];const txt=`${c.l}. ${c.p.join("\n")}`;(navigator.clipboard?navigator.clipboard.writeText(txt):Promise.reject()).then(()=>{b.textContent="Copied"},()=>{b.textContent="Copy failed"})}
@@ -874,11 +916,12 @@ document.addEventListener("click",e=>{
 },true);
 document.addEventListener("keydown",e=>{
   const r=e.target.closest&&e.target.closest(".cref");
-  if(r&&(e.key==="Enter"||e.key===" ")){e.preventDefault();e.stopPropagation();openPop(r.dataset.k.split(","),r,true)}
+  if(r&&(e.key==="Enter"||e.key===" ")){e.preventDefault();e.stopPropagation();if(r.closest("#cpop"))nestArt(r);else openPop(r.dataset.k.split(","),r,true)}
 },true);
 document.addEventListener("mouseover",e=>{
   if(!FINE.matches)return;
   const r=e.target.closest(".cref");
+  if(r&&r.closest("#cpop")){clearTimeout(cpT);return}
   if(r){if(cpRef===r){clearTimeout(cpT);return}if(cpPinned||r.closest(".bl:not(.shown)"))return;clearTimeout(cpT);cpT=setTimeout(()=>openPop(r.dataset.k.split(","),r,false),260);return}
   if(e.target.closest("#cpop")){clearTimeout(cpT);return}
   if(!cpPinned&&!CP.hidden){clearTimeout(cpT);cpT=setTimeout(closePop,280)}
