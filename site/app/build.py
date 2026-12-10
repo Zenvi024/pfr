@@ -87,7 +87,7 @@ rev_src = {f: structure_notes(rev_trp[f], cfg.get('profLabel', 'Professor')) for
 probs = {}
 for f in rev_files:
     src = rev_src[f]
-    rev_src[f], probs[f] = pull_probs(src)
+    rev_src[f], probs[f] = pull_probs(src, keep_scattered=True)
 probs_html = probs_template([(f, (rev_trp[f], probs[f])) for f in rev_files], lambda h, f: link_html(h, os.path.basename(f), codal))
 rev = '\n'.join(link_html(polish(tag_codal_blocks(rev_src[f], os.path.basename(f)), n + 1), os.path.basename(f), codal) for n, f in enumerate(rev_files))
 # summary sheets: one compact page per section, built from the section's checklist, traps, cases (onepager.py)

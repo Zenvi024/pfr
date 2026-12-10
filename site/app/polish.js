@@ -1,4 +1,4 @@
-/* ---------- reviewer reading polish: chapter strip, folded case facts, case-name pop-ups ---------- */
+/* ---------- reviewer reading polish: textbook layout (holdings in the text, full cases in pop-ups), Try it panels ---------- */
 {
 const RC = $("rcontent");
 // long ledes collapse to three lines
@@ -9,28 +9,21 @@ RC.querySelectorAll(".rv .lede").forEach(l => {
   b.onclick = () => { const on = l.classList.toggle("clamp"); b.textContent = on ? "Show the full scope" : "Show less"; };
   l.after(b);
 });
-// case facts: fold behind a button (holding first); the toolbar switch shows all facts
-RC.querySelectorAll(".case .cfacts").forEach(f => {
-  const b = document.createElement("button"); b.className = "cfbtn uichrome"; b.type = "button"; b.textContent = "Facts"; b.setAttribute("aria-expanded", "false");
-  f.before(b);
-});
+// "Try it" panels: the answer stays hidden until asked
 RC.addEventListener("click", e => {
-  const b = e.target.closest(".cfbtn"); if (b) { const c = b.closest(".case"); const on = c.classList.toggle("open"); b.setAttribute("aria-expanded", on); return; }
+  const r = e.target.closest(".reveal"); if (r) { const d = r.closest("details.try"); d.classList.add("shown"); return; }
   const g = e.target.closest("[data-go-case]"); if (g) { e.preventDefault(); const el = document.getElementById(g.dataset.goCase); if (el) goTo(el); }
 });
+// case facts live in the pop-up, folded unless the reader chose to see them (remembered)
 let FOLD = store.get("pfr_factsfold", true);
-const fb = document.createElement("button"); fb.className = "ghost"; fb.id = "factsBtn"; fb.title = "Show every case's facts, or only the holdings (each card keeps its own Facts button)";
-const setFold = on => { FOLD = on; store.set("pfr_factsfold", on); RC.classList.toggle("factsfold", on); fb.setAttribute("aria-pressed", String(!on)); fb.textContent = on ? "Case facts: folded" : "Case facts: shown"; };
-fb.onclick = () => setFold(!FOLD);
-$("blurBtn").after(fb); setFold(FOLD);
-// opening a search hit or a chip inside folded facts unfolds that card
-{ const g = goTo; goTo = function(el){ const c = el && el.closest && el.closest(".case"); if (c) c.classList.add("open"); const d = el && el.closest && el.closest("details"); if (d) d.open = true; return g(el); }; }
+// opening a search hit inside a folded panel opens the panel
+{ const g = goTo; goTo = function(el){ const d = el && el.closest && el.closest("details"); if (d) d.open = true; return g(el); }; }
 
 // case names in italics anywhere in the reviewer open the case card in the pop-up
 const norm = s => String(s).toLowerCase().replace(/\bcourt of appeals\b/g, "ca").replace(/\bintermediate appellate court\b/g, "iac").replace(/&/g, "and").replace(/[^a-z0-9ñ ]+/g, " ").replace(/\s+/g, " ").trim();
 const IDX = new Map();
 const add = (k, c) => { if (!k) return; if (!IDX.has(k)) IDX.set(k, []); IDX.get(k).push(c); };
-RC.querySelectorAll(".case").forEach(c => { const cn = c.querySelector(".cn"); if (!cn) return; add(norm(cn.textContent), c); add(norm(c.dataset.ck || ""), c); });
+RC.querySelectorAll(".casefull").forEach(c => { const cn = c.querySelector(".cn"); if (!cn) return; add(norm(cn.textContent), c); add(norm(c.dataset.ck || ""), c); });
 // case citations in running text ("Navarro v. Domagtoy", "Republic v. CA and Castro") become case links
 const W = String.raw`(?:\p{Lu}[\p{L}\p{N}'’.\-]*|de|del|dela|la|y|and|&|Jr\.|Sr\.|III|IV)`;
 const CITE = new RegExp(String.raw`\p{Lu}[\p{L}\p{N}'’.\-]*(?:\s+${W}){0,6}\s+vs?\.\s+\p{Lu}[\p{L}\p{N}'’.\-]*(?:\s+${W}){0,6}`, "gu");
@@ -49,10 +42,10 @@ const SKIPSEL = ".cn,.cchip,a,h2,h3,h4,.cref,.uichrome,button,.art,script,style,
   const tw = document.createTreeWalker(RC, NodeFilter.SHOW_TEXT, { acceptNode: n => / vs?\. /.test(n.nodeValue) && !n.parentElement.closest(SKIPSEL) ? NodeFilter.FILTER_ACCEPT : NodeFilter.FILTER_REJECT });
   const nodes = []; while (tw.nextNode()) nodes.push(tw.currentNode);
   nodes.forEach(n => {
-    const t = n.nodeValue, near = n.parentElement.closest("section"), own = n.parentElement.closest(".case");
+    const t = n.nodeValue, near = n.parentElement.closest("section"), own = n.parentElement.closest(".jc,.casefull");
     let out = null, last = 0, m; CITE.lastIndex = 0;
     while ((m = CITE.exec(t))) {
-      const hit = matchCite(m[0], near); if (!hit || hit.card === own) continue;
+      const hit = matchCite(m[0], near); if (!hit || (own && (hit.card === own || hit.card.id === own.id + "-card"))) continue;
       const at = m.index + m[0].indexOf(hit.text);
       out = out || document.createDocumentFragment();
       out.append(t.slice(last, at));
@@ -65,15 +58,19 @@ const SKIPSEL = ".cn,.cchip,a,h2,h3,h4,.cref,.uichrome,button,.art,script,style,
 function openCasePop(card, ref){
   clearTimeout(cpT); if (cpRef && cpRef.setAttribute) cpRef.setAttribute("aria-expanded", "false");
   cpRef = ref; cpPinned = true;
-  const c = card.cloneNode(true); c.removeAttribute("id"); c.classList.add("open"); c.querySelectorAll(".cfbtn,.uichrome").forEach(b => b.remove());
+  const c = card.cloneNode(true); c.removeAttribute("id"); c.className = "case"; c.querySelectorAll(".cfbtn,.uichrome").forEach(b => b.remove());
+  const cf = c.querySelector(".cfacts");
+  if (cf) { const fb = document.createElement("button"); fb.type = "button"; fb.className = "cp-ff"; fb.dataset.ff = "1"; cf.before(fb); c.classList.toggle("ffold", FOLD); }
   c.querySelectorAll("[id]").forEach(x => x.removeAttribute("id")); c.querySelectorAll(".bl").forEach(x => x.classList.remove("bl"));
   const sec = card.closest("section.rv");
-  CP.innerHTML = `<div class="cp-head"><span class="cp-t">Case${sec ? " · " + esc0(sec.dataset.short || "") : ""}</span><button class="ghost" id="cpX" aria-label="Close">Close <kbd>Esc</kbd></button></div><div class="cp-body"><div class="cp-art cp-case" data-key="">${c.outerHTML}<div class="cp-foot"><button class="ghost" data-case-go="${card.id}">Open in reviewer</button></div></div></div>`;
+  CP.innerHTML = `<div class="cp-head"><span class="cp-t">Case${sec ? " · " + esc0(sec.dataset.short || "") : ""}</span><button class="ghost" id="cpX" aria-label="Close">Close <kbd>Esc</kbd></button></div><div class="cp-body"><div class="cp-art cp-case" data-key="">${c.outerHTML}<div class="cp-foot"><button class="ghost" data-case-go="${card.id.replace(/-card$/, "")}">Open in reviewer</button></div></div></div>`;
   CP.hidden = false; CP.classList.remove("sheet", "center"); CP.style.transform = ""; placePop();
 }
 const caseClick = e => {
   const r = e.target.closest(".caseref");
   if (r && !r.closest(".bl:not(.shown)")) { e.preventDefault(); e.stopPropagation(); const c = document.getElementById(r.dataset.case); if (c) { if (cpRef === r && cpPinned && !CP.hidden) closePop(); else openCasePop(c, r); } return; }
+  const ff = e.target.closest("#cpop [data-ff]");
+  if (ff) { e.preventDefault(); e.stopPropagation(); const c = ff.closest(".case"); FOLD = !c.classList.toggle("ffold"); store.set("pfr_factsfold", FOLD); return; }
   const g = e.target.closest("#cpop [data-case-go]");
   if (g) { const el = document.getElementById(g.dataset.caseGo); closePop(); closeOvl(); closeGS && closeGS(); setTab("rev"); goTo(el); }
 };

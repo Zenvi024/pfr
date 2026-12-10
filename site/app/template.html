@@ -750,7 +750,7 @@ $("rtoc").onchange=()=>{const v=$("rtoc").value;if(v)goTo(document.getElementByI
 $("rprev").onclick=()=>openSec(curSec-1); $("rnext").onclick=()=>openSec(curSec+1);
 document.addEventListener("click",e=>{const a=e.target.closest('#rcontent a[href^="#"]');if(a){const el=document.getElementById(a.getAttribute("href").slice(1));if(el){e.preventDefault();goTo(el)}}});
 /* search */
-const BLOCKS=()=>[...document.querySelectorAll("#rcontent :is(p,li,.codal,td,h3,h4,.case .cn)")].filter(el=>!el.querySelector("p,li,td")&&!el.closest(".viz"));
+const BLOCKS=()=>[...document.querySelectorAll("#rcontent :is(p,li,.codal,td,h3,h4,.jc)")].filter(el=>!el.querySelector("p,li,td")&&!el.closest(".viz,.casebank"));
 let blocksCache=null, searchT=null;
 function clearSearch(){$("rq").value="";$("rresults").hidden=true;$("rresults").innerHTML=""}
 function runSearch(){
@@ -780,7 +780,7 @@ function markBlur(){
     const f=document.createDocumentFragment();let last=0,m;
     while((m=NUMRX.exec(t))){f.append(t.slice(last,m.index));const sp=document.createElement("span");sp.className="num";sp.textContent=m[0];f.append(sp);last=m.index+m[0].length}
     f.append(t.slice(last));n.replaceWith(f)});
-  root.querySelectorAll("strong,b,.case .cn,.num").forEach(el=>{
+  root.querySelectorAll("strong,b,.jc .cn,.num").forEach(el=>{
     if(el.closest("h2,h3,h4,.lede,.art,th,.legend,.viz")||el.parentElement.closest(".bl"))return;
     if((el.tagName==="STRONG"||el.tagName==="B")&&/:\s*$/.test(el.textContent))return;
     el.classList.add("bl")});
@@ -964,9 +964,9 @@ function gsIndex(){
   if(GS)return GS;
   const rev=[], cases=[];
   document.querySelectorAll("#rcontent :is(p,li,.codal,td,h3,h4)").forEach(el=>{
-    if(el.querySelector("p,li,td")||el.closest(".viz,.case"))return;
+    if(el.querySelector("p,li,td")||el.closest(".viz,.jc,.casebank"))return;
     rev.push({el,t:el.textContent.replace(/\s+/g," ").trim(),sec:el.closest("section.rv")})});
-  document.querySelectorAll("#rcontent .case").forEach(el=>{const cn=el.querySelector(".cn");if(!cn)return;
+  document.querySelectorAll("#rcontent .jc[id]").forEach(el=>{const cn=el.querySelector(".cn");if(!cn)return;
     cases.push({el,name:cn.textContent.trim(),t:el.textContent.replace(/\s+/g," ").trim(),sec:el.closest("section.rv")})});
   const quiz=DATA.map(q=>({q,t:plain([q.q,...(q.st||[]),...q.c,q.e,q.k||"",q.s].join(" ")).replace(/\s+/g," ")}));
   const cod=Object.entries(CODAL).map(([k,c])=>({k,c,t:c.l+" "+c.p.join(" ")}));

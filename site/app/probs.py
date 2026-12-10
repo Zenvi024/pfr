@@ -46,7 +46,7 @@ def _drills(html):
     return "".join(out), blocks
 
 
-def _scattered(html):
+def _scattered(html, keep=False):
     groups, last = [], None
     def under(pos):
         hs = list(HEAD.finditer(html, 0, pos))
@@ -58,16 +58,18 @@ def _scattered(html):
         else:
             groups.append((t, [m.group(0).strip()]))
         last = t
-    html = EX.sub("", html)
+    if not keep:
+        html = EX.sub("", html)
     # drop h4 headings left empty (only whitespace before the next heading or the end of the section)
     html = re.sub(r"<h4\b[^>]*>(?:(?!</h4>).)*</h4>\s*(?=<h[34]\b|</section>)", "", html, flags=re.S)
     html = re.sub(r"<h3\b[^>]*>(?:(?!</h3>).)*</h3>\s*(?=<h3\b|</section>)", "", html, flags=re.S)
     return html, [(t, "\n".join(x)) for t, x in groups]
 
 
-def pull(html):
+def pull(html, keep_scattered=False):
+    """keep_scattered: single Q&A boxes also stay in the reviewer (shown there as folded "Try it" panels)."""
     html, a = _drills(html)
-    html, b = _scattered(html)
+    html, b = _scattered(html, keep_scattered)
     return html, a + b
 
 

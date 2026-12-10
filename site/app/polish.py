@@ -1,11 +1,12 @@
 """Reading polish for reviewer fragments, applied at build time (content stays; only emphasis and layout change).
 
 1. Chapter eyebrow ("Chapter 6") above the title, and a numbered style for headings (CSS counters read --chn).
-2. The lede keeps its scope sentence; a "Cases in this chapter" strip of chips (one per case card, in order)
-   replaces a plain "Cases: ..." list when the list carries no extra notes.
-3. Case cards: facts before the first <strong>Held/Doctrine/Ruling</strong> are wrapped in .cfacts so the page can
-   show holdings first and open the facts on demand. Cases the lede lists as supporting or "from the class
-   reviewer" are marked .sup and get a quieter card.
+2. Textbook layout. Each run of case cards becomes a "What the cases say" block: one line per case (name, year,
+   holding). The full card (facts in .cfacts) moves to a hidden .casebank and opens in the pop-up. The lede's plain
+   "Cases: ..." list goes, and each part (h3) ends with "Cases in this part". Supporting cases (named as such in the
+   lede, or "Related" bundles) are quieter.
+3. Tolentino notes fold into a closed "Commentary (Tolentino)" line; single Q&A boxes become folded "Try it"
+   panels; old or repealed Civil Code text in the Family Code chapters (4-22) folds behind "Old Civil Code text".
 4. Codal boxes: periods, ages, fractions and key qualifiers in bold, as in the article pop-ups.
 """
 import html as H
@@ -71,43 +72,132 @@ def polish(src, chapter):
                 k = case_key(nm.strip(' .'))
                 if k and len(k) > 2 and 'other' not in k: sup.add(k)
 
-    cards, seen = [], set()
+    # ---- cases: each run of case cards becomes a "What the cases say" block of holdings; the full card
+    # (facts and all) moves to a hidden bank at the end of the section and opens in the pop-up ----
+    cards, seen, bank = [], set(), []
 
-    def card(m):
-        body = m.group(1)
+    def one(body):
         cn = re.search(r'<span class="cn">(.*?)</span>', body, re.S)
         name = cn.group(1) if cn else ''
+        cy = re.search(r'<span class="cy">(.*?)</span>', body, re.S)
+        cite = cy.group(1) if cy else ''
         cid = f'c-{sid}-{_slug(name)}'
         while cid in seen: cid += 'x'
         seen.add(cid)
         k = case_key(name)
-        is_sup = k in sup
-        cards.append((cid, name, is_sup))
+        plain = H.unescape(re.sub('<[^>]+>', '', name)).strip()
+        related = bool(re.match(r'(?:Related|Other cases|Also)\b', plain))
+        is_sup = k in sup or related
+        if not related: cards.append((cid, name, is_sup))
         h = HELD.search(body)
         pm = re.search(r'<p>', body)
+        full = body
         if h and pm and pm.end() < h.start() and len(re.sub('<[^>]+>', '', body[pm.end():h.start()]).strip()) > 40:
-            body = body[:pm.end()] + '<span class="cfacts">' + body[pm.end():h.start()] + '</span>' + body[h.start():]
-        cls = 'case sup' if is_sup else 'case'
-        return f'<div class="{cls}" id="{cid}" data-ck="{H.escape(k)}">{body}</div>'
+            full = body[:pm.end()] + '<span class="cfacts">' + body[pm.end():h.start()] + '</span>' + body[h.start():]
+        cls = 'casefull sup' if is_sup else 'casefull'
+        bank.append(f'<div class="{cls}" id="{cid}-card" data-ck="{H.escape(k)}">{full}</div>')
+        # the holding shown in the text: what follows Held/Doctrine (or the whole note when there is no label)
+        if h:
+            hold = body[h.end():]
+        else:
+            hold = body[cn.end():] if cn else body
+            hold = re.sub(r'^\s*<span class="cy">.*?</span>', '', hold, flags=re.S)
+        hold = re.sub(r'^\s*(?:</?p>\s*)*', '', hold).strip()
+        hold = re.sub(r'\s*</p>\s*<p>\s*', ' ', hold)
+        hold = re.sub(r'(?:\s*</?p>)+\s*$', '', hold)
+        hold = re.sub(r'^[:\s]+', '', hold)
+        yr = re.findall(r'\b(1[89]\d\d|20\d\d)\b', H.unescape(cite))
+        yrs = f' <span class="cy">({yr[-1]})</span>' if yr else (' <span class="cy">(supra)</span>' if 'supra' in cite.lower() else '')
+        c2 = ' sup' if is_sup else ''
+        if related:
+            return f'<div class="jc rel{c2}"><span class="jrel">{H.escape(plain.rstrip(":"))}:</span> {hold}</div>'
+        return f'<div class="jc{c2}" id="{cid}" data-ck="{H.escape(k)}"><button type="button" class="cn caseref" data-case="{cid}-card">{plain}</button>{yrs}<span class="jsep">.</span> {hold}</div>'
 
-    src = CASE.sub(card, src)
+    def run(m):
+        bodies = CASE.findall(m.group(0))
+        items = [one(b) for b in bodies]
+        n = sum(1 for i in items if 'class="jc rel' not in i)
+        lab = 'What the case says' if n == 1 else 'What the cases say'
+        return f'<div class="jur"><span class="jlab">{lab}</span>{"".join(items)}</div>\n'
 
-    if lede and cards:
+    # hand-written syntheses: cards wrapped in <div class="cases-only"> go to the bank only (the prose above cites them)
+    def only(m):
+        out = []
+        for b in CASE.findall(m.group(1)):
+            one(b)
+            cid, name, _ = cards[-1]
+            out.append(f'<i class="jcm" id="{cid}" data-n="{H.escape(H.unescape(re.sub("<[^>]+>", "", name)).strip())}"></i>')
+        return ''.join(out)
+    src = re.sub(r'<div class="cases-only">((?:\s*<div class="case">.*?</div>)+)\s*</div>', only, src, flags=re.S)
+    src = re.sub(r'(?:<div class="case">.*?</div>\s*)+', run, src, flags=re.S)
+    if bank:
+        src = src.replace('</section>', f'<div class="casebank" hidden>{"".join(bank)}</div></section>', 1)
+
+    # the lede's plain "Cases: ..." list goes; each part (h3) ends with the cases cited in it instead
+    if lede:
         inner = lede.group(1)
-        txt = H.unescape(re.sub('<[^>]+>', '', inner))
         cm = re.search(r'(?:Syllabus cases|Cases)\s*:', inner)
         if cm and not re.search(r'\((?!\d{4}\))', H.unescape(re.sub('<[^>]+>', '', inner[cm.start():]))):
             inner = inner[:cm.start()].rstrip()
-        chips, done = [], set()
-        for cid, name, s in cards:
-            n = re.sub('<[^>]+>', '', name).strip()
-            if n.lower() in done: continue
-            done.add(n.lower())
-            chips.append(f'<a class="cchip{" sup" if s else ""}" href="#{cid}" data-go-case="{cid}">{n}</a>')
-        key = '<span class="cc-key"><i></i>dashed: supporting cases (not on the syllabus)</span>' if any(c[2] for c in cards) else ''
-        strip = (f'<details class="ccases uichrome"{" open" if len(chips) <= 12 else ""}><summary class="cc-lbl">Cases in this chapter '
-                 f'<span class="cc-n">{len(chips)}</span></summary><div class="cc-list">{"".join(chips)}{key}</div></details>')
-        src = src.replace(lede.group(0), f'<p class="lede">{inner}</p>{strip}', 1)
+        src = src.replace(lede.group(0), f'<p class="lede">{inner}</p>', 1)
+
+    def further(seg):
+        ids, names = [], set()
+        for m in re.finditer(r'<div class="jc(?: sup)?" id="([^"]+)"[^>]*><button[^>]*>(.*?)</button>|<i class="jcm" id="([^"]+)" data-n="([^"]*)"', seg):
+            cid, nm = (m.group(1), m.group(2)) if m.group(1) else (m.group(3), H.unescape(m.group(4)))
+            if nm.lower() in names: continue
+            names.add(nm.lower()); ids.append((cid, nm))
+        if len(ids) < 2: return seg
+        chips = ' · '.join(f'<button type="button" class="caseref" data-case="{i}-card">{H.escape(H.unescape(re.sub(r"\s*\(.*$", "", n)))}</button>' for i, n in ids)
+        return seg.rstrip() + f'\n<p class="further uichrome"><span>Cases in this part:</span> {chips}</p>\n'
+
+    parts = re.split(r'(?=<h3\b)|(?=<div class="casebank")', src)
+    src = ''.join(further(p) if p.startswith('<h3') else p for p in parts)
+
+    # Tolentino: quiet commentary, closed by default (the label's topic, if any, stays in the summary)
+    def tol(m):
+        inner = m.group(2)
+        topic = ''
+        hd = re.match(r'\s*<div class="tl-h">(.*?)</div>\s*', inner, re.S)
+        lab = re.match(r'\s*<strong>\s*Tolentino\b([^<]*?):?\s*</strong>\s*', inner)
+        if hd:
+            inner = inner[hd.end():]
+            sub_t = re.search(r'<span class="tl-s">(.*?)</span>', hd.group(1), re.S)
+            topic = re.sub('<[^>]+>', '', sub_t.group(1)).strip() if sub_t else ''
+        elif lab:
+            inner = inner[lab.end():]
+            topic = lab.group(1).strip()
+        topic = H.unescape(topic).strip().strip('()').strip()
+        topic = re.sub(r'^on\s+', '', topic)
+        summ = 'Commentary (Tolentino)' + (f' {topic}' if topic.startswith('and ') else f': {topic}' if topic else '')
+        return f'<details class="comm"><summary>{H.escape(summ)}</summary><div class="commb">{inner}</div></details>'
+    src = re.sub(r'<aside class="note tol( tn)?">(.*?)</aside>', tol, src, flags=re.S)
+
+    # single Q&A boxes: folded "Try it" panels, answer hidden until asked
+    def tryit(m):
+        b = m.group(1)
+        q = re.search(r'<p class="q">(.*?)</p>', b, re.S)
+        qh = q.group(1) if q else ''
+        rest = (b[:q.start()] + b[q.end():]) if q else b
+        src_m = re.search(r'\((?:[^()]*?\b)?((?:19|20)\d\d)\s*(?:Bar|bar)[^()]*\)|\((?:Bar|bar)\s*((?:19|20)\d\d)[^()]*\)|\b(recit(?:ation)?)\b', H.unescape(qh))
+        tag = ''
+        if src_m:
+            tag = f' <span>· {(src_m.group(1) or src_m.group(2)) + " bar" if (src_m.group(1) or src_m.group(2)) else "recit"}</span>'
+        rest = re.sub(r'^\s*<p class="a">\s*<strong>\s*(?:Answer|Suggested answer)\s*:?\s*</strong>\s*:?\s*', '<p class="a">', rest.strip())
+        return f'<details class="try"><summary>Try it{tag}</summary><div class="tq">{qh}</div><button type="button" class="reveal">Show answer</button><div class="ta">{rest}</div></details>'
+    src = re.sub(r'<div class="ex">(.*?)</div>', tryit, src, flags=re.S)
+
+    # old Civil Code text pasted into the Family Code chapters folds away (the ⇄ Compare dropdown has it in full)
+    if 4 <= chapter <= 22:
+        def oldcode(m):
+            blk = m.group(0)
+            lab = re.search(r'<span class="art">(.*?)</span>', blk, re.S)
+            l = H.unescape(re.sub('<[^>]+>', '', lab.group(1) if lab else blk[:160]))
+            if not re.search(r'NCC|Civil Code', l) or not re.search(r'repealed|old law|\bsource\b|for comparison|before Aug', l, re.I):
+                return blk
+            short = re.sub(r'\s*[\(\[].*$', '', l).strip(' .')
+            return f'<details class="comm oldcode"><summary>Old Civil Code text: {H.escape(short)}</summary>{blk}</details>'
+        src = re.sub(r'<div class="codal"[^>]*>.*?</div>', oldcode, src, flags=re.S)
 
     src = re.sub(r'<div class="codal"[^>]*>.*?</div>', lambda m: _bold_codal(m.group(0)), src, flags=re.S)
     return src

@@ -12,10 +12,10 @@ for(const [w,scheme] of [[400,'light'],[1280,'dark']]){
   const tr=await p.evaluate(()=>({n:document.querySelectorAll('#rcontent .note.trap.tp').length,all:document.querySelectorAll('#rcontent .note.trap').length,vd:document.querySelectorAll('#rcontent .tp .vd.no').length,li:document.querySelectorAll('#rcontent .tp-list>li').length}));
   ok(tr.n===tr.all&&tr.n>=150,`${w}: every trap note restructured (${tr.n}/${tr.all})`);ok(tr.vd>100&&tr.li>300,`${w}: verdict badges ${tr.vd}, claim bullets ${tr.li}`);
   // Tolentino notes: header, lead, numbered lists, his-view tags; text kept
-  const tn=await p.evaluate(()=>({n:document.querySelectorAll('#rcontent .note.tol.tn').length,all:document.querySelectorAll('#rcontent .note.tol').length,ol:document.querySelectorAll('#rcontent .tn ol.tl-enum').length,view:document.querySelectorAll('#rcontent .tn .tl-view').length,
-    ex:(()=>{const el=[...document.querySelectorAll('#rcontent .note.tol')].find(n=>n.textContent.includes('valid where celebrated is valid everywhere'));return el&&el.querySelectorAll('ol.tl-enum>li').length})(),
-    tlclash:document.querySelector('#rcontent .tn .tl-tag')&&getComputedStyle(document.querySelector('#rcontent .tn .tl-tag')).display}));
-  ok(tn.n>=215&&tn.all-tn.n<=2&&tn.ol>=40&&tn.view>=15&&tn.ex===2&&tn.tlclash==='inline-block',`${w}: Tolentino notes restructured ${JSON.stringify(tn)}`);
+  const tn=await p.evaluate(()=>{const C=[...document.querySelectorAll('#rcontent details.comm')].filter(d=>/^Commentary \(Tolentino\)/.test(d.querySelector('summary').textContent));return {n:C.length,closed:C.filter(d=>!d.open).length,left:document.querySelectorAll('#rcontent aside.note.tol').length,ol:document.querySelectorAll('#rcontent .commb ol.tl-enum').length,view:document.querySelectorAll('#rcontent .commb .tl-view').length,
+    ex:(()=>{const el=C.find(n=>n.textContent.includes('valid where celebrated is valid everywhere'));return el&&el.querySelectorAll('ol.tl-enum>li').length})(),
+    tlclash:document.querySelector('#rcontent .commb .tl-tag')&&getComputedStyle(document.querySelector('#rcontent .commb .tl-tag')).display}});
+  ok(tn.n>=215&&tn.closed===tn.n&&tn.left===0&&tn.ol>=40&&tn.view>=15&&tn.ex===2&&tn.tlclash==='inline-block',`${w}: Tolentino notes folded into closed Commentary lines, structure kept ${JSON.stringify(tn)}`);
   const un=await p.evaluate(()=>({n:document.querySelectorAll('#rcontent .note.uribe.tn').length,all:document.querySelectorAll('#rcontent .note.uribe').length,k:document.querySelectorAll('#rcontent .note.uribe .tl-k').length,
     qa:(()=>{const el=[...document.querySelectorAll('#rcontent .note.uribe')].find(n=>n.textContent.includes('De Borja variations'));return el?[...el.querySelectorAll('.tl-k')].map(x=>x.textContent).join('|'):''})()}));
   ok(un.n>=170&&un.k>=40&&/PROBLEM|Problem/.test(un.qa)&&/Answer/i.test(un.qa),`${w}: professor notes restructured ${JSON.stringify(un)}`);

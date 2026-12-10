@@ -3,30 +3,60 @@
 .rv .lede{font-family:var(--body);font-size:.95rem;line-height:1.6;color:color-mix(in srgb,var(--ink) 72%,var(--muted));margin:6px 0 12px}
 .rv .lede.clamp{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
 .rv .ledemore{border:0;background:none;padding:0;margin:-8px 0 12px;color:var(--accent);font:500 .82rem var(--body);text-decoration:underline;text-underline-offset:2px;cursor:pointer}
-.rv .ccases{padding:10px 14px;margin:0 0 22px;background:var(--surface);border:1px solid var(--line);border-radius:10px}
-.rv .ccases .cc-lbl{font:600 .7rem var(--mono);letter-spacing:.07em;text-transform:uppercase;color:var(--muted);cursor:pointer;list-style-position:inside}
-.rv .ccases .cc-n{display:inline-block;margin-left:4px;padding:1px 6px;border-radius:999px;background:var(--bg);border:1px solid var(--line);letter-spacing:0}
-.rv .ccases .cc-list{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-top:10px}
-.rv .cchip{font:italic 500 .84rem/1.2 var(--display);padding:5px 9px;border-radius:999px;border:1px solid var(--line);background:var(--bg);color:var(--ink);text-decoration:none}
-.rv .cchip:hover{border-color:var(--accent);color:var(--accent)}
-.rv .cchip.sup{background:transparent;border-style:dashed;color:var(--muted)}
-.rv .ccases .cc-key{width:100%;font-size:.74rem;color:var(--muted);margin-top:4px;display:flex;align-items:center;gap:6px}
-.rv .ccases .cc-key i{display:inline-block;width:18px;height:10px;border:1px dashed var(--muted);border-radius:999px}
 /* numbered headings: 6.1, 6.2 ... */
 .rv{counter-reset:rh3}
 .rv h3{counter-increment:rh3}
 .rv h3::before{content:var(--chn) "." counter(rh3);display:inline-block;font:600 .72rem/1 var(--mono);color:var(--accent);background:var(--accent-soft);border-radius:5px;padding:4px 6px;margin-right:10px;vertical-align:.25em;letter-spacing:.02em}
-/* cases: holding first, facts on demand */
-.rv .case{position:relative}
-.rv .case .cfbtn{display:none}
-#rcontent.factsfold .case .cfbtn{display:inline-flex;align-items:center;gap:4px;font:500 .74rem/1 var(--body);padding:4px 8px;margin:0 6px 0 0;border-radius:999px;border:1px solid var(--line);background:var(--bg);color:var(--muted);vertical-align:.1em;cursor:pointer}
-#rcontent.factsfold .case .cfbtn::after{content:"▸"}
-#rcontent.factsfold .case.open .cfbtn::after{content:"▾"}
-#rcontent.factsfold .case:not(.open) .cfacts{display:none}
-.rv .case.sup{background:transparent;border-style:dashed;padding:9px 14px}
-.rv .case.sup .cn{font-size:.92rem}
-.rv .case.sup p{font-size:.9rem;color:color-mix(in srgb,var(--ink) 85%,var(--muted))}
-.rv .case.sup::after{content:"supporting";position:absolute;top:10px;right:12px;font:500 .64rem var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+/* textbook layout: "What the cases say" (holdings in the text; the full case opens in the pop-up) */
+.rv .jur{border-left:3px solid var(--accent);padding:2px 0 2px 14px;margin:14px 0 16px}
+.rv .jur .jlab{display:block;font:600 .8rem var(--body);color:var(--accent);margin-bottom:4px}
+.rv .jc{margin:0 0 9px;line-height:1.6}
+.rv .jc:last-child{margin-bottom:0}
+.rv .jc .cn{font:italic 600 1em var(--display);color:var(--accent);background:none;border:0;padding:0;text-decoration:underline dotted;text-underline-offset:3px;text-decoration-color:color-mix(in srgb,var(--accent) 55%,transparent);cursor:pointer}
+.rv .jc .cn:hover{background:var(--accent-soft)}
+.rv .jc .cy{font:400 .76rem var(--mono);color:var(--muted);white-space:nowrap}
+.rv .jc .jsep{color:var(--muted)}
+.rv .jc ul,.rv .jc ol{margin:4px 0 0}
+.rv .jc.sup{font-size:.92em;color:color-mix(in srgb,var(--ink) 80%,var(--muted))}
+.rv .jc.sup .cn{color:color-mix(in srgb,var(--accent) 70%,var(--muted))}
+.rv .jc .jrel{font-weight:600;color:var(--muted)}
+.rv .further{margin:18px 0 6px;padding-top:9px;border-top:1px solid var(--line);font-size:.86rem;color:var(--muted);line-height:1.9}
+.rv .further span{font-weight:600;color:var(--ink);margin-right:2px}
+.rv .further .caseref{font:italic .9rem var(--display);color:var(--accent);background:none;border:0;padding:0;cursor:pointer;text-decoration:underline dotted;text-underline-offset:3px}
+/* Tolentino and old Civil Code text: quiet, closed by default */
+.rv details.comm{margin:8px 0 12px;font-size:.9rem;color:var(--muted)}
+.rv details.comm>summary{cursor:pointer;font-size:.82rem;list-style:none;display:inline-flex;gap:7px;align-items:center;padding:2px 0}
+.rv details.comm>summary::-webkit-details-marker{display:none}
+.rv details.comm>summary::before{content:"+";font:600 .78rem/1 var(--mono);width:17px;height:17px;flex:none;display:inline-grid;place-items:center;border:1px solid var(--line);border-radius:4px;background:var(--surface)}
+.rv details.comm[open]>summary::before{content:"\2212"}
+.rv details.comm>summary:hover{color:var(--ink)}
+.rv details.comm .commb{padding:4px 0 0 24px;line-height:1.6;color:color-mix(in srgb,var(--ink) 78%,var(--muted))}
+.rv details.comm .commb p{margin:6px 0 0}
+.rv details.comm .commb>*:first-child{margin-top:0}
+.rv details.comm.oldcode .codal{margin:8px 0 0 24px;opacity:.9}
+/* Try it: a folded practice problem */
+.rv details.try{border:1px solid var(--line);border-radius:8px;margin:12px 0;background:var(--surface);font-size:.95rem}
+.rv details.try>summary{cursor:pointer;padding:9px 14px;font-weight:600;font-size:.88rem;color:var(--ink)}
+.rv details.try>summary span{font-weight:400;color:var(--muted)}
+.rv details.try .tq{padding:0 14px 4px}
+.rv details.try .tq p{margin:0 0 6px}
+.rv details.try .ta{display:none;padding:10px 14px;border-top:1px dashed var(--line)}
+.rv details.try .ta p{margin:0 0 6px}
+.rv details.try.shown .ta{display:block}
+.rv details.try .reveal{margin:4px 14px 12px;font:500 .86rem var(--body);padding:6px 12px;border-radius:6px;border:1px solid var(--accent);background:none;color:var(--accent);cursor:pointer}
+.rv details.try.shown .reveal{display:none}
+/* What the Family Code changed: Civil Code (slate) beside Family Code (green) */
+.rv .chg{border:1px solid var(--line);border-radius:10px;overflow:hidden;margin:16px 0}
+.rv .chg .hd{padding:9px 14px;font-weight:600;font-size:.92rem;border-bottom:1px solid var(--line);background:var(--surface)}
+.rv .chg .row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);border-top:1px solid var(--line)}
+.rv .chg .hd+.row{border-top:0}
+.rv .chg .cell{padding:9px 14px;font-size:.9rem;line-height:1.55}
+.rv .chg .old{background:color-mix(in srgb,#4f5b6b 11%,var(--surface))}
+.rv .chg .new{background:var(--good-soft)}
+.rv .chg .tag{display:block;font:600 .74rem var(--mono);margin-bottom:2px}
+.rv .chg .old .tag{color:color-mix(in srgb,#4f5b6b 75%,var(--ink))}
+.rv .chg .new .tag{color:var(--good)}
+@media (max-width:600px){.rv .chg .row{grid-template-columns:minmax(0,1fr)}}
 /* case names in the text open the case card */
 #rcontent .caseref,.mans .caseref{text-decoration:underline dotted;text-underline-offset:2px;text-decoration-color:color-mix(in srgb,var(--accent) 55%,transparent);cursor:pointer}
 #rcontent .caseref:hover{color:var(--accent)}
@@ -36,5 +66,14 @@
 #cpop .cp-case .cy{display:block;font:400 .74rem var(--mono);color:var(--muted);margin:2px 0 6px}
 #cpop .cp-case p{margin:6px 0 0;font-size:.93rem;line-height:1.6}
 #cpop .cp-case .cfacts{display:inline}
+#cpop .cp-case.cp-art .case.ffold .cfacts{display:none}
+#cpop .cp-ff{display:block;border:0;background:none;padding:0;margin:6px 0 2px;color:var(--accent);font:500 .8rem var(--body);cursor:pointer}
+#cpop .cp-ff::after{content:"Hide facts"}
+#cpop .case.ffold .cp-ff::after{content:"Show facts"}
 .rv .codal b{font-weight:700}
-@media print{#rcontent.factsfold .case .cfacts{display:inline!important}.rv .cfbtn,.rv .ccases{display:none!important}}
+@media print{.rv details.try .ta{display:block!important}.rv details.try .reveal,.rv .further{display:none!important}}
+.rv .commb .tl-lead{font-weight:600;color:var(--ink)}
+.rv .commb p.tl-in{margin-bottom:6px}
+.rv .commb p.tl-view{padding:7px 11px;border-radius:7px;border:1px dashed var(--line)}
+.rv .commb strong.tl-sub{display:block;margin:0 0 5px;font-size:.97em}
+.rv .commb>:last-child,.rv .commb .tl-sec>:last-child{margin-bottom:0}
