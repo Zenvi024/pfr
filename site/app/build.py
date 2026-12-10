@@ -23,6 +23,7 @@ from tol import structure_notes
 from onepager import sheet
 from probs import pull as pull_probs, template as probs_template
 from polish import polish
+from enumtags import tag_reviewer, items as enum_items
 from provsheet import build as provsheet
 import shutil
 ap = argparse.ArgumentParser(); ap.add_argument('--data', default='example_data'); ap.add_argument('--out', default='build/site.html')
@@ -91,7 +92,9 @@ for f in rev_files:
     src = rev_src[f]
     rev_src[f], probs[f] = pull_probs(src, keep_scattered=True)
 probs_html = probs_template([(f, (rev_trp[f], probs[f])) for f in rev_files], lambda h, f: link_html(h, os.path.basename(f), codal))
-rev = '\n'.join(link_html(polish(tag_codal_blocks(rev_src[f], os.path.basename(f)), n + 1), os.path.basename(f), codal) for n, f in enumerate(rev_files))
+erows = enum_items(codal)
+# shorthand tags on enumerations in the reviewer's own lists and tables (enumtags.py)
+rev = '\n'.join(link_html(tag_reviewer(polish(tag_codal_blocks(rev_src[f], os.path.basename(f)), n + 1), codal, erows), os.path.basename(f), codal) for n, f in enumerate(rev_files))
 # summary sheets: one compact page per section, built from the section's checklist, traps, cases (onepager.py)
 sheets = '\n'.join(link_html(sheet(rev_trp[f])[1], os.path.basename(f), codal) for f in rev_files)
 cl = [{k: x[k] for k in ('id', 'topic', 'art', 'text', 'accept', 'why') if k in x} for x in load(os.path.join(A.data, 'drill', 'cloze.json'), [])]

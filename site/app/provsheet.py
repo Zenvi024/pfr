@@ -7,6 +7,7 @@ paragraph indexes and/or replacement strings. A replacement string is the articl
 "…" marks where words were left out. Source marks such as "(53a)" are dropped.
 """
 import html, re
+from enumtags import items as enum_items, pick as enum_pick, chip as enum_chip, tag_text as enum_text
 
 SPEC = [
  ('laws', [
@@ -53,15 +54,15 @@ SPEC = [
   ('FC 96', ["The administration and enjoyment of the community property shall belong to both spouses jointly. In case of disagreement, the husband's decision shall prevail, subject to recourse to the court by the wife for proper remedy, which must be availed of within five years from the date of the contract implementing such decision.", "In the event that one spouse is incapacitated or otherwise unable to participate in the administration …, the other spouse may assume sole powers of administration. These powers do not include disposition or encumbrance without authority of the court or the written consent of the other spouse. In the absence of such authority or consent, the disposition or encumbrance shall be void. However, the transaction shall be construed as a continuing offer … perfected … upon the acceptance by the other spouse or authorization by the court before the offer is withdrawn …."]),
   'FC 99',
   ('FC 100', [0, 1, 2, "(3) In the absence of sufficient community property, the separate property of both spouses shall be solidarily liable for the support of the family. …"]),
-  ('FC 101', ["If a spouse without just cause abandons the other or fails to comply with his or her obligations to the family, the aggrieved spouse may petition the court for receivership, for judicial separation of property or for authority to be the sole administrator …", "… The spouse who has left the conjugal dwelling for a period of three months or has failed within the same period to give any information as to his or her whereabouts shall be prima facie presumed to have no intention of returning to the conjugal dwelling."]),
-  ('FC 102', [0, 2, "(4) The net remainder of the properties of the absolute community shall constitute its net assets, which shall be divided equally between husband and wife, unless a different proportion or division was agreed upon in the marriage settlements, or unless there has been a voluntary waiver of such share … For purpose of computing the net profits subject to forfeiture …, the said profits shall be the increase in value between the market value of the community property at the time of the celebration of the marriage and the market value at the time of its dissolution.", 5, "(6) … the conjugal dwelling and the lot on which it is situated shall be adjudicated to the spouse with whom the majority of the common children choose to remain. Children below the age of seven years are deemed to have chosen the mother, unless the court has decided otherwise. …"]),
+  ('FC 101', ["If a spouse without just cause abandons the other or fails to comply with his or her obligations to the family, the aggrieved spouse may petition the court for receivership, for judicial separation of property or for authority to be the sole administrator …", "… The spouse who has left the conjugal dwelling for a period of three months or has failed within the same period to give any information as to his or her whereabouts shall be prima facie presumed to have no intention of returning …"]),
+  ('FC 102', [0, "(2) The debts and obligations of the absolute community shall be paid out of its assets. In case of insufficiency …, the spouses shall be solidarily liable for the unpaid balance with their separate properties …", "(4) The net remainder of the properties of the absolute community shall constitute its net assets, which shall be divided equally between husband and wife, unless a different proportion or division was agreed upon in the marriage settlements, or unless there has been a voluntary waiver of such share … For purpose of computing the net profits subject to forfeiture …, the said profits shall be the increase in value between the market value of the community property at the time of the celebration of the marriage and the market value at the time of its dissolution.", "(5) [Presumptive legitimes delivered per Art. 51.]", "(6) … the conjugal dwelling and the lot on which it is situated shall be adjudicated to the spouse with whom the majority of the common children choose to remain. Children below the age of seven years are deemed to have chosen the mother, unless the court has decided otherwise. …"]),
   ('FC 103', ["… If no judicial settlement proceeding is instituted, the surviving spouse shall liquidate the community property either judicially or extra-judicially within one year from the death of the deceased spouse. If upon the lapse of the said period, no liquidation is made, any disposition or encumbrance involving the community property of the terminated marriage shall be void.", 2]),
  ]),
  ('cpg', [
   ('FC 106', ["Under the regime of conjugal partnership of gains, the husband and wife place in a common fund the proceeds, products, fruits and income from their separate properties and those acquired by either or both spouses through their efforts or by chance, and, upon dissolution …, the net gains or benefits obtained by either or both spouses shall be divided equally between them, unless otherwise agreed in the marriage settlements."]),
   'FC 109', 'FC 116', ('FC 117', [0, 1, 2, 3, "(4) The share of either spouse in the hidden treasure …;", 5, 6, 7]),
   ('FC 118', ["Property bought on installments paid partly from exclusive funds of either or both spouses and partly from conjugal funds belongs to the buyer or buyers if full ownership was vested before the marriage and to the conjugal partnership if such ownership was vested during the marriage. …"]),
-  ('FC 120', ["When the cost of the improvement made by the conjugal partnership and any resulting increase in value are more than the value of the property at the time of the improvement, the entire property of one of the spouses shall belong to the conjugal partnership, subject to reimbursement of the value of the property of the owner-spouse at the time of the improvement; otherwise, said property shall be retained in ownership by the owner-spouse, likewise subject to reimbursement of the cost of the improvement.", "In either case, the ownership of the entire property shall be vested upon the reimbursement, which shall be made at the time of the liquidation of the conjugal partnership."]),
+  ('FC 120', ["When the cost of the improvement made by the conjugal partnership and any resulting increase in value are more than the value of the property at the time of the improvement, the entire property of one of the spouses shall belong to the conjugal partnership, subject to reimbursement of the value of the property of the owner-spouse at the time of the improvement; otherwise, said property shall be retained in ownership by the owner-spouse, likewise subject to reimbursement of the cost of the improvement.", "In either case, the ownership … shall be vested upon the reimbursement, … made at the time of the liquidation …"]),
   ('FC 124', ["[Same as Art. 96: joint administration; the husband's decision prevails on disagreement, subject to the wife's recourse to court within five years; sole administration does not include disposition or encumbrance without court authority or the written consent of the other spouse; otherwise void, but a continuing offer.]"]),
   ('FC 129', [0, "(1) An inventory shall be prepared … (2) Amounts advanced by the conjugal partnership in payment of personal debts and obligations of either spouse shall be credited to the conjugal partnership as an asset thereof.", "(3) Each spouse shall be reimbursed for the use of his or her exclusive funds in the acquisition of property or for the value of his or her exclusive property, the ownership of which has been vested by law in the conjugal partnership.", "(4) The debts and obligations of the conjugal partnership shall be paid out of the conjugal assets. In case of insufficiency of said assets, the spouses shall be solidarily liable for the unpaid balance with their separate properties …", "(5) [Remaining exclusive properties delivered to each spouse.] (6) [Loss of either spouse's movables used for the family, even by fortuitous event: paid from conjugal funds.]", "(7) The net remainder of the conjugal partnership properties shall constitute the profits, which shall be divided equally between husband and wife, unless a different proportion or division was agreed upon in the marriage settlements or unless there has been a voluntary waiver or forfeiture of such share …", "(8) [Presumptive legitimes delivered per Art. 51.] (9) [Conjugal dwelling: same rule as Art. 102(6).]"]),
  ]),
@@ -250,7 +251,7 @@ def short(key):
     return {'NCC': 'NCC ' + n, 'FC': 'FC ' + n, 'RA11642': 'RA 11642 §' + n, 'ROC111': 'Rule 111 §' + n, 'RA9048': 'RA 9048 §' + n}.get(s, key)
 
 
-def para(t, hl=()):
+def para(t, hl=(), rows=None):
     t = SRC.sub('', t.strip())
     lead = ''
     m = re.match(r'^([A-Z][^.–—]{2,70}\.)\s*[–—]\s*', t)   # an RA section's own heading ("Who May Adopt. – ")
@@ -259,7 +260,8 @@ def para(t, hl=()):
     mk = ''
     im = ITEM.match(t)
     if im:   # an enumeration's own number, set apart from its text
-        mk, t = f'<span class="ps-m">{html.escape(im.group(0).strip())}</span> ', t[im.end():]
+        tg = enum_pick(rows, im.group(0).strip()[1:-1], t[im.end():]) if rows else None
+        mk, t = f'<span class="ps-m">{html.escape(im.group(0).strip())}</span> ' + (enum_chip(tg) + ' ' if tg else ''), t[im.end():]
     e = html.escape(t, quote=False)
     for ph in hl:
         ph = html.escape(ph, quote=False)
@@ -268,12 +270,15 @@ def para(t, hl=()):
     e = KEY.sub(lambda m: f'<b>{m.group(1)}</b>', e)
     e = e.replace('[', '<span class="ps-ed">[').replace(']', ']</span>')
     e = e.replace('\x01', '<mark class="ps-hl">').replace('\x02', '</mark>')
+    if rows:   # enumerations run together in one paragraph ("(5) … (6) …")
+        e = enum_text(rows, e)
     return mk + lead + e
 
 
 def build(codal, topics):
     names = {t['key']: t['name'] for t in topics}
     out, words = [], 0
+    erows = enum_items(codal)
     for i, (tk, arts) in enumerate(SPEC):
         rows = []
         for a in arts:
@@ -281,16 +286,16 @@ def build(codal, topics):
             ps = codal[key]['p']
             ps = ps if picks is None else [ps[p] if isinstance(p, int) else p for p in picks]
             words += len(' '.join(ps).split())
-            hl, star = HL.get(key, ()), key in STARS
+            hl, star, er = HL.get(key, ()), key in STARS, erows.get(key)
             body, en = [], []
             for j, p in enumerate(ps):
                 if j and ITEM.match(p):
-                    en.append(f'<p class="ps-i">{para(p, hl)}</p>')
+                    en.append(f'<p class="ps-i">{para(p, hl, er)}</p>')
                     continue
                 if en:
                     body.append('<div class="ps-en">' + ''.join(en) + '</div>'); en = []
                 body.append('<p class="ps-p">' + (f'<b class="ps-k cref" role="button" tabindex="0" data-k="{key}" title="Full text">{short(key)}</b> '
-                            + ('<span class="ps-star" title="Key provision">★</span> ' if star else '') if not j else '') + para(p, hl) + '</p>')
+                            + ('<span class="ps-star" title="Key provision">★</span> ' if star else '') if not j else '') + para(p, hl, er) + '</p>')
             if en:
                 body.append('<div class="ps-en">' + ''.join(en) + '</div>')
             rows.append(f'<div class="ps-a{" key" if star else ""}">' + ''.join(body) + '</div>')

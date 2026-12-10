@@ -308,7 +308,7 @@ body.nofx .fx{color:inherit;background:none;font-weight:inherit;padding:0}
 .psheet .ps-a i{font-style:italic;color:var(--muted)}
 .psheet .ps-ed{color:var(--muted);font-style:italic}
 @media (max-width:640px){.sv-body .psheet{padding:16px 14px 20px;font-size:.88rem}}
-#printRoot .psheet{background:#fff;color:#1f1a1c;line-height:1.2;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+#printRoot .psheet{background:#fff;color:#1f1a1c;line-height:1.17;-webkit-print-color-adjust:exact;print-color-adjust:exact}
 #printRoot .psheet .ps-h{padding-bottom:5px;margin-bottom:8px}
 #printRoot .psheet h2{font-size:1.5em}
 #printRoot .psheet .ps-b{max-width:none;columns:2;column-gap:16px;column-rule:1px solid var(--line)}
@@ -322,3 +322,4 @@ body.nofx .fx{color:inherit;background:none;font-weight:inherit;padding:0}
 #printRoot .psheet .ps-i+.ps-i{margin-top:0}
 #printRoot .psheet mark.ps-hl{background:linear-gradient(transparent 8%,#ffe27a 8%,#ffe27a 96%,transparent 96%)}
 #printRoot .psheet .ps-a.key{padding-left:.3em;border-left-width:2px}
+#printRoot .psheet .enl{font-size:.6em;padding:0 .3em;margin:0 .1em;letter-spacing:.03em;vertical-align:.12em}
