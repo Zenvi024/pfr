@@ -125,8 +125,10 @@ for(const [w,scheme] of [[400,'light'],[1280,'dark']]){
   // finals codal sheet: every topic, verbatim provisions, fits five long-bond pages at 7 pt or more
   await p.evaluate(()=>{setTab('rev')});await p.click('#provBtn');await p.waitForTimeout(200);
   const ps=await p.evaluate(()=>{const b=$("pvBody");const f=prepProv('8.5in 13in',true);return {open:!$("provView").hidden,t:b.querySelectorAll('.ps-t').length,a:b.querySelectorAll('.ps-a').length,
-    marks:/\(\d+a\)|\(n\)\s*$/m.test(b.textContent),k:b.querySelectorAll('.ps-k.cref').length,f,fit:$("pvFit").textContent}});
+    marks:/\(\d+a\)|\(n\)\s*$/m.test(b.textContent),k:b.querySelectorAll('.ps-k.cref').length,f,fit:$("pvFit").textContent,
+    hl:b.querySelectorAll('.ps-b mark.ps-hl').length,star:b.querySelectorAll('.ps-a.key .ps-star').length,en:b.querySelectorAll('.ps-en').length,loose:b.querySelectorAll('.ps-a>.ps-i').length,num:b.querySelectorAll('.ps-en .ps-i>.ps-m:first-child').length===b.querySelectorAll('.ps-en .ps-i').length}});
   ok(ps.open&&ps.t===TOPN&&ps.a>=150&&ps.k===ps.a&&!ps.marks,`${w}: codal sheet covers every topic ${JSON.stringify(ps)}`);
+  ok(ps.hl>=200&&ps.star>=40&&ps.en>=40&&!ps.loose&&ps.num,`${w}: codal sheet highlights key words, stars key articles and boxes every enumeration`);
   ok(ps.f.pages<=5&&ps.f.pt>=7,`${w}: codal sheet prints on at most 5 pages at 7 pt or more ${JSON.stringify(ps.f)}`);
   await p.click('#pvBody .ps-k');ok(!(await p.isHidden('#cpop')),`${w}: an article tag opens the full text`);await p.keyboard.press('Escape');
   await p.selectOption('#pvJump','adopt');ok(await p.evaluate(()=>{const r=$("pvBody").querySelector('.ps-t[data-t="adopt"]').getBoundingClientRect(),q=$("pvBody").getBoundingClientRect();return Math.abs(r.top-q.top)<40}),`${w}: jump to a topic`);
