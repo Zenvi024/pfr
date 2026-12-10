@@ -155,6 +155,7 @@ No inline styles or scripts. Validate tag balance with `html.parser`.
 
 ### 4.7 Study tools: trap and Tolentino layout, reading settings, focus and blur modes, highlights, NCC vs FC, summary sheets
 
+- **Clarification notes** (`aside.note.warn.clar`, legend "Clarification"): the user found the old "Note:" paragraphs unclear and too loud, so all 114 were rewritten as `<p class="clar-t">Short title</p><ul class="clar-l"><li>…</li></ul>` plus an optional `<div class="clar-a"><span class="clar-al uichrome">For the exam</span> …</div>` (one line, or a `<ul>` for several). Keep bullets to one or two plain sentences, put the codal/Uribe answer in the exam line, and avoid `<strong>`. They are styled as quiet side notes (no fill, thin left rule, smaller muted text) and are skipped by Blur mode.
 - **Quiz-trap boxes are tap-through cards.** The user found both the traps.py bullet layout and the long prose hard to read, so all 170 boxes were rewritten into 493 short items. Source format in `data/reviewer/*.html`:
   `<aside class="note trap qt" data-src="Art. 2"><ol><li data-v="F"><span class="qs">statement as a quiz would put it</span> <span class="qw">one-line reason</span></li>…</ol></aside>`.
   `data-v`: **F** false, **T** true, **D** careful (half-true or tricky wording), **A** answer to a multiple-choice trap, **N** remember. Keep `.qs` to the bare statement (no wrapping quotes; inner quotes as ‘ ’) and `.qw` to one sentence.

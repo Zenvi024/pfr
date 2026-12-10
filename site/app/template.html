@@ -482,7 +482,7 @@ __VIDEOHTML__
       </div>
       <div class="rprog"><i id="rprog"></i></div>
     </div>
-    <div class="legend"><span class="note uribe">__PROF_LABEL__</span><span class="note trap">Quiz trap</span><span class="note tol">Tolentino / commentary</span><span class="note warn">Update / conflict</span><span class="lg-codal">Codal text</span><span class="lg-case">Case</span></div>
+    <div class="legend"><span class="note uribe">__PROF_LABEL__</span><span class="note trap">Quiz trap</span><span class="note tol">Tolentino / commentary</span><span class="note warn">Clarification</span><span class="lg-codal">Codal text</span><span class="lg-case">Case</span></div>
     <div id="rresults" hidden></div>
     <div id="rcontent">
 __REVIEWER__
@@ -773,7 +773,7 @@ const NUMRX=new RegExp(String.raw`₱\s?[\d,.]+(?:\s(?:million|billion))?|\b\d+(
 let blurMarked=false;
 function markBlur(){
   if(blurMarked)return; blurMarked=true;
-  const root=$("rcontent"), skip=el=>!!el.closest("h2,h3,h4,.lede,.art,th,a,strong,b,.cn,.legend,.viz,.uichrome");
+  const root=$("rcontent"), skip=el=>!!el.closest("h2,h3,h4,.lede,.art,th,a,strong,b,.cn,.legend,.viz,.uichrome,.clar");
   const tw=document.createTreeWalker(root,NodeFilter.SHOW_TEXT,{acceptNode:n=>n.nodeValue.trim()&&!skip(n.parentElement)?NodeFilter.FILTER_ACCEPT:NodeFilter.FILTER_REJECT});
   const nodes=[]; while(tw.nextNode())nodes.push(tw.currentNode);
   nodes.forEach(n=>{const t=n.nodeValue;NUMRX.lastIndex=0;if(!NUMRX.test(t))return;NUMRX.lastIndex=0;
@@ -781,7 +781,7 @@ function markBlur(){
     while((m=NUMRX.exec(t))){f.append(t.slice(last,m.index));const sp=document.createElement("span");sp.className="num";sp.textContent=m[0];f.append(sp);last=m.index+m[0].length}
     f.append(t.slice(last));n.replaceWith(f)});
   root.querySelectorAll("strong,b,.jc .cn,.num").forEach(el=>{
-    if(el.closest("h2,h3,h4,.lede,.art,th,.legend,.viz")||el.parentElement.closest(".bl"))return;
+    if(el.closest("h2,h3,h4,.lede,.art,th,.legend,.viz,.clar")||el.parentElement.closest(".bl"))return;
     if((el.tagName==="STRONG"||el.tagName==="B")&&/:\s*$/.test(el.textContent))return;
     el.classList.add("bl")});
   blocksCache=null;

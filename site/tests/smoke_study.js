@@ -28,6 +28,9 @@ for(const [w,scheme] of [[400,'light'],[1280,'dark']]){
   ok(tn.n>=215&&tn.closed===tn.n&&tn.left===0&&tn.ol>=40&&tn.view>=15&&tn.ex===2&&tn.tlclash==='inline-block',`${w}: Tolentino notes folded into closed Commentary lines, structure kept ${JSON.stringify(tn)}`);
   const tv=await p.evaluate(()=>[...document.querySelectorAll('#rcontent .commb .tl-tag')].filter(x=>!x.closest('.tl-ex')).map(x=>{const s=getComputedStyle(x);return s.backgroundColor+'|'+s.color}));
   ok(tv.length>=15&&tv.every(c=>!c.startsWith('rgba(0, 0, 0, 0)')&&c.split('|')[0]!==c.split('|')[1]),`${w}: "His view" tags have a visible background (${tv[0]})`);
+  const cl=await p.evaluate(()=>{const C=[...document.querySelectorAll('#rcontent .note.warn')];return {n:C.length,clar:C.filter(c=>c.classList.contains('clar')&&c.querySelector('.clar-t')).length,
+    bg:getComputedStyle(C[0]).backgroundColor,fs:parseFloat(getComputedStyle(C[0]).fontSize)<parseFloat(getComputedStyle(document.querySelector('#rcontent p')).fontSize)}});
+  ok(cl.n>=110&&cl.clar===cl.n&&cl.bg==='rgba(0, 0, 0, 0)'&&cl.fs,`${w}: clarification notes are quiet title-and-bullet notes ${JSON.stringify(cl)}`);
   const un=await p.evaluate(()=>({n:document.querySelectorAll('#rcontent .note.uribe.tn').length,all:document.querySelectorAll('#rcontent .note.uribe').length,k:document.querySelectorAll('#rcontent .note.uribe .tl-k').length,
     qa:(()=>{const el=[...document.querySelectorAll('#rcontent .note.uribe')].find(n=>n.textContent.includes('De Borja variations'));return el?[...el.querySelectorAll('.tl-k')].map(x=>x.textContent).join('|'):''})()}));
   ok(un.n>=170&&un.k>=40&&/PROBLEM|Problem/.test(un.qa)&&/Answer/i.test(un.qa),`${w}: professor notes restructured ${JSON.stringify(un)}`);
