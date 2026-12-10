@@ -274,10 +274,10 @@ def structure_notes(html, prof=None):
     global PROF
     PROF = prof or PROF
     def sub(m):
-        kind = m.group(1)
-        out = structure(m.group(2), kind)
-        return f'<aside class="note {kind} tn">{out}</aside>' if out else m.group(0)
-    return re.sub(r'<aside class="note (tol|uribe)">(.*?)</aside>', sub, html, flags=re.S)
+        kind, key = m.group(1), m.group(2) or ''   # "key": an important Tolentino note, kept open as a card
+        out = structure(m.group(3), kind)
+        return f'<aside class="note {kind} tn{key}">{out}</aside>' if out else m.group(0)
+    return re.sub(r'<aside class="note (tol|uribe)( key)?">(.*?)</aside>', sub, html, flags=re.S)
 
 
 
