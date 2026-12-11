@@ -37,8 +37,14 @@ below, never hard-coded colours).
 Nested lists. Each `li` has an optional edge label `<i>Yes</i>`, then exactly one
 `<span class="q">Question?</span>` (with children) or `<span class="o">Outcome</span>`
 (a leaf). Outcome variants: `.o` green, `.o.no` red, `.o.mid` amber. Add
-`<small>` inside q/o for a short note. With `data-walk`, the page adds "Full map /
-Walk me through it" buttons that turn the tree into a stepper.
+`<small>` inside q/o for a short note. With `data-walk`, viz.js hides the list and draws it
+as numbered steps: one block per question (depth-first order), one row per answer with the
+outcome in an aligned right-hand column (check / cross / half-circle icons for `.o` / `.o.no`
+/ `.o.mid`), and "Go to n" in place of a nested question. Tapping an outcome traces its path.
+"Full map / Walk me through it" buttons switch to the one-question-at-a-time stepper.
+Authoring tips for the steps view: a trailing "(e.g., …)" in an edge label is shown in grey;
+in an outcome, text before a colon within the first 40 characters ("Traditionally no: …")
+is the coloured verdict and the rest is plain text.
 ```html
 <figure class="viz"><span class="vk">Decision tree</span>
 <div class="tree" data-walk><ul><li><span class="q">Valid marriage settlement?</span><ul>

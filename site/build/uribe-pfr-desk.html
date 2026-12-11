@@ -386,6 +386,76 @@ body.focus.inquiz #quiz .stem{font-size:1.16rem}
 .vbtns{display:flex;gap:6px;flex-wrap:wrap;margin:0 0 10px}
 .vbtns button{padding:5px 11px;font-size:.8rem;border-radius:999px}
 .vbtns button[aria-pressed="true"]{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
+/* decision trees as numbered steps (viz.js builds .dt-steps from the hidden source list) */
+.tree.stepped>ul{display:none}
+.tree.walking .dt-steps,.tree.walking .dt-trail,.tree.walking .dt-tally{display:none!important}
+.vbtns .dt-tally{margin-left:auto;align-self:center}
+.dt-tally{display:flex;gap:12px;flex-wrap:wrap;font-size:.76rem;color:var(--muted)}
+.dt-tally>span{display:inline-flex;align-items:center;gap:5px}
+.dt-tally .dt-ic{width:15px;height:15px}.dt-tally .dt-ic svg{width:9px;height:9px}
+.dt-steps{display:flex;flex-direction:column;gap:10px}
+.dt-st{border-radius:9px;transition:background .3s}
+.dt-st.dt-flash{background:var(--accent-soft)}
+.dt-sh{display:grid;grid-template-columns:auto minmax(0,1fr);gap:10px;align-items:start;margin-bottom:3px}
+.dt-sn{width:26px;height:26px;border-radius:50%;background:var(--accent);color:var(--accent-ink);font:600 .78rem/26px var(--mono);text-align:center;margin-top:1px}
+.dt-sq{font:700 1.02rem/1.35 var(--display)}
+.dt-sq small{display:block;font:400 .8rem/1.4 var(--body);color:var(--muted);margin-top:2px}
+.dt-from{display:block;font:500 .74rem/1.3 var(--body);color:var(--muted);margin-bottom:3px}
+.tree .dt-fromn{display:inline-grid;place-items:center;width:17px;height:17px;padding:0;border-radius:50%;border:1px solid var(--accent);background:none;color:var(--accent);font:600 .62rem/1 var(--mono);margin:0 4px 0 2px;vertical-align:0;cursor:pointer}
+.tree .dt-fromn:hover{background:var(--accent);color:var(--accent-ink)}
+.tree .dt-rows{list-style:none;margin:0 0 0 12px;padding:0 0 0 24px}
+.tree .dt-rw{display:grid;grid-template-columns:minmax(0,34%) minmax(0,1fr);gap:4px 14px;align-items:start;margin:0;padding:5px 6px 5px 0;border-top:1px solid var(--line);position:relative;border-radius:0 6px 6px 0}
+.tree .dt-rw:first-child{border-top:0}
+.tree .dt-rw[data-leaf]{cursor:pointer}
+.tree .dt-rw::before{content:"";position:absolute;left:-24px;top:16px;width:16px;border-top:2px solid var(--line)}
+.tree .dt-rw::after{content:"";position:absolute;left:-24px;top:0;bottom:0;border-left:2px solid var(--line)}
+.tree .dt-rw:last-child::after{bottom:auto;height:18px}
+.tree .dt-rw:focus-visible{outline:2px solid var(--accent);outline-offset:-2px}
+@media (hover:hover){.tree .dt-rw[data-leaf]:hover{background:color-mix(in srgb,var(--accent-soft) 45%,transparent)}}
+.dt-ans{font-weight:600;font-size:.9rem;line-height:1.35;padding-top:2px}
+.dt-par{font-weight:400;color:var(--muted)}
+.dt-out{display:grid;grid-template-columns:20px minmax(0,1fr);gap:8px;align-items:start;font-size:.9rem;line-height:1.4}
+.dt-ic{width:20px;height:20px;border-radius:50%;display:grid;place-items:center;margin-top:1px;color:var(--surface)}
+.dt-ic svg{width:12px;height:12px}
+.ok>.dt-ic{background:var(--good)}.no>.dt-ic{background:var(--bad)}.mid>.dt-ic{background:var(--warn)}
+.dt-vt{font-weight:600}.dt-vt.long{font-weight:500}
+.ok .dt-vt{color:var(--good)}.no .dt-vt{color:var(--bad)}.mid .dt-vt{color:var(--warn)}
+.dt-vx{color:var(--ink)}
+.dt-out small{display:inline;font-size:.8rem;color:var(--muted)}
+.dt-out small::before{content:" · "}
+.dt-out small.nw{white-space:nowrap}
+.tree .dt-go{display:inline-flex;align-items:center;gap:6px;font:600 .82rem/1 var(--body);color:var(--accent);border:1px solid color-mix(in srgb,var(--accent) 45%,var(--line));background:var(--accent-soft);border-radius:999px;padding:5px 10px;white-space:nowrap;cursor:pointer}
+.dt-go b{font:600 .72rem var(--mono)}
+.dt-steps.dt-tracing .dt-rw{opacity:.42}
+.tree .dt-steps.dt-tracing .dt-rw.dt-on{opacity:1;background:var(--accent-soft)}
+.tree .dt-steps.dt-tracing .dt-rw.dt-on::before{border-color:var(--accent)}
+.dt-trail{display:none;margin-top:12px;padding:9px 12px;border-radius:8px;background:var(--bg);border:1px solid var(--line);font-size:.84rem;line-height:1.5}
+.dt-trail.show{display:block}
+.dt-tk{font:600 .66rem/1 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-right:6px}
+.dt-ar{color:var(--muted);margin:0 5px}
+.dt-trail .dt-clr{float:right;font-size:.74rem;padding:2px 8px;margin-left:8px}
+@media (max-width:560px){
+ .dt-sh{gap:8px;margin-bottom:2px}
+ .dt-sn{width:22px;height:22px;font-size:.7rem;line-height:22px}
+ .dt-sq{font-size:.95rem;line-height:1.3}
+ .dt-from{font-size:.7rem;margin-bottom:1px}
+ .tree .dt-fromn{width:15px;height:15px;font-size:.58rem}
+ .tree .dt-rows{margin-left:10px;padding-left:12px}
+ .tree .dt-rw{display:block;padding:3px 0;border-top:0;line-height:1.4;border-radius:4px}
+ .tree .dt-rw[data-leaf],.tree .dt-rw[data-go]{padding-left:21px}
+ .tree .dt-rw::before{left:-12px;width:8px;top:13px}
+ .tree .dt-rw::after{left:-12px}
+ .tree .dt-rw:last-child::after{height:15px}
+ .dt-rw .dt-ic{position:absolute;left:0;top:5px;width:15px;height:15px;margin:0}
+ .dt-rw .dt-ic svg{width:9px;height:9px}
+ .dt-rw[data-go] .dt-ans::before{content:"";position:absolute;left:2px;top:7px;width:11px;height:11px;border-radius:50%;border:2px solid var(--accent);box-sizing:border-box}
+ .dt-ans{display:inline;font-size:.86rem;padding:0}
+ .dt-ans::after{content:"\00a0→ ";font-weight:400;color:var(--muted)}
+ .dt-out{display:inline;font-size:.86rem}
+ .tree .dt-go{padding:2px 8px;font-size:.78rem}
+ .vbtns .dt-tally{margin-left:0;flex-basis:100%;margin-top:2px}
+}
+@media print{.dt-steps.dt-tracing .dt-rw{opacity:1}.dt-trail,.vbtns{display:none!important}.dt-st{break-inside:avoid}}
 .walk{display:none}
 .tree.walking>ul{display:none}
 .tree.walking .walk{display:block}
@@ -11693,15 +11763,55 @@ const P=n=>"₱"+Math.round(n).toLocaleString("en-PH");
 const num=v=>{const x=parseFloat(String(v).replace(/[^\d.]/g,""));return isFinite(x)?x:0};
 const Dd=s=>{if(!s)return null;const d=new Date(s+"T00:00:00Z");return isNaN(d)?null:d},dd=(a,b)=>Math.round((b-a)/864e5),ad=(d,n)=>new Date(+d+n*864e5),fd=d=>d.toLocaleDateString("en-US",{timeZone:"UTC",month:"short",day:"numeric",year:"numeric"});
 
-/* decision trees: "Full map" / "Walk me through it" */
+/* decision trees: numbered steps (answer | outcome rows, "Go to n" for follow-up questions,
+   tap an outcome to trace its path) plus "Walk me through it". The source <ul> stays in the
+   page, hidden, as the data for both views. */
+const TICON={ok:'<svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2.2 6.3l2.4 2.4 5-5.2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>',
+ no:'<svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3 3l6 6M9 3l-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>',
+ mid:'<svg viewBox="0 0 12 12" aria-hidden="true"><path d="M6 1.5a4.5 4.5 0 0 1 0 9z" fill="currentColor"/><circle cx="6" cy="6" r="4.5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>'};
+const TNAME={ok:"favorable",no:"unfavorable",mid:"qualified"};
 document.querySelectorAll("#rcontent .tree[data-walk]").forEach(T=>{
   const root=T.querySelector(":scope>ul>li"); if(!root)return;
   const lab=li=>li.querySelector(":scope>.q,:scope>.o"), kids=li=>[...li.querySelectorAll(":scope>ul>li")];
   const edge=li=>{const i=li.querySelector(":scope>i");return i?i.textContent:lab(li).textContent};
+  const edgeH=li=>{const i=li.querySelector(":scope>i");return i?i.innerHTML:esc(lab(li).textContent)};
+  const short=t=>t.replace(/\s\([^()]*(\([^()]*\)[^()]*)*\)\s*$/,"");
+  const kind=el=>el.classList.contains("no")?"no":el.classList.contains("mid")?"mid":"ok";
+  const split=el=>{const c=el.cloneNode(true),sm=c.querySelector(":scope>small");const note=sm?sm.innerHTML:"";if(sm)sm.remove();return{main:c.innerHTML.trim(),note}};
+  const ansH=h=>{const m=h.match(/^([\s\S]*?)\s(\([^()<]*\)|\(e\.g\.[\s\S]*\))\s*$/);return m?`${m[1]} <span class="dt-par">${m[2]}</span>`:h};
+  const vtH=h=>{const m=h.match(/^([^<:]{1,40}):\s*([\s\S]+)$/);if(m)return `<span class="dt-vt">${m[1]}</span><span class="dt-vx">: ${m[2]}</span>`;return `<span class="dt-vt${h.replace(/<[^>]+>/g,"").length>70?" long":""}">${h}</span>`};
+  const verdict=h=>h.replace(/^([^<:]{1,40}):[\s\S]*$/,"$1");
+  /* number the questions depth-first */
+  const qs=[];(function walk(li){li._n=qs.length+1;qs.push(li);kids(li).forEach(k=>{k._p=li;if(lab(k).classList.contains("q"))walk(k)})})(root);
+  const tally={ok:0,no:0,mid:0};
+  const S=document.createElement("div");S.className="dt-steps";
+  S.innerHTML=qs.map(li=>{const q=split(lab(li)),from=li._p;
+    const rows=kids(li).map(k=>{const L=lab(k);
+      if(L.classList.contains("q"))return `<li class="dt-rw" data-go><span class="dt-ans">${ansH(edgeH(k))}</span><span><button type="button" class="dt-go" data-jump="${k._n}">Go to <b>${k._n}</b> ↓</button></span></li>`;
+      const v=kind(L),o=split(L);tally[v]++;
+      return `<li class="dt-rw" data-leaf tabindex="0"><span class="dt-ans">${ansH(edgeH(k))}</span><span class="dt-out ${v}"><span class="dt-ic" title="${TNAME[v]}">${TICON[v]}</span><span>⁠${vtH(o.main)}${o.note?`<small${o.note.replace(/<[^>]+>/g,"").length<20?' class="nw"':""}>${o.note}</small>`:""}</span></span></li>`}).join("");
+    const fr=from?`<span class="dt-from">From <button type="button" class="dt-fromn" data-jump="${from._n}" aria-label="Back to question ${from._n}">${from._n}</button>${esc(short(edge(li)))}</span>`:"";
+    return `<section class="dt-st" data-n="${li._n}"><div class="dt-sh"><span class="dt-sn">${li._n}</span><div>${fr}<div class="dt-sq">${q.main}${q.note?`<small>${q.note}</small>`:""}</div></div></div><ol class="dt-rows">${rows}</ol></section>`}).join("");
+  const trail=document.createElement("div");trail.className="dt-trail";
+  const rowEls=[...S.querySelectorAll(".dt-rw")];let ri=0;qs.forEach(li=>kids(li).forEach(k=>{rowEls[ri]._li=k;k._row=rowEls[ri];ri++}));
+  const clearTrace=()=>{S.classList.remove("dt-tracing");rowEls.forEach(r=>r.classList.remove("dt-on"));trail.classList.remove("show")};
   const bar=document.createElement("div");bar.className="vbtns";
-  bar.innerHTML='<button type="button" data-m="map" aria-pressed="true">Full map</button><button type="button" data-m="walk" aria-pressed="false">Walk me through it</button>';
+  bar.innerHTML='<button type="button" data-m="map" aria-pressed="true">Full map</button><button type="button" data-m="walk" aria-pressed="false">Walk me through it</button>'+
+    `<span class="dt-tally">${["ok","no","mid"].filter(k=>tally[k]).map(k=>`<span class="${k}"><span class="dt-ic">${TICON[k]}</span>${tally[k]} ${TNAME[k]}</span>`).join("")}</span>`;
   const W=document.createElement("div");W.className="walk";
-  T.prepend(bar);T.append(W);
+  T.classList.add("stepped");T.prepend(bar);T.append(S,trail,W);
+  T.addEventListener("click",e=>{
+    const j=e.target.closest("[data-jump]");
+    if(j){const t=S.querySelector(`.dt-st[data-n="${j.dataset.jump}"]`);t.scrollIntoView({behavior:matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth",block:"center"});t.classList.add("dt-flash");setTimeout(()=>t.classList.remove("dt-flash"),900);return}
+    if(e.target.closest(".dt-trail .dt-clr")){clearTrace();return}
+    if(e.target.closest("a,button,.cref,.caseref,.cn"))return;
+    const r=e.target.closest(".dt-rw[data-leaf]");if(!r||!S.contains(r))return;
+    if(r.classList.contains("dt-on")){clearTrace();return}
+    clearTrace();const path=[];let k=r._li;while(k&&k._row){k._row.classList.add("dt-on");path.unshift(k);k=k._p}
+    S.classList.add("dt-tracing");
+    trail.innerHTML=`<button type="button" class="ghost dt-clr">Clear</button><span class="dt-tk">Path</span>`+path.map(p=>esc(short(edge(p)))).join('<span class="dt-ar">→</span>')+`<span class="dt-ar">→</span><b>${verdict(split(lab(r._li)).main)}</b>`;
+    trail.classList.add("show")});
+  S.addEventListener("keydown",e=>{if((e.key==="Enter"||e.key===" ")&&e.target.matches(".dt-rw[data-leaf]")){e.preventDefault();e.target.click()}});
   let hist=[root];
   function render(){
     const li=hist[hist.length-1],L=lab(li),isQ=L.classList.contains("q");
@@ -11716,7 +11826,7 @@ document.querySelectorAll("#rcontent .tree[data-walk]").forEach(T=>{
     if(b.dataset.j!=null){hist.push(kids(hist[hist.length-1])[+b.dataset.j]);render()}
     else if(b.dataset.nav==="back"){hist.pop();render()} else if(b.dataset.nav==="restart"){hist=[root];render()}});
   bar.addEventListener("click",e=>{const b=e.target.closest("[data-m]");if(!b)return;const walk=b.dataset.m==="walk";
-    T.classList.toggle("walking",walk);bar.querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",x===b));if(walk){hist=[root];render()}});
+    T.classList.toggle("walking",walk);bar.querySelectorAll("[data-m]").forEach(x=>x.setAttribute("aria-pressed",x===b));if(walk){clearTrace();hist=[root];render()}});
 });
 
 /* sorters: one card at a time (a deck); tap a bucket, see why, go on; a score card at the end.

@@ -4,15 +4,55 @@ const P=n=>"₱"+Math.round(n).toLocaleString("en-PH");
 const num=v=>{const x=parseFloat(String(v).replace(/[^\d.]/g,""));return isFinite(x)?x:0};
 const Dd=s=>{if(!s)return null;const d=new Date(s+"T00:00:00Z");return isNaN(d)?null:d},dd=(a,b)=>Math.round((b-a)/864e5),ad=(d,n)=>new Date(+d+n*864e5),fd=d=>d.toLocaleDateString("en-US",{timeZone:"UTC",month:"short",day:"numeric",year:"numeric"});
 
-/* decision trees: "Full map" / "Walk me through it" */
+/* decision trees: numbered steps (answer | outcome rows, "Go to n" for follow-up questions,
+   tap an outcome to trace its path) plus "Walk me through it". The source <ul> stays in the
+   page, hidden, as the data for both views. */
+const TICON={ok:'<svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2.2 6.3l2.4 2.4 5-5.2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>',
+ no:'<svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3 3l6 6M9 3l-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>',
+ mid:'<svg viewBox="0 0 12 12" aria-hidden="true"><path d="M6 1.5a4.5 4.5 0 0 1 0 9z" fill="currentColor"/><circle cx="6" cy="6" r="4.5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>'};
+const TNAME={ok:"favorable",no:"unfavorable",mid:"qualified"};
 document.querySelectorAll("#rcontent .tree[data-walk]").forEach(T=>{
   const root=T.querySelector(":scope>ul>li"); if(!root)return;
   const lab=li=>li.querySelector(":scope>.q,:scope>.o"), kids=li=>[...li.querySelectorAll(":scope>ul>li")];
   const edge=li=>{const i=li.querySelector(":scope>i");return i?i.textContent:lab(li).textContent};
+  const edgeH=li=>{const i=li.querySelector(":scope>i");return i?i.innerHTML:esc(lab(li).textContent)};
+  const short=t=>t.replace(/\s\([^()]*(\([^()]*\)[^()]*)*\)\s*$/,"");
+  const kind=el=>el.classList.contains("no")?"no":el.classList.contains("mid")?"mid":"ok";
+  const split=el=>{const c=el.cloneNode(true),sm=c.querySelector(":scope>small");const note=sm?sm.innerHTML:"";if(sm)sm.remove();return{main:c.innerHTML.trim(),note}};
+  const ansH=h=>{const m=h.match(/^([\s\S]*?)\s(\([^()<]*\)|\(e\.g\.[\s\S]*\))\s*$/);return m?`${m[1]} <span class="dt-par">${m[2]}</span>`:h};
+  const vtH=h=>{const m=h.match(/^([^<:]{1,40}):\s*([\s\S]+)$/);if(m)return `<span class="dt-vt">${m[1]}</span><span class="dt-vx">: ${m[2]}</span>`;return `<span class="dt-vt${h.replace(/<[^>]+>/g,"").length>70?" long":""}">${h}</span>`};
+  const verdict=h=>h.replace(/^([^<:]{1,40}):[\s\S]*$/,"$1");
+  /* number the questions depth-first */
+  const qs=[];(function walk(li){li._n=qs.length+1;qs.push(li);kids(li).forEach(k=>{k._p=li;if(lab(k).classList.contains("q"))walk(k)})})(root);
+  const tally={ok:0,no:0,mid:0};
+  const S=document.createElement("div");S.className="dt-steps";
+  S.innerHTML=qs.map(li=>{const q=split(lab(li)),from=li._p;
+    const rows=kids(li).map(k=>{const L=lab(k);
+      if(L.classList.contains("q"))return `<li class="dt-rw" data-go><span class="dt-ans">${ansH(edgeH(k))}</span><span><button type="button" class="dt-go" data-jump="${k._n}">Go to <b>${k._n}</b> ↓</button></span></li>`;
+      const v=kind(L),o=split(L);tally[v]++;
+      return `<li class="dt-rw" data-leaf tabindex="0"><span class="dt-ans">${ansH(edgeH(k))}</span><span class="dt-out ${v}"><span class="dt-ic" title="${TNAME[v]}">${TICON[v]}</span><span>⁠${vtH(o.main)}${o.note?`<small${o.note.replace(/<[^>]+>/g,"").length<20?' class="nw"':""}>${o.note}</small>`:""}</span></span></li>`}).join("");
+    const fr=from?`<span class="dt-from">From <button type="button" class="dt-fromn" data-jump="${from._n}" aria-label="Back to question ${from._n}">${from._n}</button>${esc(short(edge(li)))}</span>`:"";
+    return `<section class="dt-st" data-n="${li._n}"><div class="dt-sh"><span class="dt-sn">${li._n}</span><div>${fr}<div class="dt-sq">${q.main}${q.note?`<small>${q.note}</small>`:""}</div></div></div><ol class="dt-rows">${rows}</ol></section>`}).join("");
+  const trail=document.createElement("div");trail.className="dt-trail";
+  const rowEls=[...S.querySelectorAll(".dt-rw")];let ri=0;qs.forEach(li=>kids(li).forEach(k=>{rowEls[ri]._li=k;k._row=rowEls[ri];ri++}));
+  const clearTrace=()=>{S.classList.remove("dt-tracing");rowEls.forEach(r=>r.classList.remove("dt-on"));trail.classList.remove("show")};
   const bar=document.createElement("div");bar.className="vbtns";
-  bar.innerHTML='<button type="button" data-m="map" aria-pressed="true">Full map</button><button type="button" data-m="walk" aria-pressed="false">Walk me through it</button>';
+  bar.innerHTML='<button type="button" data-m="map" aria-pressed="true">Full map</button><button type="button" data-m="walk" aria-pressed="false">Walk me through it</button>'+
+    `<span class="dt-tally">${["ok","no","mid"].filter(k=>tally[k]).map(k=>`<span class="${k}"><span class="dt-ic">${TICON[k]}</span>${tally[k]} ${TNAME[k]}</span>`).join("")}</span>`;
   const W=document.createElement("div");W.className="walk";
-  T.prepend(bar);T.append(W);
+  T.classList.add("stepped");T.prepend(bar);T.append(S,trail,W);
+  T.addEventListener("click",e=>{
+    const j=e.target.closest("[data-jump]");
+    if(j){const t=S.querySelector(`.dt-st[data-n="${j.dataset.jump}"]`);t.scrollIntoView({behavior:matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth",block:"center"});t.classList.add("dt-flash");setTimeout(()=>t.classList.remove("dt-flash"),900);return}
+    if(e.target.closest(".dt-trail .dt-clr")){clearTrace();return}
+    if(e.target.closest("a,button,.cref,.caseref,.cn"))return;
+    const r=e.target.closest(".dt-rw[data-leaf]");if(!r||!S.contains(r))return;
+    if(r.classList.contains("dt-on")){clearTrace();return}
+    clearTrace();const path=[];let k=r._li;while(k&&k._row){k._row.classList.add("dt-on");path.unshift(k);k=k._p}
+    S.classList.add("dt-tracing");
+    trail.innerHTML=`<button type="button" class="ghost dt-clr">Clear</button><span class="dt-tk">Path</span>`+path.map(p=>esc(short(edge(p)))).join('<span class="dt-ar">→</span>')+`<span class="dt-ar">→</span><b>${verdict(split(lab(r._li)).main)}</b>`;
+    trail.classList.add("show")});
+  S.addEventListener("keydown",e=>{if((e.key==="Enter"||e.key===" ")&&e.target.matches(".dt-rw[data-leaf]")){e.preventDefault();e.target.click()}});
   let hist=[root];
   function render(){
     const li=hist[hist.length-1],L=lab(li),isQ=L.classList.contains("q");
@@ -27,7 +67,7 @@ document.querySelectorAll("#rcontent .tree[data-walk]").forEach(T=>{
     if(b.dataset.j!=null){hist.push(kids(hist[hist.length-1])[+b.dataset.j]);render()}
     else if(b.dataset.nav==="back"){hist.pop();render()} else if(b.dataset.nav==="restart"){hist=[root];render()}});
   bar.addEventListener("click",e=>{const b=e.target.closest("[data-m]");if(!b)return;const walk=b.dataset.m==="walk";
-    T.classList.toggle("walking",walk);bar.querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",x===b));if(walk){hist=[root];render()}});
+    T.classList.toggle("walking",walk);bar.querySelectorAll("[data-m]").forEach(x=>x.setAttribute("aria-pressed",x===b));if(walk){clearTrace();hist=[root];render()}});
 });
 
 /* sorters: one card at a time (a deck); tap a bucket, see why, go on; a score card at the end.

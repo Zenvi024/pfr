@@ -1,4 +1,4 @@
-// Smoke test for reviewer visuals: every figure renders, trees walk, sorters score, calculators compute,
+// Smoke test for reviewer visuals: every figure renders, trees render as numbered steps and trace a path, trees walk, sorters score, calculators compute,
 // no horizontal page overflow at phone width, no console errors.
 // Run: NODE_PATH=$(npm root -g) CHROMIUM=/opt/pw-browsers/chromium node tests/smoke_viz.js [build/site.html]
 const { chromium } = require('playwright');
@@ -15,13 +15,21 @@ const path = require('path'), fs = require('fs');
     await p.goto('file://' + tmp); await p.evaluate(() => localStorage.clear()); await p.reload();
     await p.click('#tabRev');
     const r = await p.evaluate(() => {
-      const out = { secs: {}, trees: 0, walked: 0, sorters: 0, sorted: 0, calcs: 0, calcOk: 0, overflow: [] };
+      const out = { secs: {}, trees: 0, walked: 0, stepped: 0, sorters: 0, sorted: 0, calcs: 0, calcOk: 0, overflow: [] };
       const secs = [...document.querySelectorAll('#rcontent section.rv')];
       secs.forEach((s, i) => {
         openSec(i, false);
         out.secs[s.id] = s.querySelectorAll('figure.viz').length;
         s.querySelectorAll('.tree[data-walk]').forEach(t => {
           out.trees++;
+          const src = t.querySelector(':scope>ul');
+          const leaves = t.querySelectorAll('.dt-rw[data-leaf]');
+          if (t.querySelectorAll('.dt-st').length === src.querySelectorAll('.q').length && leaves.length === src.querySelectorAll('.o').length) {
+            const last = leaves[leaves.length - 1]; last.click();
+            const ok = t.querySelector('.dt-trail.show') && t.querySelectorAll('.dt-rw.dt-on').length >= 1;
+            last.click();
+            if (ok && !t.querySelector('.dt-trail.show')) out.stepped++;
+          }
           t.querySelector('[data-m=walk]').click();
           let guard = 0;
           while (t.querySelector('.wopts button') && guard++ < 12) t.querySelector('.wopts button').click();
@@ -42,7 +50,7 @@ const path = require('path'), fs = require('fs');
     });
     const total = Object.values(r.secs).reduce((a, x) => a + x, 0);
     console.log(JSON.stringify({ w, scheme, total, ...r, errs }));
-    if (r.walked !== r.trees || r.sorted !== r.sorters || r.calcOk !== r.calcs || r.pageW > w || r.overflow.length || errs.length) fail = 1;
+    if (r.walked !== r.trees || r.stepped !== r.trees || r.sorted !== r.sorters || r.calcOk !== r.calcs || r.pageW > w || r.overflow.length || errs.length) fail = 1;
     await p.close();
   }
   await b.close(); fs.unlinkSync(tmp);
